@@ -195881,6 +195881,29 @@
       "checksum": "SHA-256:1408b7593e37dadfd109db2df04a5f07a29df2f4c27521a2da67b0adc7b7da22"
     },
     {
+      "name": "ESP-DASH",
+      "version": "5.0.3",
+      "author": "Ayush Sharma",
+      "maintainer": "Ayush Sharma \u003casrocks5@gmail.com\u003e",
+      "sentence": "A blazing fast library to create realtime dashboards for ESP8266, ESP32, RP2040 and RP2350 MCUs.",
+      "paragraph": "ESP-DASH lets you create functional and beautiful self-hosted dashboards for your ESP8266, ESP32, RP2040 or RP2350 without the need of an internet connection.",
+      "website": "https://github.com/ayushsharma82/ESP-DASH",
+      "category": "Communication",
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ayushsharma82/ESP-DASH.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/ayushsharma82/ESP_DASH-5.0.3.zip",
+      "archiveFileName": "ESP_DASH-5.0.3.zip",
+      "size": 267261,
+      "checksum": "SHA-256:cc06e81e35348dd96969ad67ff46984b8fc06b1094439a7638ce7c2735d34c55"
+    },
+    {
       "name": "MD_UISwitch",
       "version": "1.1.0",
       "author": "MajicDesigns",
@@ -214340,6 +214363,31 @@
       "archiveFileName": "Switch-1.2.9.zip",
       "size": 30637,
       "checksum": "SHA-256:f4c7a4953e82f3fe611b6815540da74ca9492e63f5d697e4e42e477dfae4b0c1"
+    },
+    {
+      "name": "Switch",
+      "version": "1.2.10",
+      "author": "Albert van Dalen \u003chttp://www.avdweb.nl\u003e",
+      "maintainer": "Abhijit Bose (aka. Boseji) and Albert van Dalen \u003chttp://www.avdweb.nl\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "Arduino library for deglitching and debouncing switches and buttons.",
+      "paragraph": "Supports detecting longPress, doubleClick, and singleClick. Supports defining callback functions.",
+      "website": "https://github.com/avdwebLibraries/avdweb_Switch",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/avdwebLibraries/avdweb_Switch.git",
+      "providesIncludes": [
+        "avdweb_Switch.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/avdwebLibraries/Switch-1.2.10.zip",
+      "archiveFileName": "Switch-1.2.10.zip",
+      "size": 32656,
+      "checksum": "SHA-256:df7b4cd46987d255fcf9fb7eb21c17d93cc468d29d1f9907e91f23e0233dbccb"
     },
     {
       "name": "Etherkit Morse",
@@ -527021,6 +527069,34 @@
       "checksum": "SHA-256:1ffebf8691c13268d8e5c7c21376e9c5458b2c4b191a7e5de9247d939076c409"
     },
     {
+      "name": "FastAccelStepper",
+      "version": "2.0.2",
+      "author": "Jochen Kiemes \u003cjochen@kiemes.de\u003e",
+      "maintainer": "Jochen Kiemes \u003cjochen@kiemes.de\u003e",
+      "license": "MIT",
+      "sentence": "A high speed stepper library for Atmega 168/168p/328/328p (nano), 32u4 (leonardo), 2560, ESP32, ESP32S2, ESP32S3, ESP32C3, ESP32C6, Atmel SAM Due, Microchip SAMD51, Raspberry pi pico and pico 2",
+      "paragraph": "Drive stepper motors with acceleration/deceleration profile up to 50 kSteps/s (Atmega) and 200kSteps/s (esp32).",
+      "website": "https://github.com/gin66/FastAccelStepper",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "esp32",
+        "sam",
+        "samd",
+        "rp2040",
+        "rp2350",
+        "teensy"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/gin66/FastAccelStepper.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/gin66/FastAccelStepper-2.0.2.zip",
+      "archiveFileName": "FastAccelStepper-2.0.2.zip",
+      "size": 1784536,
+      "checksum": "SHA-256:81adfec3756b1a2c7a1e051ef70743b32d7e9be5261c92c7efdb330f00f8000b"
+    },
+    {
       "name": "mWebSockets",
       "version": "1.2.0",
       "author": "Dawid Kurek",
@@ -814275,6 +814351,30 @@
       "checksum": "SHA-256:38f959f222015be04f778a6ed1dbd5906b5dd642b6a11a0c2d4a4ea6694feac9"
     },
     {
+      "name": "ESP32-USB-Soft-Host",
+      "version": "0.2.1",
+      "author": "tobozo \u003ctobozo@noreply.github.com\u003e",
+      "maintainer": "tobozo \u003ctobozo@noreply.github.com\u003e",
+      "sentence": "\"An Arduino wrapper to @sdima1357's usb_soft_host esp-idf example\"",
+      "paragraph": "\"ESP32-USB-Soft-Host is a pure software USB host through general IO pins. It can connect up to 4 USB-LS HID devices simultaneously.\"",
+      "website": "https://github.com/tobozo/ESP32-USB-Soft-Host",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tobozo/ESP32-USB-Soft-Host.git",
+      "providesIncludes": [
+        "ESP32-USB-Soft-Host.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tobozo/ESP32_USB_Soft_Host-0.2.1.zip",
+      "archiveFileName": "ESP32_USB_Soft_Host-0.2.1.zip",
+      "size": 717005,
+      "checksum": "SHA-256:8d13b89c38b0023c18b883e37a60ee8553ae654e34f28b0211c1b8360f82de9a"
+    },
+    {
       "name": "LGFXMeter",
       "version": "0.1.1",
       "author": "tobozo",
@@ -918279,6 +918379,30 @@
       "archiveFileName": "tdslite-0.8.2.zip",
       "size": 4869283,
       "checksum": "SHA-256:b42c50e1df1849ee0d1dfcd4661159e1be7a25ad75acb6038ced828dee6ef831"
+    },
+    {
+      "name": "tdslite",
+      "version": "0.9.0",
+      "author": "mkg \u003chello@mkg.dev\u003e",
+      "maintainer": "mkg \u003chello@mkg.dev\u003e",
+      "sentence": "A lightweight MSSQL connector/TDS driver for embedded devices.",
+      "paragraph": "Lightweight, platform independent Microsoft SQL server connector / MS-TDS implementation written in pure C++11 that can work with just 2kB of SRAM. Built around C++s zero cost / only pay for what you use mantra. The implementation is based on Microsoft `MS-TDS: Tabular Data Stream Protocol` technical specification (revision number 33). Works with Arduino, ESP32 and ESP8266 boards, over Ethernet or WiFi.",
+      "website": "https://github.com/tdslite/tdslite",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tdslite/tdslite.git",
+      "providesIncludes": [
+        "tdslite.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tdslite/tdslite-0.9.0.zip",
+      "archiveFileName": "tdslite-0.9.0.zip",
+      "size": 4905599,
+      "checksum": "SHA-256:e176ba945e9edced9874ee88d02e08bb683da005a5dc58992c9affbc18951eaf"
     },
     {
       "name": "SimpleDCMotor",
@@ -1028780,6 +1028904,30 @@
       "checksum": "SHA-256:12c98968992b33eb226237f260606f846978f10c79622e164274b2acbbde4f38"
     },
     {
+      "name": "MAVLink",
+      "version": "2.0.36",
+      "author": "Oleg Kalachev \u003cokalachev@gmail.com",
+      "maintainer": "Oleg Kalachev \u003cokalachev@gmail.com\u003e",
+      "sentence": "MAVLink v2 for Arduino.",
+      "paragraph": "MAVLink is a lightweight communication protocol for communication between drones (and/or ground systems) and their components.",
+      "website": "https://github.com/okalachev/mavlink-arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/okalachev/mavlink-arduino.git",
+      "providesIncludes": [
+        "MAVLink.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/okalachev/MAVLink-2.0.36.zip",
+      "archiveFileName": "MAVLink-2.0.36.zip",
+      "size": 1781687,
+      "checksum": "SHA-256:54dbc0480c48e9f610f66bca2ca7d244459a003ecb1d2a8837e5133197ded574"
+    },
+    {
       "name": "EloquentRTLS",
       "version": "1.0.0",
       "author": "Simone Salerno \u003csupport@eloquentarduino.com\u003e",
@@ -1030943,6 +1031091,35 @@
       "archiveFileName": "IOSignal-10.4.0.zip",
       "size": 914154,
       "checksum": "SHA-256:1c6cdbc05df39ae6f45e36d45b38545ba8f37b394ab7335549655e80304185ae"
+    },
+    {
+      "name": "IOSignal",
+      "version": "10.4.1",
+      "author": "Taeo Lee \u003csixgen@gmail.com\u003e",
+      "maintainer": "Taeo Lee \u003csixgen@gmail.com\u003e",
+      "sentence": "IOSignal Arduino Client.",
+      "paragraph": "Support Uno Ethernet,Uno R4 WiFi, ESP8266 and ESP32.",
+      "website": "https://github.com/remocons/iosignal-arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/remocons/iosignal-arduino.git",
+      "dependencies": [
+        {
+          "name": "Crypto"
+        },
+        {
+          "name": "Bounce2"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/remocons/IOSignal-10.4.1.zip",
+      "archiveFileName": "IOSignal-10.4.1.zip",
+      "size": 916001,
+      "checksum": "SHA-256:85e9ebb6c612f700f6bc28b00c568c8b45b561b804e954d8592a5decf360739e"
     },
     {
       "name": "SpeeduinoGL",
@@ -1076380,6 +1076557,60 @@
       "checksum": "SHA-256:4e877eb4fe1a21885bea34c3352de5f043251ed148b4de7f6e1d3553d50187ea"
     },
     {
+      "name": "vovagorodok_ArrayUtils",
+      "version": "1.4.0",
+      "author": "vovagorodok",
+      "maintainer": "vovagorodok \u003cvovagorodok2@gmail.com\u003e",
+      "sentence": "Helps to create complex arrays and maps as arrays of pairs",
+      "paragraph": "Helps to create complex arrays and maps as arrays of pairs",
+      "website": "https://github.com/vovagorodok/ArrayUtils",
+      "category": "Uncategorized",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/vovagorodok/ArrayUtils.git",
+      "providesIncludes": [
+        "ArrayUtils.h",
+        "SmallMap.h",
+        "SmallVector.h",
+        "SmallQueue.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/vovagorodok/vovagorodok_ArrayUtils-1.4.0.zip",
+      "archiveFileName": "vovagorodok_ArrayUtils-1.4.0.zip",
+      "size": 83425,
+      "checksum": "SHA-256:1fd81804a086665e3a22483e6d492bd599e9c0319ca754ba51eae5d3ce2d9ff4"
+    },
+    {
+      "name": "vovagorodok_ArrayUtils",
+      "version": "1.4.1",
+      "author": "vovagorodok",
+      "maintainer": "vovagorodok \u003cvovagorodok2@gmail.com\u003e",
+      "sentence": "Helps to create complex arrays and maps as arrays of pairs",
+      "paragraph": "Helps to create complex arrays and maps as arrays of pairs",
+      "website": "https://github.com/vovagorodok/ArrayUtils",
+      "category": "Uncategorized",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/vovagorodok/ArrayUtils.git",
+      "providesIncludes": [
+        "ArrayUtils.h",
+        "SmallMap.h",
+        "SmallVector.h",
+        "SmallQueue.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/vovagorodok/vovagorodok_ArrayUtils-1.4.1.zip",
+      "archiveFileName": "vovagorodok_ArrayUtils-1.4.1.zip",
+      "size": 83421,
+      "checksum": "SHA-256:c3df4d75607b0227bc245bd9af5b5f183fa172780ebad7358a7c6a1a4d577369"
+    },
+    {
       "name": "vovagorodok_PicChess",
       "version": "0.9.0",
       "author": "arthurbenemann",
@@ -1093841,6 +1094072,29 @@
       "archiveFileName": "LiquidCrystal_I2C_Multilingual-2.0.2.zip",
       "size": 62071,
       "checksum": "SHA-256:3c3de758e639756a1906db5fd45d5546ca438d1e05fe8afb19eeaf8e63a48ac7"
+    },
+    {
+      "name": "LiquidCrystal I2C Multilingual",
+      "version": "2.1.0",
+      "author": "Loc P. Le",
+      "maintainer": "Loc P. Le \u003cphuocloc@gmail.com\u003e",
+      "sentence": "Display multilingual UTF-8 text on LCD text screens via I2C.",
+      "paragraph": "Displays multilingual UTF-8 strings (in French, Russian, Vietnamese, Katakana, etc.) on LCD text displays (LCD1602, LCD2004, etc.) via I2C.",
+      "website": "https://github.com/locple/LCDI2C_Multilingual",
+      "category": "Display",
+      "architectures": [
+        "avr",
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/locple/LCDI2C_Multilingual.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/locple/LiquidCrystal_I2C_Multilingual-2.1.0.zip",
+      "archiveFileName": "LiquidCrystal_I2C_Multilingual-2.1.0.zip",
+      "size": 66075,
+      "checksum": "SHA-256:4a2db24ecf7a554a1f7c0252087bc5085f62ab82b2b68dad61542176ed10d11e"
     },
     {
       "name": "ICM42605",
@@ -1155902,6 +1156156,44 @@
       "checksum": "SHA-256:6b4bb360b3a9ef2df40f5aec689db4233dc39023355d5947d9dd62f6692e9bd3"
     },
     {
+      "name": "OSP Middleware aomw",
+      "version": "1.2.0",
+      "author": "ams-OSRAM",
+      "maintainer": "ams-OSRAM",
+      "sentence": "A library with middleware for OSP applications.",
+      "paragraph": "Contains features like topology map, I2C device drivers and scripting.",
+      "website": "https://github.com/ams-OSRAM/OSP_aomw",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ams-OSRAM/OSP_aomw.git",
+      "providesIncludes": [
+        "aomw.h"
+      ],
+      "dependencies": [
+        {
+          "name": "OSP ResultCodes aoresult"
+        },
+        {
+          "name": "OSP 2wireSPI aospi"
+        },
+        {
+          "name": "OSP Telegrams aoosp"
+        },
+        {
+          "name": "OSP CommandInterpreter aocmd"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ams-OSRAM/OSP_Middleware_aomw-1.2.0.zip",
+      "archiveFileName": "OSP_Middleware_aomw-1.2.0.zip",
+      "size": 686025,
+      "checksum": "SHA-256:beedb96d1ab2f81012817b50e7c9cdf5aa7270d84a588f26620aabc30dc3b06c"
+    },
+    {
       "name": "OSP UIDriversOSP32 aoui32",
       "version": "0.3.6",
       "author": "ams-OSRAM",
@@ -1167130,6 +1167422,50 @@
       "archiveFileName": "OSP_ToplevelSketches_aotop-0.7.0.zip",
       "size": 62315349,
       "checksum": "SHA-256:6d200e4484e1144dd14b44758dae1c6c63f97abf47e86f0466e90035f1d09252"
+    },
+    {
+      "name": "OSP ToplevelSketches aotop",
+      "version": "0.8.0",
+      "author": "ams-OSRAM",
+      "maintainer": "ams-OSRAM",
+      "sentence": "A \"library\" that acts as a container for top-level OSP demo sketches and for top-level OSP documentation.",
+      "paragraph": "This library contains no code, only examples and documentation, and it is made dependent on all other OSP libraries.",
+      "website": "https://github.com/ams-OSRAM/OSP_aotop",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ams-OSRAM/OSP_aotop.git",
+      "dependencies": [
+        {
+          "name": "OSP ResultCodes aoresult"
+        },
+        {
+          "name": "OSP 2wireSPI aospi"
+        },
+        {
+          "name": "OSP Telegrams aoosp"
+        },
+        {
+          "name": "OSP CommandInterpreter aocmd"
+        },
+        {
+          "name": "OSP Middleware aomw"
+        },
+        {
+          "name": "OSP UIDriversOSP32 aoui32"
+        },
+        {
+          "name": "OSP ReusableApps aoapps"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ams-OSRAM/OSP_ToplevelSketches_aotop-0.8.0.zip",
+      "archiveFileName": "OSP_ToplevelSketches_aotop-0.8.0.zip",
+      "size": 69762146,
+      "checksum": "SHA-256:7ccb73d59a7ed9632fadddb65217bf6e9c3a6c68deffbdf9ceb6df6fd65e7d1d"
     },
     {
       "name": "mr76_radar",
@@ -1228326,6 +1228662,41 @@
       "checksum": "SHA-256:a32f1f4570bd9948970e172abea82d257d6e7972c3b6f34fea772067c0adaffb"
     },
     {
+      "name": "M5Unit-DISTANCE",
+      "version": "0.3.1",
+      "author": "M5Stack",
+      "maintainer": "M5Stack",
+      "sentence": "Library for M5Stack UNIT DISTANCE using M5UnitUnified",
+      "paragraph": "Supports RCWL-9620 ultrasonic distance sensors: Unit Ultrasonic-I2C (SKU:U098-B1) and Unit Ultrasonic-IO (SKU:U098-B2). Measures 2cm-450cm range.",
+      "website": "https://github.com/m5stack/M5Unit-DISTANCE",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/m5stack/M5Unit-DISTANCE.git",
+      "providesIncludes": [
+        "M5UnitUnifiedDISTANCE.h"
+      ],
+      "dependencies": [
+        {
+          "name": "M5UnitUnified"
+        },
+        {
+          "name": "M5Utility"
+        },
+        {
+          "name": "M5HAL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_DISTANCE-0.3.1.zip",
+      "archiveFileName": "M5Unit_DISTANCE-0.3.1.zip",
+      "size": 80707,
+      "checksum": "SHA-256:790bf3bd4d53ab4846d3fcbb8d95adf4c4ab256d315ba326a1024586616348fd"
+    },
+    {
       "name": "Module-Audio",
       "version": "0.0.1",
       "author": "M5Stack",
@@ -1237902,6 +1238273,42 @@
       "checksum": "SHA-256:07faecc366c420a876f0ee46cfa5bf8ea18b06270928114543b1c2681a8ece08"
     },
     {
+      "name": "ieee-802_15_4-network-host",
+      "version": "1.1.1",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Host",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-host for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-host",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-host.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.8"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.6.7"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_host-1.1.1.zip",
+      "archiveFileName": "ieee_802_15_4_network_host-1.1.1.zip",
+      "size": 30683,
+      "checksum": "SHA-256:69d8ecd00f9ce1c84346b705dbb37a44f62ce5e45b167f169d16c4c94b45a591"
+    },
+    {
       "name": "ieee-802_15_4-network-node",
       "version": "0.1.0",
       "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
@@ -1238192,6 +1238599,46 @@
       "archiveFileName": "ieee_802_15_4_network_node-1.1.0.zip",
       "size": 35018,
       "checksum": "SHA-256:76a75d8c5bf67b3a191ab84ee46aa90422e6fed77181c40863a22ee4b68d6ac9"
+    },
+    {
+      "name": "ieee-802_15_4-network-node",
+      "version": "1.1.1",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Node",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-node for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-node",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-node.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.8"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.6.7"
+        },
+        {
+          "name": "ConnectionHelper",
+          "version": "\u003e=3.0.17"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-1.1.1.zip",
+      "archiveFileName": "ieee_802_15_4_network_node-1.1.1.zip",
+      "size": 35023,
+      "checksum": "SHA-256:ac65ff06cd7408357151fc1952fa5e298f75a606bed355d0dd40bd2782ed93e6"
     },
     {
       "name": "Servo_TCA",
@@ -1290553,6 +1291000,37 @@
       "checksum": "SHA-256:8939669cb3fc7149dbff932adaaa0b0fb5e0bbce26053a5c437784f0177afead"
     },
     {
+      "name": "BLE Serial - NUS",
+      "version": "2.0.0",
+      "author": "Urs Utzinger",
+      "maintainer": "Urs Utzinger",
+      "sentence": "Library creating a Nordic UART Service on a BLE device. Server mode.",
+      "paragraph": "Provides Serial over BLE. This is not a serial port emulation but a Nordic UART Service (NUS) implementation using the NimBLE-Arduino library.",
+      "website": "https://github.com/uutzinger/Arduino_BLESerial",
+      "category": "Uncategorized",
+      "architectures": [],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/uutzinger/Arduino_BLESerial.git",
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino"
+        },
+        {
+          "name": "UUtzinger_RingBuffer"
+        },
+        {
+          "name": "UUtzinger_logger",
+          "version": "\u003e=2.2.1"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.0.0.zip",
+      "archiveFileName": "BLE_Serial___NUS-2.0.0.zip",
+      "size": 80844,
+      "checksum": "SHA-256:5f092cd72a2faef27f502184c5cbac867c54f0c13ac326f68318312df9743360"
+    },
+    {
       "name": "EspHelper",
       "version": "0.1.1",
       "author": "TANAKA Masayuki",
@@ -1294435,6 +1294913,41 @@
       "checksum": "SHA-256:4779452869d4f86e87e9dd22fadad7ff6f372286dafe993d6fd2f9e0a1ab91d6"
     },
     {
+      "name": "M5Unit-FINGER",
+      "version": "0.2.2",
+      "author": "M5Stack",
+      "maintainer": "M5Stack",
+      "sentence": "Library for M5Stack UNIT FINGER using M5UnitUnified",
+      "paragraph": "Supports UnitFinger (FPC1020A), HatFinger, FacesFinger, and UnitFinger2 (STM32+A-K323CP) via UART communication.",
+      "website": "https://github.com/m5stack/M5Unit-FINGER",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/m5stack/M5Unit-FINGER.git",
+      "providesIncludes": [
+        "M5UnitUnifiedFINGER.h"
+      ],
+      "dependencies": [
+        {
+          "name": "M5UnitUnified"
+        },
+        {
+          "name": "M5Utility"
+        },
+        {
+          "name": "M5HAL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_FINGER-0.2.2.zip",
+      "archiveFileName": "M5Unit_FINGER-0.2.2.zip",
+      "size": 174494,
+      "checksum": "SHA-256:0c4b6ff4207f90b40403d5a2540a529e87d6ad1a5b5fbd6a85b1a3507ac5aba4"
+    },
+    {
       "name": "M5Unit-RF433",
       "version": "0.0.1",
       "author": "M5Stack",
@@ -1296389,6 +1296902,27 @@
       "checksum": "SHA-256:b00460c32fc5153f49ed3f47c755c0f63cc8202cb3619451f9160b416e5b29fa"
     },
     {
+      "name": "DFRobot_RTK_4G",
+      "version": "1.0.1",
+      "author": "DFRobot",
+      "maintainer": "ZhixinLiu \u003czhixin.liu@dfrobot.com\u003e",
+      "sentence": "Provide rtk data (SKU:TEL0171).",
+      "paragraph": "gps information such as date, time, longitude and latitude can be measured.",
+      "website": "https://github.com/DFRobot/DFRobot_RTK_4G",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/DFRobot/DFRobot_RTK_4G.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/DFRobot/DFRobot_RTK_4G-1.0.1.zip",
+      "archiveFileName": "DFRobot_RTK_4G-1.0.1.zip",
+      "size": 58812,
+      "checksum": "SHA-256:d9081b5b5bd220aa73c9573b27fb41858c5a913a95d222ca465e1d7d76e7ba3f"
+    },
+    {
       "name": "ESP8266 NAPT Extender",
       "version": "1.0.0",
       "author": "Oscar Gonzalez",
@@ -1297184,6 +1297718,39 @@
       "archiveFileName": "MQTTOTA-1.2.2.zip",
       "size": 32174,
       "checksum": "SHA-256:be57b1735184a3a87f076d4caade583446cca9c32340ffc6ff0fc6655aaef665"
+    },
+    {
+      "name": "MQTTOTA",
+      "version": "1.2.3",
+      "author": "Jorge Gaspar Beltre Rivera",
+      "maintainer": "Jorge Gaspar Beltre Rivera",
+      "sentence": "Secure OTA firmware updates via MQTT/MQTTS for ESP32 with real SHA-256, HMAC-SHA256, ECDSA-SHA256, and non-blocking restart.",
+      "paragraph": "Robust Over-The-Air update system supporting both MQTT and MQTTS protocols. v1.2.0 adds: ECDSA-SHA256 signature verification, incremental mbedtls hashing for chunked OTA, and full alignment with MQTTOTAv5 security features. Compatible with ESP32, ESP32-S2, ESP32-S3, ESP32-C3, ESP32-C6.",
+      "website": "https://github.com/JorgeGBeltre/MQTTOTA",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp32s2",
+        "esp32s3",
+        "esp32c3",
+        "esp32c6"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/JorgeGBeltre/MQTTOTA.git",
+      "providesIncludes": [
+        "MQTTOTA.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTA-1.2.3.zip",
+      "archiveFileName": "MQTTOTA-1.2.3.zip",
+      "size": 33375,
+      "checksum": "SHA-256:28ee6e388f6c7fcbee4838cfc0c410304f0507a2e1cd90860a61eb4f3f6ad0c5"
     },
     {
       "name": "Universal Debug Library",
@@ -1311805,6 +1312372,30 @@
       "archiveFileName": "CAN_MREx-1.13.0.zip",
       "size": 718437,
       "checksum": "SHA-256:868ac8e96394842ce8e1552d20fac7bee818504939b8689887b448a7ad30f2eb"
+    },
+    {
+      "name": "CAN_MREx",
+      "version": "2.0.0",
+      "author": "Chiara Gillam",
+      "maintainer": "Chiara Gillam \u003cchiaragillam@gmail.com\u003e",
+      "sentence": "CAN MREX library",
+      "paragraph": "Common CAN functionality for all ESP32 nodes.",
+      "website": "https://github.com/Monash-Railway-Express/CAN_MREx",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Monash-Railway-Express/CAN_MREx.git",
+      "providesIncludes": [
+        "CAN_MREx.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Monash-Railway-Express/CAN_MREx-2.0.0.zip",
+      "archiveFileName": "CAN_MREx-2.0.0.zip",
+      "size": 690313,
+      "checksum": "SHA-256:cc2bd8eb3a1eb2000b37432e5033a732059530d7cadae243400620c046cc2d12"
     },
     {
       "name": "M5IOE1",
@@ -1333419,6 +1334010,37 @@
       "checksum": "SHA-256:baccf2cb046c6ff12fa6ad80411caed7f1f8f5070013ad714e83588d35b9db39"
     },
     {
+      "name": "MLLServoConfigurator",
+      "version": "1.3.0",
+      "author": "Jueff",
+      "maintainer": "Jueff \u003cmobaledlib@gmx.at\u003e",
+      "sentence": "\u003ch3\u003eThe library bundles servo related classes for MobaLedLib\u003c/h3\u003e",
+      "paragraph": "MLLServoConfigurator is an Arduino/Pico library for controlling and configuring up to three servo channels. ServoConfigurator implements a state machine for configuring up to three servo channels. It translates LED PWM signals into control commands, allows setting min/max limits, speed, and positions, and stores them persistently in flash memory. The class uses StatefulServoController instances for individual servo management and expects regular calls to process() for updates.",
+      "website": "https://github.com/Jueff/MLLServoConfigurator",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Jueff/MLLServoConfigurator.git",
+      "providesIncludes": [
+        "ServoConfigurator.h",
+        "ServoController.h",
+        "StatefulServoController.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PicoFlashStorage"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Jueff/MLLServoConfigurator-1.3.0.zip",
+      "archiveFileName": "MLLServoConfigurator-1.3.0.zip",
+      "size": 26675,
+      "checksum": "SHA-256:03e248ca77c4a09d975681b95d880ec3cf9c8d9bc1546abb70ef23d183de5ab0"
+    },
+    {
       "name": "MLLSoundTiny",
       "version": "0.1.0",
       "author": "Jueff",
@@ -1344437,6 +1345059,39 @@
       "checksum": "SHA-256:4a3f09c7854f09cfdd7068da0259c13d5459c8e01c9c93e6c2ca8bc8ed653bd5"
     },
     {
+      "name": "ESP32_MQTTv5",
+      "version": "1.0.10",
+      "author": "Jorge Gaspar Beltre Rivera",
+      "maintainer": "Jorge Gaspar Beltre Rivera",
+      "sentence": "MQTT 5.0 client library for ESP32",
+      "paragraph": "Full MQTT 5.0 implementation with properties, reason codes, and simple API",
+      "website": "https://github.com/JorgeGBeltre/ESP32_MQTTv5",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp32s2",
+        "esp32s3",
+        "esp32c3",
+        "esp32c6"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/JorgeGBeltre/ESP32_MQTTv5.git",
+      "providesIncludes": [
+        "ESP32_MQTTv5.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/ESP32_MQTTv5-1.0.10.zip",
+      "archiveFileName": "ESP32_MQTTv5-1.0.10.zip",
+      "size": 29779,
+      "checksum": "SHA-256:2cb1cf2a3d9721288516d44402dda1f7d90d371ccf58c65ea0b43049491d16a2"
+    },
+    {
       "name": "M5Module-QRCode",
       "version": "1.0.0",
       "author": "M5Stack",
@@ -1347351,6 +1348006,41 @@
       "checksum": "SHA-256:459d4df0913cc16441d8eec9ba5470eef52726f557460ca9421900c07c66eda4"
     },
     {
+      "name": "M5Unit-NFC",
+      "version": "0.2.0",
+      "author": "M5Stack",
+      "maintainer": "M5Stack",
+      "sentence": "Library for M5Stack UNIT NFC using M5UnitUnified",
+      "paragraph": "Supports ST25R3916 (UnitNFC, SKU:U216 / CapCC1101NFC, SKU:U219) for NFC read/write operations with ISO 14443A/B, FeliCa, and ISO 15693 protocols.",
+      "website": "https://github.com/m5stack/M5Unit-NFC",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/m5stack/M5Unit-NFC.git",
+      "providesIncludes": [
+        "M5UnitUnifiedNFC.h"
+      ],
+      "dependencies": [
+        {
+          "name": "M5UnitUnified"
+        },
+        {
+          "name": "M5Utility"
+        },
+        {
+          "name": "M5HAL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_NFC-0.2.0.zip",
+      "archiveFileName": "M5Unit_NFC-0.2.0.zip",
+      "size": 492538,
+      "checksum": "SHA-256:aaf932a84a6e5f1695d4563bec20d4e09434ee1d12ef133bbca3ccd8edd0da60"
+    },
+    {
       "name": "ESPNowProtocol",
       "version": "1.1.0",
       "author": "Fabio Souza",
@@ -1347763,6 +1348453,42 @@
       "archiveFileName": "MQTTOTAv5-1.0.5.zip",
       "size": 27024,
       "checksum": "SHA-256:3cbbff843fba090beaa74322032a9e99fd758fb0508c3b9da6a27fa5915decbc"
+    },
+    {
+      "name": "MQTTOTAv5",
+      "version": "1.0.6",
+      "author": "Jorge Gaspar Beltre Rivera",
+      "maintainer": "Jorge Gaspar Beltre Rivera",
+      "sentence": "Secure OTA firmware updates for ESP32 over MQTT v5.0 with SHA-256, HMAC, and chunked transfer.",
+      "paragraph": "MQTTOTAv5 is a production-ready OTA library that uses ESP32_MQTTv5 as its transport layer. Features: MQTT 5.0 User Properties for metadata, SHA-256 firmware verification (mbedtls — no extra deps), HMAC-SHA256 signature (obligatory in production), incremental hash per chunk, Message Expiry Interval, Correlation Data, Response Topic, Subscription Identifier, Enhanced AUTH flow, Will Message with delay, non-blocking restart timer, and automatic rollback protection via ESP-IDF.",
+      "website": "https://github.com/JorgeGBeltre/MQTTOTAv5",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp32s2",
+        "esp32s3",
+        "esp32c3",
+        "esp32c6"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/JorgeGBeltre/MQTTOTAv5.git",
+      "providesIncludes": [
+        "MQTTOTAv5.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ESP32_MQTTv5"
+        },
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/JorgeGBeltre/MQTTOTAv5-1.0.6.zip",
+      "archiveFileName": "MQTTOTAv5-1.0.6.zip",
+      "size": 28634,
+      "checksum": "SHA-256:c779232e081579726b1888506556f3502adcfb0af9ad6d64730a647f0718aff0"
     },
     {
       "name": "LT7683",
@@ -1357843,6 +1358569,28 @@
       "archiveFileName": "TinyRTOS-1.5.0.zip",
       "size": 18506,
       "checksum": "SHA-256:e91d930fcb7c86c1358472a970a032414d625783a70ce25e53c4d8d95dd0b600"
+    },
+    {
+      "name": "TinyRTOS",
+      "version": "1.6.0",
+      "author": "Nikolai Radke",
+      "maintainer": "Nikolai Radke",
+      "license": "Apache-2.0",
+      "sentence": "Cooperative task scheduler with resource locks for ATtiny and ATmega AVR MCUs.",
+      "paragraph": "Enables cooperative multitasking on AVR MCUs with as little as 256 bytes of RAM. Compatible with any AVR MCU with up to 128 KB flash. Experimental ATmega2560 support included.",
+      "website": "https://github.com/NikolaiRadke/TinyRTOS",
+      "category": "Timing",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NikolaiRadke/TinyRTOS.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/NikolaiRadke/TinyRTOS-1.6.0.zip",
+      "archiveFileName": "TinyRTOS-1.6.0.zip",
+      "size": 19090,
+      "checksum": "SHA-256:224451a3f147b6a3c3604ffb87910f397dc208765f7ccf62634b61fe064f15a5"
     },
     {
       "name": "Statechart",
@@ -1415901,6 +1416649,43 @@
       "checksum": "SHA-256:a4be86921f3c2987ac459f3192da7847eb7a57dc0d0db34e80461c1e0e2223bb"
     },
     {
+      "name": "AsyncConfigPortal",
+      "version": "0.19.1",
+      "author": "Peter Soos",
+      "maintainer": "Peter Soos",
+      "license": "MIT",
+      "sentence": "Reusable modular web configuration portal for ESP32 and ESP8266.",
+      "paragraph": "HTTP digest auth, a dynamic menu, a system Status page, and an Other page (OTA with firmware-marker validation, restart, backup, password change), plus a composition API (addPage / addJsonEndpoint / addPostHandler) for project-specific pages. Ships an optional, opt-in network-configuration module.",
+      "website": "https://github.com/soosp/AsyncConfigPortal",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/soosp/AsyncConfigPortal.git",
+      "dependencies": [
+        {
+          "name": "ESP Async WebServer"
+        },
+        {
+          "name": "Async TCP"
+        },
+        {
+          "name": "ESP Async TCP"
+        },
+        {
+          "name": "HttpDigestAuth"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncConfigPortal-0.19.1.zip",
+      "archiveFileName": "AsyncConfigPortal-0.19.1.zip",
+      "size": 233498,
+      "checksum": "SHA-256:c2b2621bbb708e56a42e25daedf35dfc442464ced92ac620a41baa4208189ed8"
+    },
+    {
       "name": "AsyncWiFiPortal",
       "version": "0.1.0",
       "author": "soosp",
@@ -1425949,6 +1426734,27 @@
       "checksum": "SHA-256:43455cec893a70db418df1ece50f6daa584b22c78bde92b677a4dc5271dedbb0"
     },
     {
+      "name": "SparkFun u-blox GNSS v4",
+      "version": "4.1.3",
+      "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
+      "maintainer": "SparkFun Electronics \u003csparkfun.com\u003e",
+      "sentence": "Library for I2C, Serial and SPI Communication with u-blox GNSS modules\u003cbr/\u003e\u003cbr/\u003e",
+      "paragraph": "An Arduino Library to support the latest u-blox GNSS modules, using both NMEA and UBX protocols over I2C, Serial and SPI.\u003cbr/\u003e\u003cbr/\u003eUseful for interfacing to the \u003ca href=\"https://www.sparkfun.com/sparkfun-allband-gnss-rtk-breakout-zed-x20p-qwiic.html\"\u003eSparkFun Allband GNSS RTK Breakout - ZED-X20P (GPS-28871)\u003c/a\u003e.\u003cbr/\u003e",
+      "website": "https://github.com/sparkfun/SparkFun_u-blox_GNSS_v4",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/sparkfun/SparkFun_u-blox_GNSS_v4.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_u_blox_GNSS_v4-4.1.3.zip",
+      "archiveFileName": "SparkFun_u_blox_GNSS_v4-4.1.3.zip",
+      "size": 802969,
+      "checksum": "SHA-256:4ccdc5a7b12ceda07023cf727fee964fb91f8735fa82ee8d2514ec522c22ab58"
+    },
+    {
       "name": "SerialRPC",
       "version": "0.1.0",
       "author": "Paolo Bosetti",
@@ -1428809,6 +1429615,48 @@
       "checksum": "SHA-256:8d6ea5a138442aa93d2015e3cf845edcd5989d36075c82c37663da46b4b23b6a"
     },
     {
+      "name": "OpenEmbeddedProbe",
+      "version": "0.0.66",
+      "author": "Open Embedded Probe contributors",
+      "maintainer": "Open Embedded Probe contributors",
+      "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+      "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+      "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Open-Embedded-Probe/oep-probe-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.66.zip",
+      "archiveFileName": "OpenEmbeddedProbe-0.0.66.zip",
+      "size": 1231772,
+      "checksum": "SHA-256:2d54c59edf739a38c523816225b9e4ab721e3ccada3a241078e11bcbe6d4979f"
+    },
+    {
+      "name": "OpenEmbeddedProbe",
+      "version": "0.0.67",
+      "author": "Open Embedded Probe contributors",
+      "maintainer": "Open Embedded Probe contributors",
+      "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+      "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+      "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Open-Embedded-Probe/oep-probe-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.67.zip",
+      "archiveFileName": "OpenEmbeddedProbe-0.0.67.zip",
+      "size": 1233696,
+      "checksum": "SHA-256:330232e34da68bdc95597267ef0294bd01fa257906129d7c28f6975edbcef66f"
+    },
+    {
       "name": "MPU9250-DMP",
       "version": "1.0.0",
       "author": "Renzo Mischianti \u003crenzo.mischianti@gmail.com\u003e",
@@ -1429970,6 +1430818,48 @@
       "archiveFileName": "ArnoTek_Debug-1.0.3.zip",
       "size": 267331,
       "checksum": "SHA-256:b9e843d124167fce42359cdbd92e108dc3bbba510eab68a42073336831cd1ad0"
+    },
+    {
+      "name": "ArnoTek_Debug",
+      "version": "1.0.4",
+      "author": "Anthony Arnovitz, aarnovitz@arnotek.com",
+      "maintainer": "Anthony Arnovitz, aarnovitz@arnotek.com",
+      "sentence": "Conditional debugging utility for Arduino",
+      "paragraph": "This utility conditionally generates Arduino C++ debugging statements.",
+      "website": "https://github.com/AJArnovitz/ArnoTek_Debug",
+      "category": "Other",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/AJArnovitz/ArnoTek_Debug.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/AJArnovitz/ArnoTek_Debug-1.0.4.zip",
+      "archiveFileName": "ArnoTek_Debug-1.0.4.zip",
+      "size": 267309,
+      "checksum": "SHA-256:17dee51d56e052f00d782226dfe91fc2ecdee844059f07dd8e0fb8105e440b93"
+    },
+    {
+      "name": "ArnoTek_Debug",
+      "version": "1.0.5",
+      "author": "Anthony Arnovitz, aarnovitz@arnotek.com",
+      "maintainer": "Anthony Arnovitz, aarnovitz@arnotek.com",
+      "sentence": "Conditional debugging utility for Arduino",
+      "paragraph": "This utility conditionally generates Arduino C++ debugging statements.",
+      "website": "https://github.com/AJArnovitz/ArnoTek_Debug",
+      "category": "Other",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/AJArnovitz/ArnoTek_Debug.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/AJArnovitz/ArnoTek_Debug-1.0.5.zip",
+      "archiveFileName": "ArnoTek_Debug-1.0.5.zip",
+      "size": 267231,
+      "checksum": "SHA-256:ada61befeed621a1c1ca710d7df29e5f7a43dd1e0853d7c278a817494a650898"
     },
     {
       "name": "RTC_I2C",
@@ -1435203,6 +1436093,72 @@
       "archiveFileName": "Railuino-0.14.2.zip",
       "size": 358992,
       "checksum": "SHA-256:57beb18d1c8aca95066cb7c387b7beb61716833a86244828841f81188c2b5823"
+    },
+    {
+      "name": "Railuino",
+      "version": "0.16.0",
+      "author": "Joerg Pleumann, Christophe Bobille, Uwe Monreal",
+      "maintainer": "Christophe Bobille",
+      "sentence": "Control a Märklin layout through its CAN bus (Gleisbox, MS2, CS2) from an ESP32 or an Arduino with an MCP2515.",
+      "paragraph": "Locomotives (MM2, MFX, DCC), functions, turnouts and accessories, decoder CVs, S88 feedback. Based on Railuino 0.9 by Joerg Pleumann.",
+      "website": "https://github.com/BOBILLEChristophe/Railuino",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/BOBILLEChristophe/Railuino.git",
+      "providesIncludes": [
+        "Railuino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ACAN_ESP32"
+        },
+        {
+          "name": "ACAN2515"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/BOBILLEChristophe/Railuino-0.16.0.zip",
+      "archiveFileName": "Railuino-0.16.0.zip",
+      "size": 379473,
+      "checksum": "SHA-256:b524a51ee94af42bd7dcb74f8c596e3ec336e0c23d9e55591e61efe242bd4479"
+    },
+    {
+      "name": "Railuino",
+      "version": "0.17.0",
+      "author": "Joerg Pleumann, Christophe Bobille, Uwe Monreal",
+      "maintainer": "Christophe Bobille",
+      "sentence": "Control a Märklin layout through its CAN bus (Gleisbox, MS2, CS2) from an ESP32 or an Arduino with an MCP2515.",
+      "paragraph": "Locomotives (MM2, MFX, DCC), functions, turnouts and accessories, decoder CVs, S88 feedback. Based on Railuino 0.9 by Joerg Pleumann.",
+      "website": "https://github.com/BOBILLEChristophe/Railuino",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/BOBILLEChristophe/Railuino.git",
+      "providesIncludes": [
+        "Railuino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ACAN_ESP32"
+        },
+        {
+          "name": "ACAN2515"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/BOBILLEChristophe/Railuino-0.17.0.zip",
+      "archiveFileName": "Railuino-0.17.0.zip",
+      "size": 402360,
+      "checksum": "SHA-256:986de97fa740e43805087d38b431038915a5804782eee1a74e6dbfe4b1fcfd6e"
     },
     {
       "name": "WisBlockLoRaWAN",
@@ -1445635,6 +1446591,33 @@
       "checksum": "SHA-256:7b69c5bbf13610a18d11b1d34822efaa7d0ffa7286ee80d795fc1105a62fc7be"
     },
     {
+      "name": "CZ-N706B-Arduino",
+      "version": "0.0.6",
+      "author": "CodeZoo",
+      "maintainer": "CodeZoo \u003crooney.jang@codezoo.co.kr\u003e",
+      "sentence": "AT command support and examples for the CodeZoo CZ-N706B modem on UNO R4, ESP32 and ESP32-S3, Zephyr.",
+      "paragraph": "Shared UART and power control with 21 examples for module checks, network setup and monitoring, files, certificates, TCP/UDP, TLS, Gmail SMTP, HTTP/HTTPS, downloads, MQTT, AWS IoT and time synchronization. Supports UNO R4, ESP32 Dev Module and ESP32S3 Dev Module.",
+      "website": "https://www.codezoo.co.kr/n706b.html",
+      "category": "Communication",
+      "architectures": [
+        "renesas_uno",
+        "esp32",
+        "zephyr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/codezoo-ltd/CZ-N706B-Arduino.git",
+      "providesIncludes": [
+        "ModemAT.h",
+        "ModemPower.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/codezoo-ltd/CZ_N706B_Arduino-0.0.6.zip",
+      "archiveFileName": "CZ_N706B_Arduino-0.0.6.zip",
+      "size": 284549,
+      "checksum": "SHA-256:093d3f75c37bd1d7372aca03f7b276e112318d7d3ffde65f295995d26864703d"
+    },
+    {
       "name": "NiroTronixMotorDriver",
       "version": "1.0.0",
       "author": "NiroTronix \u003csupport@nirotronix.com\u003e",
@@ -1449588,6 +1450571,36 @@
       "archiveFileName": "Arduino_RouterBridge_ROS-0.0.2.zip",
       "size": 102982,
       "checksum": "SHA-256:a5caa0941376e52e6017a93d5de97af2e0c1d3867a7eb695963d704cacdf9d06"
+    },
+    {
+      "name": "Arduino_RouterBridge_ROS",
+      "version": "0.0.3",
+      "author": "Lucio Rossi, Giovanni Bruno, Arduino",
+      "maintainer": "Arduino",
+      "sentence": "An Arduino_RouterBridge based ROS 2 bridge",
+      "paragraph": "This library provides a simple ROS 2 bridge for ArduinoCore_Zephyr boards (UNO Q, Ventuno Q)",
+      "website": "https://github.com/arduino-libraries/Arduino_RouterBridge_ROS",
+      "category": "Uncategorized",
+      "architectures": [
+        "zephyr"
+      ],
+      "types": [
+        "Arduino"
+      ],
+      "repository": "https://github.com/arduino-libraries/Arduino_RouterBridge_ROS.git",
+      "dependencies": [
+        {
+          "name": "Arduino_RouterBridge"
+        },
+        {
+          "name": "Arduino_RPClite",
+          "version": "\u003e=0.3.1"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/arduino-libraries/Arduino_RouterBridge_ROS-0.0.3.zip",
+      "archiveFileName": "Arduino_RouterBridge_ROS-0.0.3.zip",
+      "size": 112095,
+      "checksum": "SHA-256:60c08c1629ed34481c1dec1579f95580359673af5b3fdb04a74e24d1b3676ce7"
     },
     {
       "name": "DevLab_AudioInput",
@@ -1455771,6 +1456784,30 @@
       "checksum": "SHA-256:c341a31983e4790b3f1c6344c7895037156d94589cf77a675d974e232384560c"
     },
     {
+      "name": "SparkFun SSD168x Library",
+      "version": "1.0.2",
+      "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
+      "maintainer": "SparkFun Electronics \u003csparkfun.com\u003e",
+      "sentence": "Library for SSD1680 / SSD1681 e-paper displays on SPI",
+      "paragraph": "A library to support SSD1680 / SSD1681 e-paper displays (e.g. the GoodDisplay GDEM0097T61 and GDEY0154D67) using SPI. Builds as an Arduino Library and as an Espressif ESP-IDF Component.",
+      "website": "https://github.com/sparkfun/SparkFun_SSD168x_Library",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/sparkfun/SparkFun_SSD168x_Library.git",
+      "providesIncludes": [
+        "SparkFun_SSD168x_Library.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_SSD168x_Library-1.0.2.zip",
+      "archiveFileName": "SparkFun_SSD168x_Library-1.0.2.zip",
+      "size": 591319,
+      "checksum": "SHA-256:b6e05c0775fe9dd2b814b1abbd6674ccc2cc84d0b31aa524890fe5d940bb1ad9"
+    },
+    {
       "name": "BoxIO",
       "version": "1.2.3",
       "author": "Box IO",
@@ -1456862,6 +1457899,30 @@
       "checksum": "SHA-256:599270622588fdddd51ac9759bd3b89a2fd08258a211beb4e2d99dab52004e5f"
     },
     {
+      "name": "ESP32Syslog",
+      "version": "1.5.0",
+      "author": "jnovonj",
+      "maintainer": "jnovonj",
+      "sentence": "Thread-safe Syslog client for ESP32 supporting RFC 3164 and RFC 5424 with offline buffering.",
+      "paragraph": "Lightweight, zero-heap UDP Syslog library for ESP32 with FreeRTOS thread-safety, offline circular buffer with event timestamps, RFC 5424 structured data and sequenceId tracking, non-blocking pacing, and injectable Stream mirroring.",
+      "website": "https://github.com/jnovonj/ESP32Syslog",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jnovonj/ESP32Syslog.git",
+      "providesIncludes": [
+        "ESP32Syslog.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/jnovonj/ESP32Syslog-1.5.0.zip",
+      "archiveFileName": "ESP32Syslog-1.5.0.zip",
+      "size": 21354,
+      "checksum": "SHA-256:d8fdf40708b4c6033e9e8f2094c4fb83aef79bcc02cf0bf5e620860472fa7fd5"
+    },
+    {
       "name": "MotorControl",
       "version": "1.0.0",
       "author": "MotorControl Library",
@@ -1457717,6 +1458778,41 @@
       "archiveFileName": "roo_pb-1.0.0.zip",
       "size": 540320,
       "checksum": "SHA-256:fc4fcb5d3ffc54440a0b6a978d96ef598c856f856ec7daf12461510366349049"
+    },
+    {
+      "name": "roo_pb",
+      "version": "1.0.1",
+      "author": "Dejwk \u003cdejwk.oss@gmail.com\u003e",
+      "maintainer": "Dejwk \u003cdejwk.oss@gmail.com\u003e",
+      "sentence": "Lightweight C++ protocol buffers with independent generation and explicit storage.",
+      "paragraph": "MIT-licensed C++17 protobuf support over roo_io, with byte buffers and bounded, dynamic or callback-backed fields. Requires roo_io 2.4.0 or newer.",
+      "website": "https://github.com/dejwk/roo_pb",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dejwk/roo_pb.git",
+      "providesIncludes": [
+        "roo_pb.h"
+      ],
+      "dependencies": [
+        {
+          "name": "roo_backport"
+        },
+        {
+          "name": "roo_logging"
+        },
+        {
+          "name": "roo_io"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dejwk/roo_pb-1.0.1.zip",
+      "archiveFileName": "roo_pb-1.0.1.zip",
+      "size": 540986,
+      "checksum": "SHA-256:fa998bcea5ba7f9ec256fb2dd8d6f493032a9b867f01a16fb21549d674f7b29a"
     },
     {
       "name": "roo_rtc",
@@ -1460707,6 +1461803,36 @@
       "checksum": "SHA-256:708416c7016926cc92c52163af15610607556185ae8f4fda254a1978f49e5a07"
     },
     {
+      "name": "BleKbdHost",
+      "version": "0.2.0",
+      "author": "lwgena",
+      "maintainer": "lwgena",
+      "sentence": "Non-blocking BLE HID Keyboard Host (HOGP) library for ESP32 using NimBLE-Arduino.",
+      "paragraph": "It lets you connect Bluetooth Low Energy keyboards to your ESP32 projects in a few lines of code. You provide your own UI for pairing, using simple hooks for your buttons, LEDs, or display.",
+      "website": "https://github.com/tinyalg/BleKbdHost",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tinyalg/BleKbdHost-Arduino.git",
+      "providesIncludes": [
+        "BleKbdHost.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "\u003e=2.5.2"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.2.0.zip",
+      "archiveFileName": "BleKbdHost-0.2.0.zip",
+      "size": 24395,
+      "checksum": "SHA-256:57c52993234242950f4f8258e985e44966ca74d03fd13df59b91d79d7fd244aa"
+    },
+    {
       "name": "nulllab_aq01",
       "version": "1.0.0",
       "author": "anka",
@@ -1460875,6 +1462001,54 @@
       "checksum": "SHA-256:4bd21942e6d0d53501f1707ca6e6ffd1eafd1c90b0ee8ae8b0913e832ee81b7c"
     },
     {
+      "name": "ACZCPWM",
+      "version": "1.2.0",
+      "author": "Warren MacEvoy",
+      "maintainer": "Warren MacEvoy",
+      "sentence": "AC zero-cross solid state relay controller.",
+      "paragraph": "ACZCPWM precisely controls zero-cross solid state relays in whole AC cycles, using bit-reversal dithered PWM or first-order sigma-delta, driven by an isolated zero-cross detector, with a fail-safe that turns outputs off if crossings stop.  It is NOT suitable for non-zero-cross relays.",
+      "website": "https://github.com/wmacevoy/ACZCPWM",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/wmacevoy/ACZCPWM.git",
+      "providesIncludes": [
+        "ACZCPWM.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/wmacevoy/ACZCPWM-1.2.0.zip",
+      "archiveFileName": "ACZCPWM-1.2.0.zip",
+      "size": 35660,
+      "checksum": "SHA-256:f05b35fda623b2dd841bed5d5f30ac74f599b563994ef7b73be41eb9ec355e2a"
+    },
+    {
+      "name": "ACZCPWM",
+      "version": "1.2.1",
+      "author": "Warren MacEvoy",
+      "maintainer": "Warren MacEvoy",
+      "sentence": "AC zero-cross solid state relay controller.",
+      "paragraph": "ACZCPWM precisely controls zero-cross solid state relays in whole AC cycles, using bit-reversal dithered PWM or first-order sigma-delta, driven by an isolated zero-cross detector, with a fail-safe that turns outputs off if crossings stop.  It is NOT suitable for non-zero-cross relays.",
+      "website": "https://github.com/wmacevoy/ACZCPWM",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/wmacevoy/ACZCPWM.git",
+      "providesIncludes": [
+        "ACZCPWM.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/wmacevoy/ACZCPWM-1.2.1.zip",
+      "archiveFileName": "ACZCPWM-1.2.1.zip",
+      "size": 36267,
+      "checksum": "SHA-256:dfab84fc29beccb8afd0636c89207951ec063e47e7667f26d24bc8d53d28fe9b"
+    },
+    {
       "name": "HotplateCore",
       "version": "1.2.0",
       "author": "Loic",
@@ -1460899,6 +1462073,140 @@
       "archiveFileName": "HotplateCore-1.2.0.zip",
       "size": 24986,
       "checksum": "SHA-256:8805f283ff3d0aaa73a75208141b37f8e48afa84a5c08614703b89d1ba60cc48"
+    },
+    {
+      "name": "MegaOpcua",
+      "version": "0.11.6",
+      "author": "MegaOpcua Project Contributors",
+      "maintainer": "MegaOpcua Project Contributors \u003cmegaopcua@example.com\u003e",
+      "sentence": "OPC UA server for Arduino Mega 2560 (Ethernet W5100/W5500), SecurityPolicy#None.",
+      "paragraph": "Streaming PROGMEM-driven OPC UA Binary server: HEL/OPN framing, secure channel, anonymous sessions, Browse, Read and Write over a 5-node address space with 5 live scalar variables. Runs in about 33 KB of Flash and 2.6 KB of SRAM on a Mega 2560; no dynamic allocation. Verified against opcua-asyncio with 63 host tests (AddressSanitizer clean).",
+      "website": "https://github.com/megaopcua/megaopcua",
+      "category": "Communication",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/CostelloTechnical/MegaOpcua.git",
+      "providesIncludes": [
+        "MegaOpcua.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/CostelloTechnical/MegaOpcua-0.11.6.zip",
+      "archiveFileName": "MegaOpcua-0.11.6.zip",
+      "size": 51902,
+      "checksum": "SHA-256:02144c483fc76c6e923c90dbd29cc30bbfd0c64ef1f798f8028819891529ea32"
+    },
+    {
+      "name": "DevLab_SCD4x",
+      "version": "1.1.0",
+      "author": "Sensirion, UNIT Electronics",
+      "maintainer": "Jonathan Mejorado",
+      "sentence": "DevLab library for the Sensirion SCD4x CO2, temperature and humidity sensors over I2C.",
+      "paragraph": "The DevLab_SCD4x class handles the I2C bus, the command protocol and the CRC, and provides periodic and single-shot measurement, calibration settings and power control for the SCD40, SCD41, SCD42 and SCD43.",
+      "website": "https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/UNIT-Electronics-MX/unit_fork_devlab_scd4x_library.git",
+      "providesIncludes": [
+        "DevLab_SCD4x.h"
+      ],
+      "dependencies": [
+        {
+          "name": "DevLab_Interface",
+          "version": "\u003e=1.3.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_SCD4x-1.1.0.zip",
+      "archiveFileName": "DevLab_SCD4x-1.1.0.zip",
+      "size": 2741350,
+      "checksum": "SHA-256:150519e9fa6dc1b6bbfcc1a29ac7d7cec21b32d7dece8b39afc10c9afc38f770"
+    },
+    {
+      "name": "SparkFun Iridium 9604",
+      "version": "1.0.0",
+      "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
+      "maintainer": "SparkFun Electronics \u003csparkfun.com\u003e",
+      "sentence": "Library for the Iridium 9604 Hybrid LTE-M Cellular + Iridium Satellite (SBD) + GNSS IoT module\u003cbr/\u003e\u003cbr/\u003e",
+      "paragraph": "An Arduino library (and Espressif ESP-IDF Component) for the Iridium 9604 IoT module, as used on the SparkFun RockBLOCK 9604 Shield. Supports Iridium Short Burst Data (SBD) satellite messaging, the built-in GNSS (with NMEA messages delivered as URCs and by-name field extraction), and LTE-M cellular: TCP and UDP sockets, HTTP, MQTT, FTP, SMS and more.\u003cbr/\u003e",
+      "website": "https://github.com/sparkfun/SparkFun_Iridium_9604_Library",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/sparkfun/SparkFun_Iridium_9604_Library.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_Iridium_9604-1.0.0.zip",
+      "archiveFileName": "SparkFun_Iridium_9604-1.0.0.zip",
+      "size": 1079569,
+      "checksum": "SHA-256:92b2d5add0edcc54dffcdd1994757fdbf9b1f5780271d3cb1321e20ff652754c"
+    },
+    {
+      "name": "AgriQLEdge",
+      "version": "3.10.1",
+      "author": "Sbruice Singh / ASPF",
+      "maintainer": "Sbruice Singh / ASPF",
+      "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
+      "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI) and RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350). Not for AVR or Xtensa ESP32/S2/S3.",
+      "website": "https://agriculture-service-of-product-farm.github.io/AgriQL/embedded/",
+      "category": "Data Storage",
+      "architectures": [
+        "samd",
+        "sam",
+        "mbed_nano",
+        "mbed_portenta",
+        "mbed_giga",
+        "mbed_rp2040",
+        "rp2040",
+        "renesas_uno",
+        "renesas_portenta",
+        "esp32",
+        "stm32",
+        "nrf52"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge.git",
+      "providesIncludes": [
+        "AgriQLEdge.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.1.zip",
+      "archiveFileName": "AgriQLEdge-3.10.1.zip",
+      "size": 512729,
+      "checksum": "SHA-256:daa34f590e402e5a60bbf6715bf0652b47227c67ac2e881712d4877eaf7675a6"
+    },
+    {
+      "name": "TEXHOUM_ALPHABOT",
+      "version": "1.0.0",
+      "author": "TEXHOUM",
+      "maintainer": "TEXHOUM",
+      "sentence": "Waveshare Alphabot (v1, arduino UNO)",
+      "paragraph": "Управление движением, сервомотором и УЗ дальномером | Motion control, servo motor, and ultrasonic distance sensor",
+      "website": "https://github.com/TEXHOUM/TEXHOUM_ALPHABOT",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/TEXHOUM/ALPHABOT.git",
+      "providesIncludes": [
+        "TEXHOUM_ALPHABOT.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/TEXHOUM/TEXHOUM_ALPHABOT-1.0.0.zip",
+      "archiveFileName": "TEXHOUM_ALPHABOT-1.0.0.zip",
+      "size": 25008,
+      "checksum": "SHA-256:9c95025e5b8f1dc1bba879cbbec38baaa0dcf5c33056e6274effb2fb75ec38c6"
     }
   ]
 }
