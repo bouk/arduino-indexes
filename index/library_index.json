@@ -290161,6 +290161,44 @@
       "checksum": "SHA-256:85586141bfb092f189096250b46f6c101264bb1407c140a61bb6f1c12f999836"
     },
     {
+      "name": "ThingsBoard",
+      "version": "0.15.1",
+      "author": "ThingsBoard Team",
+      "maintainer": "ThingsBoard Team",
+      "sentence": "ThingsBoard library for Arduino.",
+      "paragraph": "Arduino library to connect with ThingsBoard IoT Platform over MQTT or HTTP/S",
+      "website": "https://github.com/thingsboard/thingsboard-client-sdk",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/thingsboard/thingsboard-client-sdk.git",
+      "providesIncludes": [
+        "ThingsBoard.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson",
+          "version": "=6.21.5"
+        },
+        {
+          "name": "TBPubSubClient",
+          "version": "\u003e=2.11.0"
+        },
+        {
+          "name": "ArduinoHttpClient",
+          "version": "\u003e=0.6.1"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/thingsboard/ThingsBoard-0.15.1.zip",
+      "archiveFileName": "ThingsBoard-0.15.1.zip",
+      "size": 331153,
+      "checksum": "SHA-256:ba7b5fa77a44ec537bcb927f94c7b82e3f2345c0137275df701345ba5f77f784"
+    },
+    {
       "name": "FuGPS Library",
       "version": "1.0.0",
       "author": "Mariusz Kacki \u003cmariusz@kacki.pl\u003e",
@@ -855021,6 +855059,30 @@
       "checksum": "SHA-256:58927bb069c10142e50f3078e57e5fd283c77966e5e79b23e16a561394ebc518"
     },
     {
+      "name": "SmoothProgress",
+      "version": "1.1.0",
+      "author": "Dejan Gjorgjevikj \u003cdejan.gjorgjevikj@gmail.com\u003e",
+      "maintainer": "Dejan Gjorgjevikj \u003cdejan.gjorgjevikj@gmail.com\u003e",
+      "sentence": "Smooth (pixel-by-pixel) horizontal and vertical progress bars for character LCD displays (16x2, 20x4, ...).",
+      "paragraph": "Allows showing up to 4 independent smooth progress bars on a single character LCD displays like 1602, 2004, 1604, ... Supports horizontal and vertical progress bars. Supports several (predefined) or user defined visual styles for the progress bars. Enables storing data for the styles in RAM or FLASH (PROGMEM). Uses LiquidCrystal (LiquidCrystal_I2C, hd44780), or mostly any library for character LCD displays that use Hitachi HD44780 or compatible controller that implements write(uint8_t), setCursor(uint8_t, uint8_t) and createChar(uint8_t, uint8_t[]) member functions. Supports parallel use of multiple character LCD displays.",
+      "website": "https://github.com/Gjorgjevikj/SmoothProgress.git",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Gjorgjevikj/SmoothProgress.git",
+      "providesIncludes": [
+        "SmoothProgress.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Gjorgjevikj/SmoothProgress-1.1.0.zip",
+      "archiveFileName": "SmoothProgress-1.1.0.zip",
+      "size": 294301,
+      "checksum": "SHA-256:96600a62e762b082156a2cc7e5dc3ceab487843a3a27b95ba0910bc21ba568c8"
+    },
+    {
       "name": "RMDX",
       "version": "1.0.0",
       "author": "Matthieu Vigne",
@@ -881722,6 +881784,31 @@
       "archiveFileName": "ERa-1.6.4.zip",
       "size": 2585004,
       "checksum": "SHA-256:832cd462904277e6760f8b9758df02ce942c51296fa99e0229e93a6653054d30"
+    },
+    {
+      "name": "ERa",
+      "version": "1.6.5",
+      "author": "EoH Ltd",
+      "maintainer": "EoH Ltd \u003cinfo@eoh.io\u003e",
+      "license": "MIT",
+      "sentence": "E-Ra by EoH. An IoT Market Enabler!",
+      "paragraph": "It supports WiFi, Ethernet, Zigbee, Modbus, Serial. Works with boards like Arduino, ESP8266, ESP32, STM32, Raspberry Pi...",
+      "website": "https://e-ra.io",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/eoh-jsc/era-lib.git",
+      "providesIncludes": [
+        "ERa.hpp"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/eoh-jsc/ERa-1.6.5.zip",
+      "archiveFileName": "ERa-1.6.5.zip",
+      "size": 2586740,
+      "checksum": "SHA-256:143c69a47f78f2b3491e94967db35d3450654e906b83946a3ecd97bed4e84ba8"
     },
     {
       "name": "OSS-EC_TDK_CHS-UPS_UPR_UGS_UGR_00000057",
@@ -918523,6 +918610,30 @@
       "checksum": "SHA-256:e176ba945e9edced9874ee88d02e08bb683da005a5dc58992c9affbc18951eaf"
     },
     {
+      "name": "tdslite",
+      "version": "0.10.0",
+      "author": "mkg \u003chello@mkg.dev\u003e",
+      "maintainer": "mkg \u003chello@mkg.dev\u003e",
+      "sentence": "A lightweight MSSQL connector/TDS driver for embedded devices.",
+      "paragraph": "Lightweight, platform independent Microsoft SQL server connector / MS-TDS implementation written in pure C++11 that can work with just 2kB of SRAM. Built around C++s zero cost / only pay for what you use mantra. The implementation is based on Microsoft `MS-TDS: Tabular Data Stream Protocol` technical specification (revision number 33). Works with Arduino, ESP32 and ESP8266 boards, over Ethernet or WiFi.",
+      "website": "https://tdslite.github.io/tdslite/",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tdslite/tdslite.git",
+      "providesIncludes": [
+        "tdslite.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tdslite/tdslite-0.10.0.zip",
+      "archiveFileName": "tdslite-0.10.0.zip",
+      "size": 5243261,
+      "checksum": "SHA-256:6fbd9096f1a164f90edd165e0a05347fe537763dbf58e1644ab8e5af51003fb6"
+    },
+    {
       "name": "SimpleDCMotor",
       "version": "1.0.0",
       "author": "Simplefoc \u003cinfo@simplefoc.com\u003e",
@@ -940972,6 +941083,28 @@
       "archiveFileName": "nrf_to_nrf-1.7.2.zip",
       "size": 91554,
       "checksum": "SHA-256:a72d9a3e6c832e323c2300c3fb173cba75eeb753dcd6f48d62b38cc298a8a142"
+    },
+    {
+      "name": "nrf_to_nrf",
+      "version": "1.7.3",
+      "author": "TMRh20",
+      "maintainer": "TMRh20",
+      "sentence": "OSI Layer 2 - NRF52x to NRF24L01+ ESB communication",
+      "paragraph": "Communicate to \u0026 from both NRF52x and NRF24L01+ using the API of the RF24 library",
+      "website": "https://github.com/TMRh20/nrf_to_nrf",
+      "category": "Communication",
+      "architectures": [
+        "nordicnrf52",
+        "nrf52"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/TMRh20/nrf_to_nrf.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/TMRh20/nrf_to_nrf-1.7.3.zip",
+      "archiveFileName": "nrf_to_nrf-1.7.3.zip",
+      "size": 97300,
+      "checksum": "SHA-256:734656581884636b8a9bc09231c983f3dd482314fb55102e108254c4d32ffa97"
     },
     {
       "name": "ConfigAssist",
@@ -1016497,6 +1016630,33 @@
       "archiveFileName": "SparkFun_UM980_Triband_RTK_GNSS_Arduino_Library-2.0.2.zip",
       "size": 128895,
       "checksum": "SHA-256:51a558801f47a409d9320e26c0b260e53d6b82d956c8697f85ef7cdeb37c194f"
+    },
+    {
+      "name": "SparkFun UM980 Triband RTK GNSS Arduino Library",
+      "version": "2.0.3",
+      "author": "SparkFun Electronics",
+      "maintainer": "SparkFun Electronics \u003csparkfun.com\u003e",
+      "sentence": "Library for Serial Communication and Configuration of the UM980",
+      "paragraph": "This is a library to control Unicore GNSS receivers, with a focus on the UM980 Triband receiver. Other receivers in the same family should work: UM982, UM960, UM960L, etc. The UM980 is a 1408-Channel GNSS Receiver based on the Nebulas IV™ that is able to simultaneously track GPS L1/L2/L5, GLONASS L1/L2/L3, Galileo E1/E5a/E5b/E6, Beidou B1I/B2I/B3I/B1C/B2a/B2b, QZSS L1/L2/L5, and SBAS. This library is ideal for interfacing to the \u003ca href=\"https://www.sparkfun.com/products/23286\"\u003eSparkFun Triband GNSS RTK Breakout - UM980\u003c/a\u003e.\u003cbr/\u003e",
+      "website": "https://github.com/sparkfun/SparkFun_Unicore_GNSS_Arduino_Library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/sparkfun/SparkFun_Unicore_GNSS_Arduino_Library.git",
+      "dependencies": [
+        {
+          "name": "SparkFun Extensible Message Parser",
+          "version": "\u003e=2.0.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_UM980_Triband_RTK_GNSS_Arduino_Library-2.0.3.zip",
+      "archiveFileName": "SparkFun_UM980_Triband_RTK_GNSS_Arduino_Library-2.0.3.zip",
+      "size": 129207,
+      "checksum": "SHA-256:319c0d6c4e692e562c8367df54fead665256a2f22c80a749aa3c8dc18e2eefcb"
     },
     {
       "name": "CoreX",
@@ -1153042,6 +1153202,78 @@
       "checksum": "SHA-256:1cd3d1c95ea882e33a0415fcdbb9e124d78e2e7e7cf72b0ce6b23a1674ef25a2"
     },
     {
+      "name": "AMY Synthesizer",
+      "version": "1.2.213",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.213.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.213.zip",
+      "size": 44719907,
+      "checksum": "SHA-256:ac65c665e306e940cb696ff1146b8ec48b4b7f41129f7f52212527d5a77a3e44"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.214",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.214.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.214.zip",
+      "size": 44722864,
+      "checksum": "SHA-256:7ecbf741e163d578efccc5bf904ed2b37a275baaf6e515176e04fa173eb43ac1"
+    },
+    {
       "name": "ArduboyI2C",
       "version": "2.0.3",
       "author": "sub1inear",
@@ -1194694,6 +1194926,30 @@
       "archiveFileName": "Dev_Device_Pins-0.0.6.zip",
       "size": 51439,
       "checksum": "SHA-256:ab76b6ebd326cc101a92a15fe05ad26f1774bfc6027d91cb47fa074c338d6a21"
+    },
+    {
+      "name": "Dev Device Pins",
+      "version": "0.0.7",
+      "author": "Moon On Our Nation \u003cmoononournation@gmail.com\u003e",
+      "maintainer": "Moon On Our Nation \u003cmoononournation@gmail.com\u003e",
+      "sentence": "Pin definition header files for Arduino Dev Devices",
+      "paragraph": "This library aim for provide a naming standard of pin define marco that can share over various Arduino projects.",
+      "website": "https://github.com/moononournation/Dev_Device_Pins",
+      "category": "Other",
+      "architectures": [],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/moononournation/Dev_Device_Pins.git",
+      "dependencies": [
+        {
+          "name": "GFX Library for Arduino"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/moononournation/Dev_Device_Pins-0.0.7.zip",
+      "archiveFileName": "Dev_Device_Pins-0.0.7.zip",
+      "size": 58906,
+      "checksum": "SHA-256:fbb614f32a80a9354395e483c6e9b1257d1d3fcfebe70e2edc9604a50e7f877b"
     },
     {
       "name": "tinyServo85",
@@ -1259209,6 +1259465,27 @@
       "checksum": "SHA-256:c197c21534fbaf3aa35e217700852d801aead8cea8080fd4082a6e3b4b1a13ef"
     },
     {
+      "name": "FujitsuAC",
+      "version": "1.4.12",
+      "author": "Benas09 \u003cbenas.rag@gmail.com\u003e",
+      "maintainer": "Benas09 \u003cbenas.rag@gmail.com\u003e",
+      "sentence": "Allows ESP32 boards to control FujitsuAC's.",
+      "paragraph": "Replaces UTY-TFSXW1 dongle.",
+      "website": "https://github.com/Benas09/FujitsuAC",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Benas09/FujitsuAC.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Benas09/FujitsuAC-1.4.12.zip",
+      "archiveFileName": "FujitsuAC-1.4.12.zip",
+      "size": 33127411,
+      "checksum": "SHA-256:0371b4d0522fad1d874ddc590002dbe626fd0cbedd383bad260c4ddaddd6451e"
+    },
+    {
       "name": "BLE OTA Update",
       "version": "1.0.0",
       "author": "RaghavG1999",
@@ -1264900,6 +1265177,31 @@
       "archiveFileName": "ESP32_MCPWM-2.1.2.zip",
       "size": 138604,
       "checksum": "SHA-256:e9276ffbe62f0ffbcd01aeef6e0988946c524e874851520d5eee4f85a7f5fd05"
+    },
+    {
+      "name": "ESP32_MCPWM",
+      "version": "2.2.0",
+      "author": "Little Man Builds (Darren Osborne)",
+      "maintainer": "Little Man Builds \u003clittlemanbuilds@gmail.com\u003e",
+      "license": "MIT",
+      "sentence": "Explicit ESP32 MCPWM H-bridge control with drive, coast, brake, lifecycle results, fault handling and diagnostics.",
+      "paragraph": "Arduino-ESP32 motor driver with validated setup, explicit zero-demand behavior, deterministic output transitions, software and MCPWM peripheral fault paths, configurable coast and dither braking, runtime frequency changes, capture, coherent status, hardware readback, and focused ESP32-S3 examples.",
+      "website": "https://github.com/littlemanbuilds/ESP32_MCPWM",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/littlemanbuilds/ESP32_MCPWM.git",
+      "providesIncludes": [
+        "ESP32_MCPWM.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/littlemanbuilds/ESP32_MCPWM-2.2.0.zip",
+      "archiveFileName": "ESP32_MCPWM-2.2.0.zip",
+      "size": 166358,
+      "checksum": "SHA-256:ccf4ccfe4addce15046a3b308f1747e7d5ccf58b5cfbfc92185615343821c436"
     },
     {
       "name": "ToFFilter",
@@ -1277722,6 +1278024,148 @@
       "archiveFileName": "Frugal_IoT-2.0.18.zip",
       "size": 1344820,
       "checksum": "SHA-256:65642d17c3bcc60d1e92434e19ab7883e6b3e252f1589d884cc0b9ace784d8f7"
+    },
+    {
+      "name": "Frugal-IoT",
+      "version": "2.0.19",
+      "author": "Mitra Ardron",
+      "maintainer": "Mitra Ardron \u003cmitra@mitra.biz\u003e",
+      "sentence": "Platform for affordable sensors",
+      "paragraph": "The Frugal-IoT library implement an easy to use platform for a variety of sensors communicating over WiFi, LoRa, MQTT etc",
+      "website": "https://github.com/mitra42/frugal-iot",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mitra42/frugal-iot.git",
+      "providesIncludes": [
+        "Frugal-IoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "BH1750"
+        },
+        {
+          "name": "Button2"
+        },
+        {
+          "name": "DHTNEW"
+        },
+        {
+          "name": "HX711"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWireNg"
+        },
+        {
+          "name": "hd44780"
+        },
+        {
+          "name": "TinyGPSPlus"
+        },
+        {
+          "name": "ModbusMaster"
+        },
+        {
+          "name": "ESP Async WebServer"
+        },
+        {
+          "name": "Async TCP"
+        },
+        {
+          "name": "ESP Async TCP"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit SSD1306"
+        },
+        {
+          "name": "Adafruit SSD1327"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/mitra42/Frugal_IoT-2.0.19.zip",
+      "archiveFileName": "Frugal_IoT-2.0.19.zip",
+      "size": 1365340,
+      "checksum": "SHA-256:0ab415700e2179519690beb220b47afaca465060bb566658824e0e71db3ee3c7"
+    },
+    {
+      "name": "Frugal-IoT",
+      "version": "2.0.20",
+      "author": "Mitra Ardron",
+      "maintainer": "Mitra Ardron \u003cmitra@mitra.biz\u003e",
+      "sentence": "Platform for affordable sensors",
+      "paragraph": "The Frugal-IoT library implement an easy to use platform for a variety of sensors communicating over WiFi, LoRa, MQTT etc",
+      "website": "https://github.com/mitra42/frugal-iot",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mitra42/frugal-iot.git",
+      "providesIncludes": [
+        "Frugal-IoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "BH1750"
+        },
+        {
+          "name": "Button2"
+        },
+        {
+          "name": "DHTNEW"
+        },
+        {
+          "name": "HX711"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWireNg"
+        },
+        {
+          "name": "hd44780"
+        },
+        {
+          "name": "TinyGPSPlus"
+        },
+        {
+          "name": "ModbusMaster"
+        },
+        {
+          "name": "ESP Async WebServer"
+        },
+        {
+          "name": "Async TCP"
+        },
+        {
+          "name": "ESP Async TCP"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit SSD1306"
+        },
+        {
+          "name": "Adafruit SSD1327"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/mitra42/Frugal_IoT-2.0.20.zip",
+      "archiveFileName": "Frugal_IoT-2.0.20.zip",
+      "size": 1365424,
+      "checksum": "SHA-256:2a8fc44bb8af9c85d067ffaaef3d64a351b4c402649fc7fd7f39d43abca88708"
     },
     {
       "name": "FastLED_min",
@@ -1303036,6 +1303480,36 @@
       "checksum": "SHA-256:ae479d545f65bf37f331fe9e972a4629577a5658682640d2fc1b504d67b2b2a2"
     },
     {
+      "name": "InstantIoT",
+      "version": "2.1.0",
+      "author": "JeanLoick DT \u003cjeanloickdt@gmail.com\u003e",
+      "maintainer": "JeanLoick DT \u003cjeanloickdt@gmail.com\u003e",
+      "license": "MIT",
+      "sentence": "Arduino client for the InstantIoT mobile app — the board writes a value at an address, the app decides what it looks like.",
+      "paragraph": "Connects an ESP32, ESP8266 or Arduino Uno R4 WiFi to the InstantIoT mobile app — over the board's own Wi-Fi, through a server you host, or through the InstantIoT Cloud over TLS. One header, one object, one begin(): InstantIoT.begin(WiFiLink(ssid, pass), Cloud(token)). The board writes values at addresses I0..I255 and reacts to the ones written to it; whether a value is drawn as a gauge, a chart or a number is decided in the app, without reflashing. Declarative DSL at file scope: ISimpleButton(I0) { WHEN_PRESSED { ... } } and ISignal(I5, float setpoint) { ... } — no boilerplate. A setpoint survives a reboot: the server replays it on connect. Compact binary protocol, 14 bytes for a float, no dynamic memory. Bluetooth Classic, BLE and SoftwareSerial links ship in source as preview — the mobile app does not expose them yet (see README).",
+      "website": "https://github.com/jeanloickdt/InstantIoT",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "renesas_uno",
+        "samd",
+        "megaavr",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jeanloickdt/InstantIoT.git",
+      "providesIncludes": [
+        "InstantIoT.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/jeanloickdt/InstantIoT-2.1.0.zip",
+      "archiveFileName": "InstantIoT-2.1.0.zip",
+      "size": 188399,
+      "checksum": "SHA-256:8ba34729fd98b1d92c65ca3616121b27f82f72c09a61d5c615fe378cf46ad673"
+    },
+    {
       "name": "Inventronix",
       "version": "1.0.0",
       "author": "Jake Saunders \u003cjake@inventronix.club\u003e",
@@ -1309692,6 +1310166,27 @@
       "archiveFileName": "ProsecCoAP-5.1.0.zip",
       "size": 108012,
       "checksum": "SHA-256:123c7c89fe100c23e9d88aefba31edaaff25f4d915ec7a52add88ede198bfabf"
+    },
+    {
+      "name": "ProsecCoAP",
+      "version": "6.0.0",
+      "author": "Pasquale Lafiosca",
+      "maintainer": "Pasquale Lafiosca",
+      "sentence": "CoAP client/server library for Arduino-compatible hardware.",
+      "paragraph": "ProsecCoAP 🥂 is a lightweight implementation of a Constrained Application Protocol (CoAP) node, that includes client/server, request/response and the asynchronous observe pattern, enabling robust M2M communication for IoT projects.",
+      "website": "https://github.com/decadenza/ProsecCoAP",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/decadenza/ProsecCoAP.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/decadenza/ProsecCoAP-6.0.0.zip",
+      "archiveFileName": "ProsecCoAP-6.0.0.zip",
+      "size": 111753,
+      "checksum": "SHA-256:b1998e2a5ac48498a95f216c72fe91360cd456b74e7b481a61df3b5fc0669489"
     },
     {
       "name": "OpenWeatherMap",
@@ -1338488,6 +1338983,30 @@
       "checksum": "SHA-256:caa60e85b74704222abcf5f095bb7638047b238edc46b93dc7b1a7ba8d05f92a"
     },
     {
+      "name": "USBSnifferPIO_RP2040",
+      "version": "1.2.2",
+      "author": "Ângelo Moisés Alves",
+      "maintainer": "Ângelo Moisés Alves",
+      "sentence": "Passive USB 1.1 packet sniffer using the RP2040 PIO coprocessor.",
+      "paragraph": "Captures Low-Speed (1.5 Mbps) and Full-Speed (12 Mbps) USB packets through two GPIO inputs, without driving the bus. A 22-instruction PIO program recovers the bit clock, two chained DMA channels fill a ring of buffers with no gap, and a decoder that runs from SRAM checks NRZI, bit stuffing and CRC5/CRC16, then hands each packet to a callback as a USBPacket. Full-Speed capture needs dual-core mode, which splits the decoding between both cores. Requires the arduino-pico core 4.0 or later.",
+      "website": "https://github.com/angeloINTJ/USBSnifferPIO_RP2040",
+      "category": "Communication",
+      "architectures": [
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/angeloINTJ/USBSnifferPIO_RP2040.git",
+      "providesIncludes": [
+        "USBSnifferPIO_RP2040.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/angeloINTJ/USBSnifferPIO_RP2040-1.2.2.zip",
+      "archiveFileName": "USBSnifferPIO_RP2040-1.2.2.zip",
+      "size": 149189,
+      "checksum": "SHA-256:249596fdec32d815986858611c24c8199b0a59b7358e00af2ebccac49ad079b6"
+    },
+    {
       "name": "Hafid",
       "version": "1.0.0",
       "author": "Muh Hafid A",
@@ -1350960,6 +1351479,31 @@
       "archiveFileName": "xelp-0.4.0.zip",
       "size": 1065396,
       "checksum": "SHA-256:96eb0ee23fe5a07630ee2a47afd51965b83b0de62cd6a23636fa4a2c50911f4f"
+    },
+    {
+      "name": "xelp",
+      "version": "0.4.1",
+      "author": "M. A. Chatterjee \u003cdeftio@deftio.com\u003e",
+      "maintainer": "M. A. Chatterjee \u003cdeftio@deftio.com\u003e",
+      "sentence": "Tiny CLI and script interpreter for embedded systems. Under 4KB flash, zero malloc, multi-instance.",
+      "paragraph": "Gives any Arduino project an interactive serial command line with scriptable command dispatch, single-key menus, and pass-through mode. Works on AVR, ESP32, RP2040, SAMD, STM32, and any board with a Serial port. Includes a portable C++ wrapper (XelpCLI) and an Arduino layer (XelpArduino) bound to any Stream, with full Arduino Print.",
+      "website": "https://github.com/deftio/xelp",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/deftio/xelp.git",
+      "providesIncludes": [
+        "xelp.h",
+        "XelpArduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/deftio/xelp-0.4.1.zip",
+      "archiveFileName": "xelp-0.4.1.zip",
+      "size": 1074602,
+      "checksum": "SHA-256:e04a83e542d76d650ac6867600fed9cdd0d74fed6e3ac972dddcbd2050bc738c"
     },
     {
       "name": "IoTera",
@@ -1374685,6 +1375229,27 @@
       "archiveFileName": "Raphael-1.0.4.zip",
       "size": 6692,
       "checksum": "SHA-256:e31d6148c4ae699a94942dbb940f553d94890fd5e0d12368ee25132910fcbaee"
+    },
+    {
+      "name": "Raphael",
+      "version": "1.1.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Raphael v1 Mini Sumo Robot Controller Board Library",
+      "paragraph": "Official hardware library for the Robiduck Raphael v1 (ATmega328PB) board. Provides motor driver control, sensor reading, 12V NPN inputs, rotary switch, buzzer, button, and LiPo voltage monitoring.",
+      "website": "https://github.com/robiduck/Raphael",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/Raphael.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Raphael-1.1.0.zip",
+      "archiveFileName": "Raphael-1.1.0.zip",
+      "size": 7602,
+      "checksum": "SHA-256:817d524ade8e67331eb2608777cceb9b834f252afbcacc5abc780ca416db1bf7"
     },
     {
       "name": "SparkFun MCP4725 Arduino Library",
@@ -1407965,6 +1408530,41 @@
       "checksum": "SHA-256:f801c77937d3dd1435bf015134bc71a06f92ddeaf4e7f5a7626dfd32f0f9ad5e"
     },
     {
+      "name": "M5Unit-RS485",
+      "version": "0.2.1",
+      "author": "M5Stack",
+      "maintainer": "M5Stack",
+      "sentence": "Library for M5Stack UNIT RS485 using M5UnitUnified",
+      "paragraph": "Supports UnitRS485 (SKU:U034), HatRS485 (SKU:U067), Atomic RS485 Base (SKU:A131), and M5Stack Tab5 / ToughC5 built-in RS-485 for half-duplex RS485 serial communication via SP485EEN (auto-direction) or SIT3088 (manual DIR pin).",
+      "website": "https://github.com/m5stack/M5Unit-RS485",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/m5stack/M5Unit-RS485.git",
+      "providesIncludes": [
+        "M5UnitUnifiedRS485.h"
+      ],
+      "dependencies": [
+        {
+          "name": "M5UnitUnified"
+        },
+        {
+          "name": "M5Utility"
+        },
+        {
+          "name": "M5HAL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_RS485-0.2.1.zip",
+      "archiveFileName": "M5Unit_RS485-0.2.1.zip",
+      "size": 110878,
+      "checksum": "SHA-256:a3dd3eed31cd954775ea8c2a1bca61de6f5d43e84f88ef90b834b664c3af8ef3"
+    },
+    {
       "name": "M5Unit-LIGHT",
       "version": "0.0.1",
       "author": "M5Stack",
@@ -1421113,6 +1421713,36 @@
       "checksum": "SHA-256:5d6ad6f017d65612f40ae3c0b1629b2d3036d8a67363f222f124937dab715d63"
     },
     {
+      "name": "FlovaSDK",
+      "version": "0.6.3",
+      "author": "Flova",
+      "maintainer": "Flova",
+      "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+      "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+      "website": "https://github.com/flova-platform/flova-sdk",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/flova-platform/flova-firmware.git",
+      "providesIncludes": [
+        "FlovaSDK.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-0.6.3.zip",
+      "archiveFileName": "FlovaSDK-0.6.3.zip",
+      "size": 369453,
+      "checksum": "SHA-256:3de04ea7bc2bf8b9b7c6b0aa6a95d6800c18df3500ad082ae3b7b7e7b956446c"
+    },
+    {
       "name": "Pulsync",
       "version": "0.2.0",
       "author": "Vineeth Rai K \u003cvineethraik@gmail.com\u003e",
@@ -1424975,6 +1425605,31 @@
       "checksum": "SHA-256:9f9bcc8ea22815d4552411e0d55f61c885c825e0966abe2920c45a318edb5a3f"
     },
     {
+      "name": "ErdiLRF",
+      "version": "0.1.9",
+      "author": "ERDI TECH LTD \u003ctommy@erdimail.com\u003e",
+      "maintainer": "ERDI TECH LTD \u003ctommy@erdimail.com\u003e",
+      "license": "MIT",
+      "sentence": "Driver for ERDI 905 nm laser rangefinder modules over UART.",
+      "paragraph": "Supports both published ERDI protocol families: the 8-byte 55 AA command/response protocol (LR/LRF-A1/SPD1200 series) and the free-running 5C data-frame protocol (LRF-H and LRF-VB series). Works with HardwareSerial or SoftwareSerial. Every constant is transcribed from the manufacturer manual; per-model units are respected (the VB series reports millimetres, the H series centimetres).",
+      "website": "https://erdilrf.com/",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ErdiTech/ErdiLRF.git",
+      "providesIncludes": [
+        "ErdiLRF.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ErdiTech/ErdiLRF-0.1.9.zip",
+      "archiveFileName": "ErdiLRF-0.1.9.zip",
+      "size": 20881,
+      "checksum": "SHA-256:4f8e36a2b182e0eb3d3a33339a23eda4ff719cbb503c39ea8c6e842cf14dfb6c"
+    },
+    {
       "name": "MultiUART",
       "version": "1.0.0",
       "author": "Ben Rowland",
@@ -1425927,6 +1426582,30 @@
       "archiveFileName": "ESP32_Metaheuristics-0.1.0.zip",
       "size": 29743,
       "checksum": "SHA-256:f038c77aac6e13c59775d78e46caacd553be0f5155620d67a8d7aa7f1bd88af2"
+    },
+    {
+      "name": "ESP32-Metaheuristics",
+      "version": "0.1.1",
+      "author": "Neil Otniel Moreno Rivera \u003cneilotniel@gmail.com\u003e",
+      "maintainer": "Neil Otniel Moreno Rivera \u003cneilotniel@gmail.com\u003e",
+      "sentence": "Algoritmos bioinspirados y evolutivos (GA, DE, PSO, ABC, GWO, WOA) para ESP32(Hasta el momento).",
+      "paragraph": "Colección de metaheurísticos de optimización con una interfaz común basada en funciones objetivo genéricas. Pensada para ESP32 pero portable a otras placas Arduino con std::vector y std::function disponibles.",
+      "website": "https://github.com/VagrantTrack149/ESP32-Metaheuristics",
+      "category": "Data Processing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/VagrantTrack149/ESP32-Metaheuristics.git",
+      "providesIncludes": [
+        "ESP32-Metaheuristics.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/VagrantTrack149/ESP32_Metaheuristics-0.1.1.zip",
+      "archiveFileName": "ESP32_Metaheuristics-0.1.1.zip",
+      "size": 37713,
+      "checksum": "SHA-256:9c5ce9f96d1394b440cdee10b07962a1d62d8e53e34ba4a8a445c6d3f613c86c"
     },
     {
       "name": "TPS92520Driver",
@@ -1440917,6 +1441596,31 @@
       "checksum": "SHA-256:72fe3e89bab008ca334cf12fa8967ae0822c24f50ece149d467dbac18282b1c3"
     },
     {
+      "name": "CasioST75256",
+      "version": "1.3.0",
+      "author": "GrayKazu",
+      "maintainer": "GrayKazu",
+      "license": "MIT",
+      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, WraithUI widgets, haunted FX, MJPEG and C2V video.",
+      "paragraph": "4-gray framebuffer with diff-based partial refresh, rotation, fonts, shapes, gauges, graphs, dithering, bitmaps, icon row, plus haunted FX (glitch, static, melt, ghost trails, CRT-off). Tested on ESP32-S3, SPI mode 0.",
+      "website": "https://example.invalid/casio-st75256",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tkhoi0821-svg/Casio-classwiz-880BTG-lib.git",
+      "providesIncludes": [
+        "CasioST75256.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.3.0.zip",
+      "archiveFileName": "CasioST75256-1.3.0.zip",
+      "size": 1191620,
+      "checksum": "SHA-256:96a6b6da6788f8608d9a22dfc95e18c56d00f19a3e0edf21d78083fa172f11a6"
+    },
+    {
       "name": "ESP32ServicePortal",
       "version": "0.7.1",
       "author": "Jose Poblete Cabezas",
@@ -1455020,6 +1455724,36 @@
       "checksum": "SHA-256:a0eac7ab4f5cee407d1540de4c5b074f58cc7a0fd0fd127950819a64ab8dcd98"
     },
     {
+      "name": "SparkFun Qwiic Gas Sensor GM-X02B",
+      "version": "1.0.1",
+      "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
+      "maintainer": "SparkFun Electronics \u003chttps://www.sparkfun.com\u003e",
+      "sentence": "An Arduino library for the SparkFun Qwiic MEMS gas sensor breakouts built on the Winsen GM-x02B sensor family",
+      "paragraph": "One library for all nine SparkFun Qwiic MEMS gas sensor boards: GM-102B (NO2), GM-202B (ethanol and smoke), GM-302B (alcohol and ethanol), GM-402B (methane and propane), GM-502B (VOC), GM-512B (breath odor), GM-602B (hydrogen sulfide, H2S), GM-702B (carbon monoxide, CO) and GM-802B (ammonia, NH3). Reads the Winsen sensing element through the onboard ADC101C021 I2C ADC and provides raw counts, output voltage, sensor resistance, a direction-normalized clean-air gas response, hardware threshold alerts, and hardware peak tracking. Handles the GM-102B's inverted response curve automatically, so one sketch works with any board in the family.",
+      "website": "https://github.com/sparkfun/SparkFun_GM-X02B_Arduino_Library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/sparkfun/SparkFun_GM-X02B_Arduino_Library.git",
+      "providesIncludes": [
+        "SparkFun_GMX02B.h"
+      ],
+      "dependencies": [
+        {
+          "name": "SparkFun Toolkit",
+          "version": "\u003e=1.2.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/sparkfun/SparkFun_Qwiic_Gas_Sensor_GM_X02B-1.0.1.zip",
+      "archiveFileName": "SparkFun_Qwiic_Gas_Sensor_GM_X02B-1.0.1.zip",
+      "size": 749030,
+      "checksum": "SHA-256:5862cb0548a23fa1c069806c22ef78f00e23b3468773a76fcd6006f24fe4b7b5"
+    },
+    {
       "name": "DevLab_AnalogInterface",
       "version": "1.0.0",
       "author": "UNIT Electronics MX",
@@ -1457273,6 +1458007,27 @@
       "checksum": "SHA-256:8191c9e9b9326dbf468255cdfd9a37210f817c001c33895b3291a0260d265e4f"
     },
     {
+      "name": "I2C_microSD_Expansion",
+      "version": "0.1.52",
+      "author": "I2C microSD Expansion contributors",
+      "maintainer": "I2C microSD Expansion contributors",
+      "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT filesystem; your sketch does not.",
+      "website": "https://github.com/syntax1269/I2C-microSD-Expansion",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/syntax1269/I2C-microSD-Expansion.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.52.zip",
+      "archiveFileName": "I2C_microSD_Expansion-0.1.52.zip",
+      "size": 209864,
+      "checksum": "SHA-256:91220f39d43ce3ccd77e139cfcff6e4c8a1af220489194277aa8d283a894e4d7"
+    },
+    {
       "name": "WebSerialSim",
       "version": "1.0.1",
       "author": "Davide Lupi \u003ccopida.soft@gmail.com\u003e",
@@ -1457503,6 +1458258,38 @@
       "archiveFileName": "I2R_IoT-0.2.2.zip",
       "size": 28270,
       "checksum": "SHA-256:9f0d443d58bdf855f7061fc0babb954291c14d941d81a27017cc461b80c08b84"
+    },
+    {
+      "name": "I2R_IoT",
+      "version": "0.3.0",
+      "author": "i2r",
+      "maintainer": "i2r",
+      "sentence": "i2r 보드(ESP32) 공통 통신과 i2r 프로토콜 처리 - Wi-Fi, MQTT, 시간, USB 설정, 프로토콜(I2R_Link)",
+      "paragraph": "i2r IoT PLC(i2r-02, i2r-03, i2r-04)와 Otto 로봇 등 i2r 보드가 함께 쓰는 통신 라이브러리. Wi-Fi와 MQTT는 두 번째 코어에서 돌아서 서버에 닿지 않아도 loop()가 멈추지 않는다. 사용자가 고른 MQTT 서버(공개 시험 서버, 로컬 서버, 개인 서버)에 접속하고, 설정은 USB로 받아 보드에 저장한다.",
+      "website": "https://github.com/kdi6033/I2R_IoT",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kdi6033/I2R_IoT.git",
+      "providesIncludes": [
+        "I2R_IoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PubSubClient"
+        },
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kdi6033/I2R_IoT-0.3.0.zip",
+      "archiveFileName": "I2R_IoT-0.3.0.zip",
+      "size": 30568,
+      "checksum": "SHA-256:a67724e980db0fa00e86762980628848fd08285ff5b82b452bd030cae6720c4e"
     },
     {
       "name": "nulllab_rfx1",
@@ -1458927,6 +1459714,66 @@
       "archiveFileName": "WUD_Tournaments-0.7.0.zip",
       "size": 22014,
       "checksum": "SHA-256:141df291b06fac6e7edcfe20213d04470084915d51d56bae20052f299befcb34"
+    },
+    {
+      "name": "WUD_Tournaments",
+      "version": "0.8.0",
+      "author": "Qhuy",
+      "maintainer": "Qhuy",
+      "sentence": "Connect an ESP32 to the NQFT web gamepad over BLE or a Bluetooth Classic module (HC-05, JDY-33) and receive its control data, and report motor PWM back to the web.",
+      "paragraph": "Receive-only: joystick / D-pad direction, 8 buttons with press/release events, speed level, failsafe, per-wheel settings saved from the web (stored in flash) and single-wheel test requests, all in one CarData class. No motor control: you write the driving code yourself.",
+      "website": "https://github.com/quanhuy38/WUD_Tournaments",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/quanhuy38/WUD_Tournaments.git",
+      "providesIncludes": [
+        "WUD_Tournaments.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "\u003e=2.0.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/quanhuy38/WUD_Tournaments-0.8.0.zip",
+      "archiveFileName": "WUD_Tournaments-0.8.0.zip",
+      "size": 24942,
+      "checksum": "SHA-256:dd98633f2488c751a8263af0f649377a70dccee8fae5c79cbb1d88672f4561f7"
+    },
+    {
+      "name": "WUD_Tournaments",
+      "version": "0.8.1",
+      "author": "Qhuy",
+      "maintainer": "Qhuy",
+      "sentence": "Connect an ESP32 to the NQFT web gamepad over BLE or a Bluetooth Classic module (HC-05, JDY-33) and receive its control data, and report motor PWM back to the web.",
+      "paragraph": "Receive-only: joystick / D-pad direction, 8 buttons with press/release events, speed level, failsafe, per-wheel settings saved from the web (stored in flash) and single-wheel test requests, all in one CarData class. No motor control: you write the driving code yourself.",
+      "website": "https://github.com/quanhuy38/WUD_Tournaments",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/quanhuy38/WUD_Tournaments.git",
+      "providesIncludes": [
+        "WUD_Tournaments.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "\u003e=2.0.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/quanhuy38/WUD_Tournaments-0.8.1.zip",
+      "archiveFileName": "WUD_Tournaments-0.8.1.zip",
+      "size": 30536,
+      "checksum": "SHA-256:0317ede36ea337e2150c0083e55b884d63da75c593d8bc66a9c1ea9126821d86"
     },
     {
       "name": "ESPNowMesh",
@@ -1461728,6 +1462575,216 @@
       "checksum": "SHA-256:27daa3ee6703af145dcb778608747a0d80a261ef2fc0e61076e7db86112a80b4"
     },
     {
+      "name": "STeaMi",
+      "version": "0.66.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.66.0.zip",
+      "archiveFileName": "STeaMi-0.66.0.zip",
+      "size": 507246,
+      "checksum": "SHA-256:fcd1824076325f95c897d394cfda0033dece8c1457031b95d4c6daf04834eddb"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.67.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.0.zip",
+      "archiveFileName": "STeaMi-0.67.0.zip",
+      "size": 522976,
+      "checksum": "SHA-256:c1ab4d10c8b1d98ffd53b6487e5785cd8de1ef0bc52543c97e8bdd7ae271aba6"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.67.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.1.zip",
+      "archiveFileName": "STeaMi-0.67.1.zip",
+      "size": 523063,
+      "checksum": "SHA-256:f31dcc8ca400a4b1ad3f8b3da8fe32567370206a9c27051fcde016b2598e389d"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.67.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.2.zip",
+      "archiveFileName": "STeaMi-0.67.2.zip",
+      "size": 523461,
+      "checksum": "SHA-256:705fb850cb41adc05a1fe007ded1620e089124de99ff0e50c3e7369c6ea92dd2"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.67.3",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.3.zip",
+      "archiveFileName": "STeaMi-0.67.3.zip",
+      "size": 523534,
+      "checksum": "SHA-256:8f6dfefae20d9e869000b90440782a7c20138481da0c0f779a2b6f1ff8da39f4"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.67.4",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.4.zip",
+      "archiveFileName": "STeaMi-0.67.4.zip",
+      "size": 524329,
+      "checksum": "SHA-256:b11feb294d4525130900e1a4fc5b09206d4f52ba62cd8ef971f661816cffcc75"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.67.5",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.67.5.zip",
+      "archiveFileName": "STeaMi-0.67.5.zip",
+      "size": 524868,
+      "checksum": "SHA-256:f4690e9dade90fc4e3745f78d89deaf694ecdfec63f430a57d8d5d6a47ee7771"
+    },
+    {
       "name": "WiFiClientSecureUdp",
       "version": "1.0.0",
       "author": "Andre Lorbach",
@@ -1463000,6 +1464057,30 @@
       "checksum": "SHA-256:0c5becbb4c69909e9b04014c7326948f694c14dcf6d33283677e38d334849eaa"
     },
     {
+      "name": "ESP32-S3 LLM Runtime",
+      "version": "0.6.3",
+      "author": "Dhruv Kotian",
+      "maintainer": "Dhruv Kotian",
+      "sentence": "Model-driven int8 transformer runtime for the ESP32-S3.",
+      "paragraph": "Loads .m8 models and MOE1 sidecars from SD, generates greedy tokens, and reports memory and timing. A single-worker serving layer adds streaming, cancellation, timeouts and a bounded queue. The Layer 1 engine is the validated research implementation; Layer 2 is a small Arduino adapter.",
+      "website": "https://github.com/dhruvkotian/esp32s3-llm-runtime",
+      "category": "Data Processing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dhruvkotian/esp32s3-llm-runtime.git",
+      "providesIncludes": [
+        "LlmRuntime.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dhruvkotian/ESP32_S3_LLM_Runtime-0.6.3.zip",
+      "archiveFileName": "ESP32_S3_LLM_Runtime-0.6.3.zip",
+      "size": 1091491,
+      "checksum": "SHA-256:69d650c0544a635cb44940e5a5f9ace05309ed110d996f93fd0464ec016ee435"
+    },
+    {
       "name": "FlipperLog",
       "version": "1.0.0",
       "author": "Konstantine Datunishvili",
@@ -1463190,6 +1464271,36 @@
       "archiveFileName": "BleKbdHost-0.2.0.zip",
       "size": 24395,
       "checksum": "SHA-256:57c52993234242950f4f8258e985e44966ca74d03fd13df59b91d79d7fd244aa"
+    },
+    {
+      "name": "BleKbdHost",
+      "version": "0.3.0",
+      "author": "lwgena",
+      "maintainer": "lwgena",
+      "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack (non-blocking HOGP Central/Host).",
+      "paragraph": "Connects physical Bluetooth Low Energy keyboards to ESP32, M5Stack, and M5StickC projects in a few lines of code using NimBLE-Arduino. Supports NVS auto-reconnection, US/JIS keymaps, key-release events, and non-blocking UI hooks for displays, buttons, or LEDs.",
+      "website": "https://github.com/tinyalg/BleKbdHost",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tinyalg/BleKbdHost-Arduino.git",
+      "providesIncludes": [
+        "BleKbdHost.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "\u003e=2.5.2"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.3.0.zip",
+      "archiveFileName": "BleKbdHost-0.3.0.zip",
+      "size": 26893,
+      "checksum": "SHA-256:171c9df7c5fe4ea91bbbdcaf58b1b3863045187e8009ce77ebb3ea906a7a72e9"
     },
     {
       "name": "nulllab_aq01",
@@ -1463670,6 +1464781,36 @@
       "checksum": "SHA-256:d6911df16b7611ff8839daa4c1234e913dcb6c84dc6cbd9776e02008f0254d8e"
     },
     {
+      "name": "OpenIoT",
+      "version": "0.4.0",
+      "author": "cielhaidir",
+      "maintainer": "OpenIoT \u003cadmin@saidhr.my.id\u003e",
+      "sentence": "Connect ESP32 and ESP8266 boards to an OpenIoT cloud dashboard with Blynk-style virtual pins over MQTT/TLS.",
+      "paragraph": "Send sensor data with write(V1, value) and react to dashboard actions with ON_WRITE(V2). Includes TLS with bundled root CAs, auto-reconnect, online/offline status, state sync on reconnect, a WiFi setup portal (no credentials in code) and secure OTA firmware updates from the dashboard.",
+      "website": "https://github.com/cielhaidir/openiot",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/cielhaidir/openiot.git",
+      "providesIncludes": [
+        "OpenIoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PubSubClient"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/cielhaidir/OpenIoT-0.4.0.zip",
+      "archiveFileName": "OpenIoT-0.4.0.zip",
+      "size": 34436,
+      "checksum": "SHA-256:01213d669adecc028320b7ae2fe4fdee11f270118c9ad9a5ff876cf4e5454ec1"
+    },
+    {
       "name": "Lonely Binary GFX",
       "version": "0.1.0",
       "author": "Lonely Binary \u003chello@lonelybinary.com\u003e",
@@ -1463833,6 +1464974,54 @@
       "archiveFileName": "TinyGFX-0.2.0.zip",
       "size": 264583,
       "checksum": "SHA-256:662483a376a77dd27d2698a29b3df0eb46d2f1e89108af346492529cd9e8f89c"
+    },
+    {
+      "name": "TinyGFX",
+      "version": "0.3.0",
+      "author": "TANAKA Masayuki",
+      "maintainer": "TANAKA Masayuki",
+      "sentence": "Small Arduino-first graphics library for SPI and I2C displays.",
+      "paragraph": "A familiar GFX-style drawing API built on standard Arduino interfaces, sized to fit MCUs with very little flash and RAM. Bus, Panel and font format are separated, so the same drawing code runs over software SPI, hardware SPI or I2C, on a colour TFT or a monochrome OLED. No framebuffer is required, nothing is allocated dynamically, and anything you do not call is not linked in - including font formats you do not use.",
+      "website": "https://github.com/tanakamasayuki/TinyGFX",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tanakamasayuki/TinyGFX.git",
+      "providesIncludes": [
+        "TinyGFX.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.3.0.zip",
+      "archiveFileName": "TinyGFX-0.3.0.zip",
+      "size": 267826,
+      "checksum": "SHA-256:67448c7464b6fe9a5265923bf803c76d15df2d09fa85fc0812a73ea204bb8312"
+    },
+    {
+      "name": "TinyGFX",
+      "version": "0.4.0",
+      "author": "TANAKA Masayuki",
+      "maintainer": "TANAKA Masayuki",
+      "sentence": "Small Arduino-first graphics library for SPI and I2C displays.",
+      "paragraph": "A familiar GFX-style drawing API built on standard Arduino interfaces, sized to fit MCUs with very little flash and RAM. Bus, Panel and font format are separated, so the same drawing code runs over software SPI, hardware SPI or I2C, on a colour TFT or a monochrome OLED. No framebuffer is required, nothing is allocated dynamically, and anything you do not call is not linked in - including font formats you do not use.",
+      "website": "https://github.com/tanakamasayuki/TinyGFX",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tanakamasayuki/TinyGFX.git",
+      "providesIncludes": [
+        "TinyGFX.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/TinyGFX-0.4.0.zip",
+      "archiveFileName": "TinyGFX-0.4.0.zip",
+      "size": 280931,
+      "checksum": "SHA-256:6c05b57b991f45e943ab22cdad26543e5a4eece67c49f99e8abd7970d077ad23"
     },
     {
       "name": "MbedoConnect",
@@ -1464174,6 +1465363,122 @@
       "checksum": "SHA-256:4deb8a6fd4dcda491e2d0baf026cb9207f3e4ae8bcc71df949494e137e6f6542"
     },
     {
+      "name": "MbedoConnect",
+      "version": "1.6.0",
+      "author": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "maintainer": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "sentence": "Official lightweight HTTPS telemetry \u0026 Spaces control client for Mbedo Connect IoT platform.",
+      "paragraph": "Provides encrypted HTTPS telemetry upload, automatic Root CA verification, NVS Preferences zero-secret credential provisioning on ESP32, and bidirectional command callbacks for Spaces and 2.5D SCADA controls.",
+      "website": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tarcinrobotics/MbedoConnect-Arduino.git",
+      "providesIncludes": [
+        "MbedoConnect.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.0.zip",
+      "archiveFileName": "MbedoConnect-1.6.0.zip",
+      "size": 114265,
+      "checksum": "SHA-256:9fcbebbd992e271620103aa74a422ea0426b8dd8aff7effc50a5059f46b4e31b"
+    },
+    {
+      "name": "MbedoConnect",
+      "version": "1.6.1",
+      "author": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "maintainer": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "sentence": "Official lightweight HTTPS telemetry \u0026 Spaces control client for Mbedo Connect IoT platform.",
+      "paragraph": "Provides encrypted HTTPS telemetry upload, automatic Root CA verification, NVS Preferences zero-secret credential provisioning on ESP32, and bidirectional command callbacks for Spaces and 2.5D SCADA controls.",
+      "website": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tarcinrobotics/MbedoConnect-Arduino.git",
+      "providesIncludes": [
+        "MbedoConnect.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.1.zip",
+      "archiveFileName": "MbedoConnect-1.6.1.zip",
+      "size": 115025,
+      "checksum": "SHA-256:63d631cb3aa823a0d723ff6efc2d52d4f33c95ab1219d7502ed67c3769838824"
+    },
+    {
+      "name": "MbedoConnect",
+      "version": "1.6.2",
+      "author": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "maintainer": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "sentence": "Official lightweight HTTPS telemetry \u0026 Spaces control client for Mbedo Connect IoT platform.",
+      "paragraph": "Provides encrypted HTTPS telemetry upload, automatic Root CA verification, NVS Preferences zero-secret credential provisioning on ESP32, and bidirectional command callbacks for Spaces and 2.5D SCADA controls.",
+      "website": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tarcinrobotics/MbedoConnect-Arduino.git",
+      "providesIncludes": [
+        "MbedoConnect.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.2.zip",
+      "archiveFileName": "MbedoConnect-1.6.2.zip",
+      "size": 115598,
+      "checksum": "SHA-256:03e98c569127ec54d83fccfe4236f431825f346210650c05522dd60d4ab88ebc"
+    },
+    {
+      "name": "MbedoConnect",
+      "version": "1.6.3",
+      "author": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "maintainer": "Tarcin Robotic LLP \u003csupport@tarcin.in\u003e",
+      "sentence": "Official lightweight HTTPS telemetry \u0026 Spaces control client for Mbedo Connect IoT platform.",
+      "paragraph": "Provides encrypted HTTPS telemetry upload, automatic Root CA verification, NVS Preferences zero-secret credential provisioning on ESP32, and bidirectional command callbacks for Spaces and 2.5D SCADA controls.",
+      "website": "https://github.com/tarcinrobotics/MbedoConnect-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tarcinrobotics/MbedoConnect-Arduino.git",
+      "providesIncludes": [
+        "MbedoConnect.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tarcinrobotics/MbedoConnect-1.6.3.zip",
+      "archiveFileName": "MbedoConnect-1.6.3.zip",
+      "size": 116443,
+      "checksum": "SHA-256:49cf73b7c977ac92199b86d8e4952e431dac8b918a4ce3732df9d115543089ec"
+    },
+    {
       "name": "IoTFlows Device",
       "version": "1.0.0",
       "author": "IoTFlows",
@@ -1464357,6 +1465662,299 @@
       "archiveFileName": "IoTZap-1.0.0.zip",
       "size": 404432,
       "checksum": "SHA-256:8694364db1af3e2a4c2302628abce2a8348877a9e87445a4bd84f9324e1d1c82"
+    },
+    {
+      "name": "ZModemNonBlocking",
+      "version": "1.0.0",
+      "author": "dac1e",
+      "maintainer": "dac1e \u003c1692-586@onlinehome.de\u003e",
+      "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
+      "paragraph": "Send and receive files via ZModem protocol while other tasks can still be perfomed without the need for an RTOS.",
+      "website": "https://github.com/dac1e/ZModemNonBlocking",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dac1e/ZModemNonBlocking.git",
+      "providesIncludes": [
+        "ZModemNonBlocking.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.0.zip",
+      "archiveFileName": "ZModemNonBlocking-1.0.0.zip",
+      "size": 240354,
+      "checksum": "SHA-256:6df2ca9e0789d264c9bbb78d60ab7632b814c34cad14ff8d23c7747575086eca"
+    },
+    {
+      "name": "ZModemNonBlocking",
+      "version": "1.0.1",
+      "author": "dac1e",
+      "maintainer": "dac1e \u003c1692-586@onlinehome.de\u003e",
+      "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
+      "paragraph": "Send and receive files via ZModem protocol while other tasks can still be perfomed without the need for an RTOS.",
+      "website": "https://github.com/dac1e/ZModemNonBlocking",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dac1e/ZModemNonBlocking.git",
+      "providesIncludes": [
+        "ZModemNonBlocking.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.1.zip",
+      "archiveFileName": "ZModemNonBlocking-1.0.1.zip",
+      "size": 240652,
+      "checksum": "SHA-256:73aa9cdfea84e5c4ae5bde51881584d5b703d65f5c6e552fbd7956df141bf3e2"
+    },
+    {
+      "name": "ZModemNonBlocking",
+      "version": "1.0.2",
+      "author": "dac1e",
+      "maintainer": "dac1e \u003c1692-586@onlinehome.de\u003e",
+      "sentence": "ZModem protocol sender and receiver implementation as a non blocking state machine.",
+      "paragraph": "Send and receive files via ZModem protocol while other tasks can still be perfomed without the need for an RTOS.",
+      "website": "https://github.com/dac1e/ZModemNonBlocking",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dac1e/ZModemNonBlocking.git",
+      "providesIncludes": [
+        "ZModemNonBlocking.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dac1e/ZModemNonBlocking-1.0.2.zip",
+      "archiveFileName": "ZModemNonBlocking-1.0.2.zip",
+      "size": 242718,
+      "checksum": "SHA-256:adf4b86f2ff088ed940ab44efab7cd946858a649b51b7226bf2ff81382ea95c8"
+    },
+    {
+      "name": "MochaWaffles TMP20 Library",
+      "version": "1.0.0",
+      "author": "Christopher Malek",
+      "maintainer": "Christopher Malek \u003cmochawaffles.mw@gmail.com\u003e",
+      "sentence": "Arduino library for TMP20 temperature sensor",
+      "paragraph": "Arduino library for TMP20 temeprature sensor",
+      "website": "https://github.com/mochawaffles/MochaWaffles_TMP20_Library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mochawaffles/MochaWaffles_TMP20_Library.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/mochawaffles/MochaWaffles_TMP20_Library-1.0.0.zip",
+      "archiveFileName": "MochaWaffles_TMP20_Library-1.0.0.zip",
+      "size": 4206,
+      "checksum": "SHA-256:273e5b1e15577157cf2a9bea8d82e937eca773bec968805e33babfd34042dcf6"
+    },
+    {
+      "name": "MochaWaffles_MCP9700",
+      "version": "1.0.0",
+      "author": "MochaWaffles",
+      "maintainer": "MochaWaffles \u003cmochawaffles.mw@gmail.com\u003e",
+      "sentence": "Arduino library for MCP9700 temperature sensor",
+      "paragraph": "Ready to use functions for reading temperature values from Vout located on the board",
+      "website": "https://github.com/mochawaffles/MochaWaffles_MCP9700",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mochawaffles/MochaWaffles_MCP9700.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/mochawaffles/MochaWaffles_MCP9700-1.0.0.zip",
+      "archiveFileName": "MochaWaffles_MCP9700-1.0.0.zip",
+      "size": 5014,
+      "checksum": "SHA-256:41e685624fef25a5273c01b693ece308bc76ab731888ed82614bb942149c6b04"
+    },
+    {
+      "name": "BM32S212x-1",
+      "version": "1.0.1",
+      "author": "BEST MODULES CORP.",
+      "maintainer": "BEST MODULES CORP. \u003cservice@bestmodulescorp.com\u003e",
+      "sentence": "Arduino library for I2C access to the BM32S2122-1/BM32S2123-1/BM32S2125-1/BM32S2127-1 VCSEL Proximity Module",
+      "paragraph": "We can use this library to obtain the BM32S212x-1 proximity sensing state",
+      "website": "https://github.com/BestModules-Libraries/BM32S212x-1",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/BestModules-Libraries/BM32S212x-1.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/BestModules-Libraries/BM32S212x_1-1.0.1.zip",
+      "archiveFileName": "BM32S212x_1-1.0.1.zip",
+      "size": 578249,
+      "checksum": "SHA-256:064d4066c8a72bbfe881d276d4b51eb4926562a0996135678ed65f234ac48f20"
+    },
+    {
+      "name": "temelcizgi_rushb",
+      "version": "1.0.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Temel Seviye (RushB) Arduino Nano Line Follower Library",
+      "paragraph": "Official Arduino library for the Robiduck Temel Seviye (RushB) line follower robot board. Supports AT8236 dual motor drivers, 8-channel QTR-8A line sensor with dynamic black/white ground inversion and smooth PID error, 90-degree turns, active buzzer, RD50S obstacle sensor, 2-bit DIP switch, and servo output.",
+      "website": "https://github.com/robiduck/temelcizgi_rushb",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/temelcizgi_rushb.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/temelcizgi_rushb-1.0.0.zip",
+      "archiveFileName": "temelcizgi_rushb-1.0.0.zip",
+      "size": 11977,
+      "checksum": "SHA-256:17f3baa59d658c8679149c35957a77c6d0d5a028a4ae70cf03508460a46e7ee4"
+    },
+    {
+      "name": "FluxGarage LED Animator",
+      "version": "1.0.0",
+      "author": "FluxGarage",
+      "maintainer": "FluxGarage",
+      "sentence": "Non-blocking animations for any combination of WS2812 LED modules: rings, jewels, sticks and matrices.",
+      "paragraph": "33 effects like Scanner, Raygun, Plasma Glow or Fire, made for robots and DIY builds. Works with Adafruit NeoPixel or FastLED. Design your animation in the browser with the LED Animator and copy the code.",
+      "website": "https://fluxgarage.com/led-animator/",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/FluxGarage/LED-Animator.git",
+      "providesIncludes": [
+        "FluxGarage_LEDAnimator.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit NeoPixel"
+        },
+        {
+          "name": "FastLED"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/FluxGarage/FluxGarage_LED_Animator-1.0.0.zip",
+      "archiveFileName": "FluxGarage_LED_Animator-1.0.0.zip",
+      "size": 305445,
+      "checksum": "SHA-256:dbb0dff75409ae0ea51e9c45f58210a78cd04d7286d8f13f8f49665432b81741"
+    },
+    {
+      "name": "Leonardo_v2",
+      "version": "1.0.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v2 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v2 (NanoMinikv3) general-purpose robot controller board. Supports AT8236 dual motor drivers, D11 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, 3x digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "website": "https://github.com/robiduck/Leonardo_v2",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/Leonardo_v2.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v2-1.0.0.zip",
+      "archiveFileName": "Leonardo_v2-1.0.0.zip",
+      "size": 10739,
+      "checksum": "SHA-256:f079b40b007482346fb45e1777fe1ff3c3ae80ecfc549a6ab4486f2885df630d"
+    },
+    {
+      "name": "Donatello_v1",
+      "version": "1.0.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Donatello v1 Mini Sumo Robot Controller Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Donatello v1 (RD_RCUv01) Arduino Nano Mini Sumo board. Supports DRV8874 PH/EN dual motor drivers, 9 sensor inputs (with automatic A6/A7 analog handling), 3-bit tactical DIP switch, start button, IR start module, buzzer, status LED, and Bluetooth UART.",
+      "website": "https://github.com/robiduck/Donatello_v1",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/Donatello_v1.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Donatello_v1-1.0.0.zip",
+      "archiveFileName": "Donatello_v1-1.0.0.zip",
+      "size": 10756,
+      "checksum": "SHA-256:3370d827017896c92f60d139d4bdaee5f09f0a58e79cc17143d78290d518aa83"
+    },
+    {
+      "name": "Leonardo_v1",
+      "version": "1.0.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Leonardo v1 General-Purpose Arduino Nano Robot Board Library",
+      "paragraph": "Official Arduino library for the Robiduck Leonardo v1 (Nano_Minikv2) general-purpose robot controller board. Supports TB6612FNG/ROB-14450 dual motor driver, D9 MOSFET PWM fan/output, 8-channel QTR-8A line sensors with calibration and PID error, digital I/O ports, 2-bit DIP switch, and Bluetooth UART control.",
+      "website": "https://github.com/robiduck/Leonardo_v1",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/Leonardo_v1.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Leonardo_v1-1.0.0.zip",
+      "archiveFileName": "Leonardo_v1-1.0.0.zip",
+      "size": 10938,
+      "checksum": "SHA-256:cdcd4e11e216c768b86b43ee554250d0e6488ec769e4da0f43c901e20ea37873"
+    },
+    {
+      "name": "RD_mazesolver",
+      "version": "1.0.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Maze Solver (Labirent Cozen) Arduino Nano Robot Library",
+      "paragraph": "Official Arduino library for the Robiduck Maze Solver robot board. Supports TB6612FNG dual motor driver, 4x SFH4550/SFH309 analog IR wall sensors, QRE1113GR floor finish sensor, D11 MOSFET PWM fan, MPU6050 I2C port, and optional hardware-interrupt quadrature encoders.",
+      "website": "https://github.com/robiduck/RD_mazesolver",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/RD_mazesolver.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/RD_mazesolver-1.0.0.zip",
+      "archiveFileName": "RD_mazesolver-1.0.0.zip",
+      "size": 9681,
+      "checksum": "SHA-256:2e2c2f429bba1e087a088b01fdeca212b874141a282cc7e27da0ce70e5d51d14"
+    },
+    {
+      "name": "Quack_v1",
+      "version": "1.0.0",
+      "author": "robiduck",
+      "maintainer": "robiduck",
+      "sentence": "Robiduck Quack v1 Maze Solver (Labirent Cozen) Arduino Nano Library",
+      "paragraph": "Official Arduino library for the Robiduck Quack v1 Maze Solver robot board. Supports TB6612FNG dual motor driver, 4x SFH4550/SFH309 analog IR wall sensors, QRE1113GR floor finish sensor, D11 MOSFET PWM fan, MPU6050 I2C port, and optional hardware-interrupt quadrature encoders.",
+      "website": "https://github.com/robiduck/Quack_v1",
+      "category": "Device Control",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robiduck/Quack_v1.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robiduck/Quack_v1-1.0.0.zip",
+      "archiveFileName": "Quack_v1-1.0.0.zip",
+      "size": 9358,
+      "checksum": "SHA-256:268afe0b2687880026e531355da6f8c59a9e39af422882d3ea3f69057c077114"
     }
   ]
 }
