@@ -237091,6 +237091,34 @@
       "checksum": "SHA-256:2fdebd81b1fb17cc52737ed1412ef23cd475ddec44e3a298f12d88cc881d9fa6"
     },
     {
+      "name": "ESP32Servo",
+      "version": "6.0.0",
+      "author": "Kevin Harrington,John K. Bennett",
+      "maintainer": "Kevin Harrington \u003cmad.hephaestus@gmail.com\u003e",
+      "sentence": "Allows ESP32 PWM library with MCPWM support for optimal servo performance.",
+      "paragraph": "This library provides advanced PWM control for ESP32 boards using LEDC hardware, with enhanced MCPWM support on ESP32S3.\u003cbr /\u003eESP32S3: 20 PWM channels (8 LEDC + 12 MCPWM) with intelligent allocation\u003cbr /\u003eAll ESP32 variants: LEDC-based PWM with variable-frequency support\u003cbr /\u003eSupports variable-frequency PWM and fixed-frequency servo control\u003cbr /\u003eAutomatic hardware fallback ensures maximum channel availability\u003cbr /\u003e",
+      "website": "https://madhephaestus.github.io/ESP32Servo/annotated.html",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/madhephaestus/ESP32Servo.git",
+      "providesIncludes": [
+        "ESP32Servo.h",
+        "analogWrite.h",
+        "tone.h",
+        "ESP32Tone.h",
+        "ESP32PWM.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/madhephaestus/ESP32Servo-6.0.0.zip",
+      "archiveFileName": "ESP32Servo-6.0.0.zip",
+      "size": 57201,
+      "checksum": "SHA-256:bd686d3465be22e4ecf0abf3221a4a92cd359f9eac9d34cf6b303b86ded622fe"
+    },
+    {
       "name": "Strober",
       "version": "1.0.1",
       "author": "Elhay Rauper",
@@ -285935,6 +285963,30 @@
       "archiveFileName": "ESP32Encoder-5.0.0.zip",
       "size": 42990,
       "checksum": "SHA-256:962656b061f38cb4118fb202906c9db1a995055490e2fe19efe155e22af8bd31"
+    },
+    {
+      "name": "ESP32Encoder",
+      "version": "6.0.0",
+      "author": "Kevin Harrington",
+      "maintainer": "Kevin Harrington \u003cmad.hephaestus@gmail.com\u003e",
+      "sentence": "Encoder library for the ESP32 using interrupts.",
+      "paragraph": "Encoder library for the ESP32 using interrupts. This library supports quadrature and half quadrature.",
+      "website": "https://github.com/madhephaestus/ESP32Encoder/",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/madhephaestus/ESP32Encoder.git",
+      "providesIncludes": [
+        "ESP32Encoder.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/madhephaestus/ESP32Encoder-6.0.0.zip",
+      "archiveFileName": "ESP32Encoder-6.0.0.zip",
+      "size": 43044,
+      "checksum": "SHA-256:48e013606a669c0e28880ca6d40c937763f8243f7b336b583c31c76cfa9e6a0b"
     },
     {
       "name": "USBMIDI",
@@ -351594,6 +351646,42 @@
       "checksum": "SHA-256:65600ccc59d6278cf0b34417de8e1248c6b5aee1dadae2c30b605f72cbd9a4ec"
     },
     {
+      "name": "OneWireNg",
+      "version": "0.14.2",
+      "author": "Piotr Stolarz",
+      "maintainer": "Piotr Stolarz \u003cpstolarz@o2.pl\u003e",
+      "sentence": "Arduino 1-wire service library. OneWire alternative.",
+      "paragraph": "Written from scratch alternative for the classic Arduino OneWire library providing: (1) fixed handling of the 1-wire bus low-level activities related to its open-drain characteristic, (2) 1-wire touch support, (3) new I/O interface with enhanced parasite powering support, (4) advanced search filtering, (5) overdrive mode support, (6) Dallas thermometers driver, (7) OneWire compatibility interface, (8) improved overall software architecture.",
+      "website": "https://github.com/pstolarz/OneWireNg",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "esp8266",
+        "esp32",
+        "rp2040",
+        "sam",
+        "samd",
+        "samd_beta",
+        "stm32",
+        "mbed",
+        "mbed_edge",
+        "mbed_giga",
+        "mbed_nano",
+        "mbed_nicla",
+        "mbed_portenta",
+        "mbed_rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/pstolarz/OneWireNg.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/pstolarz/OneWireNg-0.14.2.zip",
+      "archiveFileName": "OneWireNg-0.14.2.zip",
+      "size": 209233,
+      "checksum": "SHA-256:8c198e216f56174537834e0b511a615c88ba3d0d9e398abb55cb52562580c79a"
+    },
+    {
       "name": "PE43xx",
       "version": "1.0.0",
       "author": "Tatu Wikman (tatu.wikman@gmail.com)",
@@ -363708,6 +363796,52 @@
       "archiveFileName": "t6iot-2.0.20.zip",
       "size": 2091090,
       "checksum": "SHA-256:d8d85d2e13f85483b408c4e0f7f3d2ba3913fe5e938815191a7aaeec6042034c"
+    },
+    {
+      "name": "t6iot",
+      "version": "2.0.26",
+      "author": "Mathieu Lory \u003cmathieu@internetcollaboratif.info\u003e",
+      "maintainer": "Mathieu Lory \u003cmathieu@internetcollaboratif.info\u003e",
+      "sentence": "Library to connect Arduino Sensors to t6iot framework SaaS or On-Premise.",
+      "paragraph": "https://api.internetcollaboratif.info",
+      "website": "https://github.com/mathcoll/t6iot",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mathcoll/t6iot.git",
+      "providesIncludes": [
+        "t6iot_ssdp.h",
+        "t6iot_mdns.h",
+        "t6iot_websockets.h",
+        "t6iot_http.h",
+        "t6iot_audio.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson",
+          "version": "\u003e=7.4.2"
+        },
+        {
+          "name": "ArduinoHttpClient"
+        },
+        {
+          "name": "WiFi"
+        },
+        {
+          "name": "base64"
+        },
+        {
+          "name": "ConfigStorage"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/mathcoll/t6iot-2.0.26.zip",
+      "archiveFileName": "t6iot-2.0.26.zip",
+      "size": 2090989,
+      "checksum": "SHA-256:c174ce62cc1f5f95008e3b947fce7a4ee15fcbcce6e8f03a6e470218f9e88f06"
     },
     {
       "name": "settingsManager",
@@ -688256,6 +688390,27 @@
       "archiveFileName": "ESP32_PSRamFS-1.0.9.zip",
       "size": 125779,
       "checksum": "SHA-256:b93b1ec10577a47081a0484aeed32d5fe288d4910c79a0465981159af831bca0"
+    },
+    {
+      "name": "ESP32-PSRamFS",
+      "version": "1.1.0",
+      "author": "tobozo \u003ctobozo@noreply.github.com\u003e",
+      "maintainer": "tobozo \u003ctobozo@noreply.github.com\u003e",
+      "sentence": "\"ESP32 RamDisk for PSRAM and fs::FS\"",
+      "paragraph": "\"ESP32-PsRamFS is a wannabee RamDisk library for Arduino-ESP32. It provides a fs::FS style filesystem API and uses the PSRAM as a volatile storage.\"",
+      "website": "https://github.com/tobozo/ESP32-PsRamFS",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tobozo/ESP32-PsRamFS.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/tobozo/ESP32_PSRamFS-1.1.0.zip",
+      "archiveFileName": "ESP32_PSRamFS-1.1.0.zip",
+      "size": 128325,
+      "checksum": "SHA-256:79657ca2e489bb557a86b43ae6703327687f9e8c86d62caf36feede43bebbf73"
     },
     {
       "name": "ESP32_easy_wifi_data",
@@ -1153274,6 +1153429,114 @@
       "checksum": "SHA-256:7ecbf741e163d578efccc5bf904ed2b37a275baaf6e515176e04fa173eb43ac1"
     },
     {
+      "name": "AMY Synthesizer",
+      "version": "1.2.215",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.215.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.215.zip",
+      "size": 44741976,
+      "checksum": "SHA-256:768ca870556e64fbf237d5e077219c67c3e6d3515d6339da1d325f7ad3e733be"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.216",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.216.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.216.zip",
+      "size": 44745215,
+      "checksum": "SHA-256:b24232a08362b659292dd1a0bb362f25644384b60285d2cbbd8eaa4b16177a08"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.217",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.217.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.217.zip",
+      "size": 44745474,
+      "checksum": "SHA-256:a97314d43906fed40c7d8d3bd2ecc613f459634062c5960aeb13c83fb9ae2ef9"
+    },
+    {
       "name": "ArduboyI2C",
       "version": "2.0.3",
       "author": "sub1inear",
@@ -1174204,6 +1174467,41 @@
       "checksum": "SHA-256:c1166ef53f55a577528bd4f7144610aa76539c859fff3dcf0303d78ebb1818db"
     },
     {
+      "name": "M5Unit-WEIGHT",
+      "version": "0.3.0",
+      "author": "M5Stack",
+      "maintainer": "M5Stack",
+      "sentence": "Library for M5Stack UNIT WEIGHT using M5UnitUnified",
+      "paragraph": "Supports UnitWeightI2C (SKU:U180) and MiniScales (SKU:U177) for weight measurement with configurable filters and calibration, and UnitWeight (SKU:U030, HX711 over GPIO) with tare and calibration.",
+      "website": "https://github.com/m5stack/M5Unit-WEIGHT",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/m5stack/M5Unit-WEIGHT.git",
+      "providesIncludes": [
+        "M5UnitUnifiedWEIGHT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "M5UnitUnified"
+        },
+        {
+          "name": "M5Utility"
+        },
+        {
+          "name": "M5HAL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/m5stack/M5Unit_WEIGHT-0.3.0.zip",
+      "archiveFileName": "M5Unit_WEIGHT-0.3.0.zip",
+      "size": 101486,
+      "checksum": "SHA-256:7b4ac576b429a4995ec815f6275a33da738b0ee84c3fed49fb356956c031bb8f"
+    },
+    {
       "name": "M5Unit-TOF",
       "version": "0.0.1",
       "author": "M5Stack",
@@ -1191648,6 +1191946,58 @@
       "archiveFileName": "BSON-3.0.1.zip",
       "size": 24694,
       "checksum": "SHA-256:881acc28d86d5fd23a66f4334ffcdcffbee1c8cf115753c1621f139f3af53fb6"
+    },
+    {
+      "name": "BSON",
+      "version": "3.0.2",
+      "author": "AlexGyver \u003calex@alexgyver.ru\u003e",
+      "maintainer": "AlexGyver \u003calex@alexgyver.ru\u003e",
+      "sentence": "Binary JSON packet builder for Arduino",
+      "paragraph": "Binary JSON packet builder for Arduino",
+      "website": "https://github.com/GyverLibs/BSON",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/GyverLibs/BSON.git",
+      "dependencies": [
+        {
+          "name": "GTL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/BSON-3.0.2.zip",
+      "archiveFileName": "BSON-3.0.2.zip",
+      "size": 24725,
+      "checksum": "SHA-256:7dfa1fc34b9ac18afe59da8c4e7b90d48e05d70df7345630fc9b8690566c08b6"
+    },
+    {
+      "name": "BSON",
+      "version": "3.0.3",
+      "author": "AlexGyver \u003calex@alexgyver.ru\u003e",
+      "maintainer": "AlexGyver \u003calex@alexgyver.ru\u003e",
+      "sentence": "Binary JSON packet builder for Arduino",
+      "paragraph": "Binary JSON packet builder for Arduino",
+      "website": "https://github.com/GyverLibs/BSON",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/GyverLibs/BSON.git",
+      "dependencies": [
+        {
+          "name": "GTL"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/GyverLibs/BSON-3.0.3.zip",
+      "archiveFileName": "BSON-3.0.3.zip",
+      "size": 24733,
+      "checksum": "SHA-256:a6db10e79c47cf28f787820fba52d94126263b2a014457d798bcc3febe40476f"
     },
     {
       "name": "Hmi4DinBox",
@@ -1334464,6 +1334814,30 @@
       "checksum": "SHA-256:ac502e2ed2fb1152d29d3a966bb7280cbf7a1ce4ba6e08effb746efd3e51dd69"
     },
     {
+      "name": "MvsConnect",
+      "version": "1.3.0",
+      "author": "Vishal Jain \u003cjain.vishal1695@gmail.com\u003e",
+      "maintainer": "Vishal Jain \u003cjain.vishal1695@gmail.com\u003e",
+      "sentence": "ESP32 IoT web server library with WiFi credential transfer and mDNS discovery.",
+      "paragraph": "Lightweight ESP32 library for IoT devices with Android/iOS app support. Built-in web server, WiFi credential transfer, mDNS discovery, generic runtime status broadcast (setStatusField), custom HTML/PWA page support, and REST API endpoints. Compatible with MvsConnect Android app and MvsOTA_ESP32 for firmware updates.",
+      "website": "https://github.com/allwhc/mvsconnect",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/allwhc/mvsconnect.git",
+      "providesIncludes": [
+        "MvsConnect.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/allwhc/MvsConnect-1.3.0.zip",
+      "archiveFileName": "MvsConnect-1.3.0.zip",
+      "size": 19044,
+      "checksum": "SHA-256:705ee242babd20caa13089a192d44e844d224bc9083ddcca24a64729b2b30ec0"
+    },
+    {
       "name": "GL868_ESP32",
       "version": "1.0.0",
       "author": "Jobit Joseph, Semicon Lab",
@@ -1410100,6 +1410474,155 @@
       "checksum": "SHA-256:dca24ee06f63354a4290f3a6b11973e264d7b592c58b395934e107a2189c835a"
     },
     {
+      "name": "GroeiAcademie FrameWork",
+      "version": "2.0.0-beta.1",
+      "author": "Alex Peeters, GROEI ACADEMIE BV",
+      "maintainer": "Alex Peeters \u003cinfo@groeiacademie.be\u003e",
+      "license": "LGPL-3.0-or-later",
+      "sentence": "GroeiAcademie FrameWork als Arduino-librarypakket voor de toepassingen en systemen van GROEI ACADEMIE BV.",
+      "paragraph": "Bevat de toepassing Stimulus, de GedeeldeBus met Extenders en Sensoren, en de gedeelde Screen-, Input- en Data-lagen.",
+      "website": "https://groeiacademie.be/",
+      "category": "Other",
+      "architectures": [
+        "renesas_uno",
+        "zephyr",
+        "esp32",
+        "rp2040",
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/GroeiAcademie/GroeiAcademie.git",
+      "providesIncludes": [
+        "GroeiAcademie.h"
+      ],
+      "dependencies": [
+        {
+          "name": "LiquidCrystal I2C"
+        },
+        {
+          "name": "Adafruit NeoPixel"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "ADS1X15"
+        },
+        {
+          "name": "PCF8574",
+          "version": "\u003e=0.4.5"
+        },
+        {
+          "name": "PCF8575"
+        },
+        {
+          "name": "MCP23017_RT"
+        },
+        {
+          "name": "TCA9548"
+        },
+        {
+          "name": "Adafruit DS248x"
+        },
+        {
+          "name": "IRremote"
+        },
+        {
+          "name": "PCA9685_RT"
+        },
+        {
+          "name": "MCP23S17"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "FRAM_I2C"
+        },
+        {
+          "name": "I2C_SCANNER"
+        },
+        {
+          "name": "Adafruit SPIFlash"
+        },
+        {
+          "name": "SdFat - Adafruit Fork"
+        },
+        {
+          "name": "Appnostic SC16IS7XX Arduino Library"
+        },
+        {
+          "name": "LM75A Arduino library"
+        },
+        {
+          "name": "MPU9250_WE"
+        },
+        {
+          "name": "Sensirion I2C SDP"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "RF24"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "Adafruit ADXL345"
+        },
+        {
+          "name": "Adafruit AHTX0"
+        },
+        {
+          "name": "Adafruit BME680 Library"
+        },
+        {
+          "name": "Adafruit BMP280 Library"
+        },
+        {
+          "name": "Adafruit MPU6050"
+        },
+        {
+          "name": "Adafruit_VL53L0X"
+        },
+        {
+          "name": "Adafruit_VL6180X"
+        },
+        {
+          "name": "DallasTemperature"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "HX711 Arduino Library"
+        },
+        {
+          "name": "SparkFun MAX3010x Pulse and Proximity Sensor Library"
+        },
+        {
+          "name": "Sensirion I2C SCD4x"
+        },
+        {
+          "name": "MD_MAX72XX"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/GroeiAcademie/GroeiAcademie_FrameWork-2.0.0-beta.1.zip",
+      "archiveFileName": "GroeiAcademie_FrameWork-2.0.0-beta.1.zip",
+      "size": 23891995,
+      "checksum": "SHA-256:cf377b87161768af418c5e3da0ffbae8a42d8afbad6c13b4500833aea15beb8a"
+    },
+    {
       "name": "SoftTimerAdvance",
       "version": "1.0.0",
       "author": "Hompain",
@@ -1415865,6 +1416388,31 @@
       "checksum": "SHA-256:46aac382b37ffe8aec527a23c05f3157ed38ad6ab86737808866e8e5b9e6f7d3"
     },
     {
+      "name": "cyfney-cpp",
+      "version": "5.3.5",
+      "author": "anka",
+      "maintainer": "anka",
+      "license": "MIT",
+      "sentence": "Reusable C++ utilities and base classes.",
+      "paragraph": "A header-only library providing general-purpose building blocks, common tools, and foundational components for C++ projects.",
+      "website": "https://github.com/cyfney/cyfney-cpp-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/cyfney/cyfney-cpp-arduino.git",
+      "providesIncludes": [
+        "cyf.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/cyfney/cyfney_cpp-5.3.5.zip",
+      "archiveFileName": "cyfney_cpp-5.3.5.zip",
+      "size": 59253,
+      "checksum": "SHA-256:6b181eac3d4f8958dcca30409f75ad1fd48adcf00ec804287bbc6e6af8c2da33"
+    },
+    {
       "name": "SparkFun SSD168x I2C Interface Library",
       "version": "1.0.0",
       "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
@@ -1419268,6 +1419816,34 @@
       "archiveFileName": "M16-1.0.1.zip",
       "size": 206775,
       "checksum": "SHA-256:78c4882f3b1f63c95bee1c5feec1b82061bd374bf7da74e48f46ec1171dfbf20"
+    },
+    {
+      "name": "M16",
+      "version": "1.1.0",
+      "author": "Andrew R. Brown",
+      "maintainer": "Andrew R. Brown",
+      "sentence": "16-bit audio synthesis library for ESP8266, ESP32, RP2040/RP2350, and Teensy 4.x.",
+      "paragraph": "M16 incliudes wavetable oscillators, envelopes, filters, delay, reverb, chorus, compression, sample playback, MIDI, and physical modelling. Supports dual-core audio rendering, PSRAM auto-detection, and I2S DAC/ADC output.",
+      "website": "https://github.com/algomusic/M16",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "rp2040",
+        "rp2350",
+        "teensy4"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/algomusic/M16.git",
+      "providesIncludes": [
+        "M16.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/algomusic/M16-1.1.0.zip",
+      "archiveFileName": "M16-1.1.0.zip",
+      "size": 265258,
+      "checksum": "SHA-256:e355c7a968f914ed17fd151fd3b0263b56cbf6f734a41dba04fd83f3237cece7"
     },
     {
       "name": "Poom",
@@ -1430736,6 +1431312,27 @@
       "archiveFileName": "OpenEmbeddedProbe-0.0.67.zip",
       "size": 1233696,
       "checksum": "SHA-256:330232e34da68bdc95597267ef0294bd01fa257906129d7c28f6975edbcef66f"
+    },
+    {
+      "name": "OpenEmbeddedProbe",
+      "version": "0.0.68",
+      "author": "Open Embedded Probe contributors",
+      "maintainer": "Open Embedded Probe contributors",
+      "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+      "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+      "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Open-Embedded-Probe/oep-probe-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.68.zip",
+      "archiveFileName": "OpenEmbeddedProbe-0.0.68.zip",
+      "size": 1229011,
+      "checksum": "SHA-256:64091728bce92a20b6ec5da48ad2d9a28c6ad82c059291f57b4e2c96b56e7e9c"
     },
     {
       "name": "MPU9250-DMP",
@@ -1446712,6 +1447309,30 @@
       "checksum": "SHA-256:c3e7b2a8a433246dba81214fa224a1f248cbd629436f2436e1267193f30af031"
     },
     {
+      "name": "AMK_CYD_Universal_TFT",
+      "version": "1.8.3",
+      "author": "Aung Moe Khine",
+      "maintainer": "Aung Moe Khine \u003caungmoekhine@gmail.com\u003e",
+      "sentence": "Universal standalone TFT, touch, sprite, hardware terminal, onboard audio, battery telemetry, 80MHz SPI stress test \u0026 tear-free raster animation driver with 1-line autoSetup and adaptive autoCalibrate for ESP32/S3 CYD resistive \u0026 capacitive boards and ESP32-S3 RGB capacitive boards.",
+      "paragraph": "Bundles high-speed display and touch drivers with runtime hardware auto-probing for 2.4\", 2.8\", 3.2\", 3.5\", and 4.0\" CYD resistive and capacitive boards (ILI9341, ST7789, ST7796, GC9307, XPT2046, GT911, CST820, FT6336, CHSC6540) including ESP32-S3 SPI displays (VIEWE UEDX24320028, ES3C28P) and ESP32-S3 parallel RGB boards (4.3\", 5.0\", 7.0\" 800x480 ST7262 + GT911 capacitive touch). Features certified 80 MHz SPI bus stress testing with NVS persistence (tft.stressTest()), unbuffered tear-free Raster Animation with zero framebuffer, hardware scanline Beam Chasing (command 0x45), panel refresh rate tuning (tft.applyRefreshChoice(), tft.setRefreshStep()), ultra-fast AMK_Terminal (5 KB RAM hardware-scrolling text console), onboard PAM8302 audio amplifier enable \u0026 pop-free tone generation (tft.enableAudio(), tft.playBeep()), calibrated ADC battery telemetry (tft.getBatteryVoltage(), tft.getBatteryPercentage()), 1-line universal SD card mounting (tft.initSD()), 1-line hardware auto-setup (tft.autoSetup()), adaptive multi-point statistical touch calibration with NVS persistence (tft.autoCalibrate()), ambient light auto-dimming with LDR moving average filtering (tft.adjustBrightness()), universal Active-LOW RGB LED control, persistent NVS hardware overrides, full TFT_eSPI and TFT_eSPI_Button compatibility, linear gradients, alpha blending, TFT_eSprite buffering, LVGL v8/v9 integration, and seamless SquareLine Studio / EEZ Studio support.",
+      "website": "https://github.com/aungmoekhine/AMK_CYD_Universal_TFT",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/AungMoeKhine/AMK_CYD_Universal_TFT.git",
+      "providesIncludes": [
+        "AMK_CYD_Universal_TFT.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/AungMoeKhine/AMK_CYD_Universal_TFT-1.8.3.zip",
+      "archiveFileName": "AMK_CYD_Universal_TFT-1.8.3.zip",
+      "size": 5705729,
+      "checksum": "SHA-256:c94f26f035566b142c667b26a8c1e5625875a3adf382e0ffe6a009695a401e83"
+    },
+    {
       "name": "DTG_IoT",
       "version": "1.1.1",
       "author": "DTG Corp",
@@ -1459776,6 +1460397,37 @@
       "checksum": "SHA-256:0317ede36ea337e2150c0083e55b884d63da75c593d8bc66a9c1ea9126821d86"
     },
     {
+      "name": "WUD_Tournaments",
+      "version": "0.9.0",
+      "author": "Qhuy",
+      "maintainer": "Qhuy",
+      "sentence": "Connect an ESP32 or Arduino (AVR) to the NQFT web gamepad over BLE or a Bluetooth UART module (MKE-M15 / JDY-33, HC-05) and receive its control data, and report motor PWM back to the web.",
+      "paragraph": "Receive-only: joystick / D-pad direction, 8 buttons with press/release events, speed level, failsafe, per-wheel settings saved from the web (flash on ESP32, EEPROM on AVR) and single-wheel test requests, all in one CarData class. No motor control: you write the driving code yourself.",
+      "website": "https://github.com/quanhuy38/WUD_Tournaments",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/quanhuy38/WUD_Tournaments.git",
+      "providesIncludes": [
+        "WUD_Tournaments.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "\u003e=2.0.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/quanhuy38/WUD_Tournaments-0.9.0.zip",
+      "archiveFileName": "WUD_Tournaments-0.9.0.zip",
+      "size": 41631,
+      "checksum": "SHA-256:4d008b7664d0216cf194a4639d3085e9e5881a810ce65bc94ccd28d24ea29477"
+    },
+    {
       "name": "ESPNowMesh",
       "version": "1.0.0",
       "author": "Gianluca Vivenzi",
@@ -1462785,6 +1463437,36 @@
       "checksum": "SHA-256:f4690e9dade90fc4e3745f78d89deaf694ecdfec63f430a57d8d5d6a47ee7771"
     },
     {
+      "name": "STeaMi",
+      "version": "0.68.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.0.zip",
+      "archiveFileName": "STeaMi-0.68.0.zip",
+      "size": 529821,
+      "checksum": "SHA-256:da9eec03eb27dcf01793d2cae5fb58142b9d7a9d78c361e404994b3adb878226"
+    },
+    {
       "name": "WiFiClientSecureUdp",
       "version": "1.0.0",
       "author": "Andre Lorbach",
@@ -1464655,6 +1465337,43 @@
       "checksum": "SHA-256:daa34f590e402e5a60bbf6715bf0652b47227c67ac2e881712d4877eaf7675a6"
     },
     {
+      "name": "AgriQLEdge",
+      "version": "3.10.2",
+      "author": "Sbruice Singh / ASPF",
+      "maintainer": "Sbruice Singh / ASPF",
+      "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
+      "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI), RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350) and AVR Mega 2560/1280 and Nano Every (ATmega4809). Not for UNO R3 / Nano classic (too small) or Xtensa ESP32/S2/S3 yet.",
+      "website": "https://agriculture-service-of-product-farm.github.io/AgriQL/embedded/",
+      "category": "Data Storage",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "samd",
+        "sam",
+        "mbed_nano",
+        "mbed_portenta",
+        "mbed_giga",
+        "mbed_rp2040",
+        "rp2040",
+        "renesas_uno",
+        "renesas_portenta",
+        "esp32",
+        "stm32",
+        "nrf52"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge.git",
+      "providesIncludes": [
+        "AgriQLEdge.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.2.zip",
+      "archiveFileName": "AgriQLEdge-3.10.2.zip",
+      "size": 610481,
+      "checksum": "SHA-256:637e9534475c03dac6b83c2398b9a25fb568b6d8b7ed5f79398a5cfe0f1eaf52"
+    },
+    {
       "name": "TEXHOUM_ALPHABOT",
       "version": "1.0.0",
       "author": "TEXHOUM",
@@ -1465664,6 +1466383,40 @@
       "checksum": "SHA-256:8694364db1af3e2a4c2302628abce2a8348877a9e87445a4bd84f9324e1d1c82"
     },
     {
+      "name": "IoTZap",
+      "version": "1.0.1",
+      "author": "Zealyen Labs",
+      "maintainer": "Zealyen Labs",
+      "sentence": "Connect ESP8266 and ESP32 boards to the IoT Zap app over MQTT: widget commands, sensor data, TLS and AES-256-GCM.",
+      "paragraph": "Includes IoTZapMinify, a very simple 5-line way to send and receive for beginners. One helper for WiFi, MQTT, IoT Zap topics, JSON / key=value / list / plain-text messages, start-end markers and encryption. Ready-made example sketches for every widget on ESP-01, ESP8266 NodeMCU, D1 mini, ESP32, D1 mini ESP32, ESP32-S3 and ESP32-C3.",
+      "website": "https://zealyenlabs.in/iotzap",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/zealyeninfotech/IoTZap.git",
+      "providesIncludes": [
+        "IoTZap.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PubSubClient"
+        },
+        {
+          "name": "ArduinoJson",
+          "version": "\u003e=7.0.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/zealyeninfotech/IoTZap-1.0.1.zip",
+      "archiveFileName": "IoTZap-1.0.1.zip",
+      "size": 430775,
+      "checksum": "SHA-256:8e4dbb4f05fd47035b269ba48bd8a472d687eaf164f289516c03a8f69cb9ef34"
+    },
+    {
       "name": "ZModemNonBlocking",
       "version": "1.0.0",
       "author": "dac1e",
@@ -1465955,6 +1466708,272 @@
       "archiveFileName": "Quack_v1-1.0.0.zip",
       "size": 9358,
       "checksum": "SHA-256:268afe0b2687880026e531355da6f8c59a9e39af422882d3ea3f69057c077114"
+    },
+    {
+      "name": "SMRT_Acceleration_Expt",
+      "version": "0.1.0",
+      "author": "Connor P \u003c25779697+cjproc@users.noreply.github.com\u003e",
+      "maintainer": "Connor P \u003c25779697+cjproc@users.noreply.github.com\u003e\u003e",
+      "sentence": "Acceleration experiment controller.",
+      "paragraph": "Features: provides an interface to an infrared timer gate setup to align IR gates, get traversal time, and display the results. Display controller: SH1106. IR receiver: TSOP382xx series. IR transmitter: A standard 940nm infrared LED.",
+      "website": "https://github.com/cjproc/SMRT_Acceleration_Expt",
+      "category": "Timing",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/cjproc/SMRT_Acceleration_Expt.git",
+      "dependencies": [
+        {
+          "name": "IRremote"
+        },
+        {
+          "name": "U8g2"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/cjproc/SMRT_Acceleration_Expt-0.1.0.zip",
+      "archiveFileName": "SMRT_Acceleration_Expt-0.1.0.zip",
+      "size": 6822,
+      "checksum": "SHA-256:ffa491715d9275c2258018cbfc6176d503e3f651d787fb8090485363b5eb4e9b"
+    },
+    {
+      "name": "I2SRMTSerial",
+      "version": "0.1.2",
+      "author": "I2SRMTSerial contributors",
+      "maintainer": "lsdlsd88",
+      "sentence": "Arduino software UART with I2S receive and RMT transmit on ESP32.",
+      "paragraph": "An Arduino Stream with buffered 8N1 reception and blocking GPIO transmission. Receive and transmit can be enabled independently.",
+      "website": "https://github.com/lsdlsd88/I2SRMTSerial",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/lsdlsd88/I2SRMTSerial.git",
+      "providesIncludes": [
+        "I2SRMTSerial.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/lsdlsd88/I2SRMTSerial-0.1.2.zip",
+      "archiveFileName": "I2SRMTSerial-0.1.2.zip",
+      "size": 11694,
+      "checksum": "SHA-256:9ade5525ae53e939851ac91673d7755a876b63ce057b53b30589ff880c35f302"
+    },
+    {
+      "name": "Vira_LLP",
+      "version": "1.0.0",
+      "author": "Mostafa MirMousavi",
+      "maintainer": "Mostafa MirMousavi \u003caloneroot@gmail.com\u003e",
+      "sentence": "Lightweight LoRa Link Protocol library for SX1278 modules.",
+      "paragraph": "Provides packet-based communication with addressing, CRC validation, session IDs, automatic acknowledgements for unicast DATA packets, broadcast support, and packet retransmission. Includes basic and advanced examples.",
+      "website": "https://github.com/admin3314/Vira_LLP",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/admin3314/Vira_LLP.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/admin3314/Vira_LLP-1.0.0.zip",
+      "archiveFileName": "Vira_LLP-1.0.0.zip",
+      "size": 26016,
+      "checksum": "SHA-256:33ff4b8132535ac813d48147787c5cc8cbfd6e266ec8a72454ca03cf72e11c49"
+    },
+    {
+      "name": "Vira WiFi Manager",
+      "version": "2.0.0",
+      "author": "Mostafa MirMousavi",
+      "maintainer": "Mostafa MirMousavi \u003caloneroot@gmail.com\u003e",
+      "license": "MIT",
+      "sentence": "Advanced WiFi Manager for ESP8266 and ESP32 with Captive Portal, Static IP, Gateway and Subnet configuration.",
+      "paragraph": "Vira WiFi Manager (ViraWM) is an advanced WiFi configuration library for ESP8266 and ESP32 based on the original WiFiManager project, redesigned and enhanced with modern features including Captive Portal, Automatic WiFi Connection, Static IP, Gateway, Subnet Mask, WiFi Profile Management, Factory Reset, Custom Parameters and an improved user experience. Designed and Maintained by Mostafa MirMousavi (ViraMedar).",
+      "website": "https://github.com/admin3314/Vira_WiFi_Manager",
+      "category": "Communication",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/admin3314/Vira_WiFi_Manager.git",
+      "providesIncludes": [
+        "ViraWM.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/admin3314/Vira_WiFi_Manager-2.0.0.zip",
+      "archiveFileName": "Vira_WiFi_Manager-2.0.0.zip",
+      "size": 218645,
+      "checksum": "SHA-256:ddc86a4055051029a24458bc4b296176428e303079e1295a1e1e4525818ab972"
+    },
+    {
+      "name": "Vira WiFi Manager",
+      "version": "2.0.1",
+      "author": "Mostafa MirMousavi",
+      "maintainer": "Mostafa MirMousavi \u003caloneroot@gmail.com\u003e",
+      "license": "MIT",
+      "sentence": "Advanced WiFi Manager for ESP8266 with Captive Portal and Static IP configuration.",
+      "paragraph": "Vira WiFi Manager (ViraWM) provides automatic WiFi connection, Captive Portal configuration, EEPROM storage, Static IP, Gateway, Subnet Mask, and WiFi Profile Management for ESP8266.",
+      "website": "https://github.com/admin3314/Vira_WiFi_Manager",
+      "category": "Communication",
+      "architectures": [
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/admin3314/Vira_WiFi_Manager.git",
+      "providesIncludes": [
+        "ViraWM.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/admin3314/Vira_WiFi_Manager-2.0.1.zip",
+      "archiveFileName": "Vira_WiFi_Manager-2.0.1.zip",
+      "size": 217647,
+      "checksum": "SHA-256:04c4f0723b958bcdfdc6d645ced3cba91f8c2f8b3eebc850a946f2b4803f58e0"
+    },
+    {
+      "name": "MakersLlnMrw",
+      "version": "0.1.0",
+      "author": "MakersLLN",
+      "maintainer": "MakersLLN \u003ccontact@makerslln.be\u003e",
+      "sentence": "A lightweight Method Result Wrapper library.",
+      "paragraph": "Provides generic method results with severity levels and notifications for embedded applications.",
+      "website": "https://github.com/licheez/makers-lln-mrw",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/licheez/makers-lln-mrw.git",
+      "providesIncludes": [
+        "MakersLlnMrw.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/licheez/MakersLlnMrw-0.1.0.zip",
+      "archiveFileName": "MakersLlnMrw-0.1.0.zip",
+      "size": 23043,
+      "checksum": "SHA-256:1089b007b4be05a932874e56a94e6eaa83b16b8b29be941ffd17618f11c8ffb6"
+    },
+    {
+      "name": "MicroWAP Browser",
+      "version": "0.9.5",
+      "author": "Jabez Winston",
+      "maintainer": "Jabez Winston",
+      "sentence": "MicroWAP Browser: a WAP/WML 1.3 browser library for Arduino.",
+      "paragraph": "Renders WML pages on any Adafruit_GFX-derived display, takes input from any keypad, and fetches content over HTTP or a WAP gateway via user-supplied Client and UDP objects. Zero heap allocation in the core loop.",
+      "website": "https://github.com/jabezwinston/MicroWAP-Browser",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "stm32",
+        "rp2040",
+        "sam"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jabezwinston/MicroWAP-Browser.git",
+      "providesIncludes": [
+        "MicroWAP.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/jabezwinston/MicroWAP_Browser-0.9.5.zip",
+      "archiveFileName": "MicroWAP_Browser-0.9.5.zip",
+      "size": 261239,
+      "checksum": "SHA-256:5c5a824e42b32b63828413d7038219435cbb4713b9698373fe8aa7890b8cffb9"
+    },
+    {
+      "name": "SDArray",
+      "version": "1.0.0",
+      "author": "FoxyTech",
+      "maintainer": "FoxyTech",
+      "sentence": "Virtual arrays stored on an SD card to save RAM.",
+      "paragraph": "Allows creating large arrays of any data type (int, float, struct) directly on an SD card with standard [] indexing, automatic file expansion, and fast batch writing support.",
+      "website": "https://github.com/FoxyTech-Git/SDArray",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/FoxyTech-Git/SDArray.git",
+      "dependencies": [
+        {
+          "name": "SD"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/FoxyTech-Git/SDArray-1.0.0.zip",
+      "archiveFileName": "SDArray-1.0.0.zip",
+      "size": 17652,
+      "checksum": "SHA-256:af35bfc9b4ceb0bbb74ae55d04975583201dfc8709376013ae8f661284919d45"
+    },
+    {
+      "name": "SDArray",
+      "version": "1.0.1",
+      "author": "FoxyTech",
+      "maintainer": "FoxyTech",
+      "sentence": "Virtual arrays stored on an SD card to save RAM.",
+      "paragraph": "Allows creating large arrays of any data type (int, float, struct) directly on an SD card with standard [] indexing, automatic file expansion, and fast batch writing support.",
+      "website": "https://github.com/FoxyTech-Git/SDArray",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/FoxyTech-Git/SDArray.git",
+      "dependencies": [
+        {
+          "name": "SD"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/FoxyTech-Git/SDArray-1.0.1.zip",
+      "archiveFileName": "SDArray-1.0.1.zip",
+      "size": 19274,
+      "checksum": "SHA-256:b526e139138bbe678e11ee29f887ac3e250b83d676232cba6a3c5404fb962e00"
+    },
+    {
+      "name": "LoRaSecure",
+      "version": "1.0.0",
+      "author": "Etienne de Tocqueville",
+      "maintainer": "Etienne de Tocqueville \u003c357487116+edt993@users.noreply.github.com\u003e",
+      "sentence": "Authenticated LoRa messaging for ESP32 and ESP8266 with acknowledged transactions.",
+      "paragraph": "Reliable node-to-node transactions over SX1262 radios (built on RadioLib): per-transaction handshake, automatic retries, optional reply, and frames authenticated with a truncated HMAC-SHA256. Payloads are authenticated but not encrypted.",
+      "website": "https://github.com/edt993/LoRaSecure",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/edt993/LoRaSecure.git",
+      "providesIncludes": [
+        "LoRaSecure.h"
+      ],
+      "dependencies": [
+        {
+          "name": "RadioLib"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/edt993/LoRaSecure-1.0.0.zip",
+      "archiveFileName": "LoRaSecure-1.0.0.zip",
+      "size": 23455,
+      "checksum": "SHA-256:53f8c46b5de1f3c8261ab1de3c744f0d3c056f805af8e2991877c43cd2cdfc94"
     }
   ]
 }
