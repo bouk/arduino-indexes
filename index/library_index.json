@@ -840949,6 +840949,27 @@
       "checksum": "SHA-256:e3331d8ce38ce88818de3e227d7a4070c637d4d73cd0da3bb5074862b51bce4f"
     },
     {
+      "name": "Deneyap Sicaklik Nem Olcer",
+      "version": "2.0.1",
+      "author": "Turkish Technnology Team Foundation (T3) \u003cdestek@deneyapkart.org\u003e",
+      "maintainer": "Turkish Technnology Team Foundation (T3) \u003cdestek@deneyapkart.org\u003e",
+      "sentence": "Arduino library for Deneyap Temperature Humidity SHTC3",
+      "paragraph": "A simple and efficient library to use Deneyap Temperature Humidity SHTC3 via I2C peripheral.",
+      "website": "https://github.com/deneyapkart/deneyap-sicaklik-nem-olcer-arduino-library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/deneyapkart/deneyap-sicaklik-nem-olcer-arduino-library.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/deneyapkart/Deneyap_Sicaklik_Nem_Olcer-2.0.1.zip",
+      "archiveFileName": "Deneyap_Sicaklik_Nem_Olcer-2.0.1.zip",
+      "size": 10564,
+      "checksum": "SHA-256:cba970dfc6957edbbaaf7a8e8d664d806fd48434c0cfdf18a42bf5a522c05fc1"
+    },
+    {
       "name": "Deneyap Hareket Isik Renk Algilayici Mesafe Olcer",
       "version": "1.0.0",
       "author": "RFtek Electronics \u003ctechsupport@rftek.com.tr\u003e",
@@ -884804,6 +884825,33 @@
       "checksum": "SHA-256:cb303c2d6baec18ec5d0ab8aea19b36ca90815179a6628efea3384fcc1fdba04"
     },
     {
+      "name": "ATC_MiThermometer",
+      "version": "0.5.3",
+      "author": "Matthias Prinke \u003cmatthias-bs@web.de\u003e",
+      "maintainer": "Matthias Prinke \u003cmatthias-bs@web.de\u003e",
+      "sentence": "Arduino library for BLE ATC_MiThermometer thermometer/hygrometer sensors.",
+      "paragraph": "Arduino library for bluetooth low energy thermometer/hygrometer sensor running ATC_MiThermometer firmware.",
+      "website": "https://github.com/matthias-bs/ATC_MiThermometer",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/matthias-bs/ATC_MiThermometer.git",
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "=2.6.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/matthias-bs/ATC_MiThermometer-0.5.3.zip",
+      "archiveFileName": "ATC_MiThermometer-0.5.3.zip",
+      "size": 43861,
+      "checksum": "SHA-256:2e01daacfce7cb4a5123dcf8f69c80bcceec2a83b7cdec2b4af77aff57caaea9"
+    },
+    {
       "name": "Sensesiot",
       "version": "1.0.0",
       "author": "Natthawat Raochaorensinp \u003cchan1sook@hotmail.com\u003e",
@@ -918787,6 +918835,30 @@
       "archiveFileName": "tdslite-0.10.0.zip",
       "size": 5243261,
       "checksum": "SHA-256:6fbd9096f1a164f90edd165e0a05347fe537763dbf58e1644ab8e5af51003fb6"
+    },
+    {
+      "name": "tdslite",
+      "version": "0.11.0",
+      "author": "mkg \u003chello@mkg.dev\u003e",
+      "maintainer": "mkg \u003chello@mkg.dev\u003e",
+      "sentence": "A lightweight MSSQL connector/TDS driver for embedded devices.",
+      "paragraph": "Lightweight, platform independent Microsoft SQL server connector / MS-TDS implementation written in pure C++11 that can work with just 2kB of SRAM. Built around C++s zero cost / only pay for what you use mantra. The implementation is based on Microsoft `MS-TDS: Tabular Data Stream Protocol` technical specification (revision number 33). Works with Arduino, ESP32 and ESP8266 boards, over Ethernet or WiFi.",
+      "website": "https://tdslite.github.io/tdslite/",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tdslite/tdslite.git",
+      "providesIncludes": [
+        "tdslite.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tdslite/tdslite-0.11.0.zip",
+      "archiveFileName": "tdslite-0.11.0.zip",
+      "size": 5294667,
+      "checksum": "SHA-256:0fa5d88f708265ea4a5baec67d2ce275ce594594b25012029f3d852e545b052f"
     },
     {
       "name": "SimpleDCMotor",
@@ -955039,6 +955111,29 @@
       "checksum": "SHA-256:15004ef4e7a94a8a27cb50b35613b7bcbe1881b7e3c0ac7c720a2a91bae73e32"
     },
     {
+      "name": "ESP8266SAM_ES",
+      "version": "1.1.3",
+      "author": "Juan Pablo Marquez \u003cpablo.marquez.dsc@gmail.com\u003e",
+      "maintainer": "Juan Pablo Marquez \u003cpablo.marquez.dsc@gmail.com\u003e",
+      "sentence": "Speech synthesis in spanish on the ESP8266, ESP32, and RP2040",
+      "paragraph": "Speech synthesis program SAM in spanish ported to ESP8266/ESP32/RP2040 and ESP8266Audio",
+      "website": "https://github.com/pablomarquez76/ESP8266SAM_ES",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/pablomarquez76/ESP8266SAM_ES.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/pablomarquez76/ESP8266SAM_ES-1.1.3.zip",
+      "archiveFileName": "ESP8266SAM_ES-1.1.3.zip",
+      "size": 54348,
+      "checksum": "SHA-256:1632aad0b9213ae252fd07338a76344f15b2f29d2123d4a58b84f39f75eab9c3"
+    },
+    {
       "name": "SparkFun Weather Meter Kit Arduino Library",
       "version": "1.0.0",
       "author": "SparkFun Electronics",
@@ -971845,6 +971940,27 @@
       "archiveFileName": "PS4Controller-1.1.0.zip",
       "size": 42081,
       "checksum": "SHA-256:ea06da1ec7490999ef4e460d61a73a813d1c4e07b27910561939237df296f855"
+    },
+    {
+      "name": "PS4Controller",
+      "version": "1.1.1",
+      "author": "Juan Pablo Marquez",
+      "maintainer": "Juan Pablo Marquez",
+      "sentence": "Control your ESP32 projects with a PS4 controller!",
+      "paragraph": "Emulate a PS4 console tricking the PS4 controller into connecting with the ESP32.",
+      "website": "https://github.com/pablomarquez76/PS4_Controller_Host",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/pablomarquez76/PS4_Controller_Host.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/pablomarquez76/PS4Controller-1.1.1.zip",
+      "archiveFileName": "PS4Controller-1.1.1.zip",
+      "size": 42240,
+      "checksum": "SHA-256:c85cf0cd16715ef942c542d4a4ebc67781a1960dd5fc540104cc8b8ecb2d2fb7"
     },
     {
       "name": "SimpleTime",
@@ -1153535,6 +1153651,114 @@
       "archiveFileName": "AMY_Synthesizer-1.2.217.zip",
       "size": 44745474,
       "checksum": "SHA-256:a97314d43906fed40c7d8d3bd2ecc613f459634062c5960aeb13c83fb9ae2ef9"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.218",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.218.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.218.zip",
+      "size": 44745805,
+      "checksum": "SHA-256:35a6b377e860bc4b8ee82888a6c2c1a318e721501ecaba8c8b6728a871587ba1"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.219",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.219.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.219.zip",
+      "size": 44743397,
+      "checksum": "SHA-256:c2f50e73dc6d564c00d5858e7af9ba1d05093e18ab2dad25b558d710e6551bef"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.220",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.220.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.220.zip",
+      "size": 44313087,
+      "checksum": "SHA-256:6e4a60909fbd769ff6ba4675033f971428c5c8c95fb5710db178e0f4edb12dd4"
     },
     {
       "name": "ArduboyI2C",
@@ -1401958,6 +1402182,49 @@
       "checksum": "SHA-256:3881a2636826472ead721eefa8e84d929e95d3e844b7279b2f29bd53281b519e"
     },
     {
+      "name": "NetworkProfile",
+      "version": "0.12.0",
+      "author": "Péter Soós",
+      "maintainer": "Péter Soós",
+      "license": "MIT",
+      "sentence": "Thread-safe network interface configuration profiles for ESP32, ESP8266 and AVR.",
+      "paragraph": "WiFiProfile and EthProfile hold a network interface's configuration (DHCP/static IP, DNS, hostname, MAC address, priority for ETH -\u003e WiFi fallback). NtpProfile holds the NTP servers a device synchronises from, and MqttProfile the settings needed to reach an MQTT broker. All four offer thread-safe access, validation, persistent storage via Preferences, and JSON serialisation. Depends on the Host library.",
+      "website": "https://github.com/soosp/NetworkProfile",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/soosp/NetworkProfile.git",
+      "providesIncludes": [
+        "NetworkProfile.h",
+        "EthProfile.h",
+        "WiFiProfile.h",
+        "MqttProfile.h",
+        "NtpProfile.h",
+        "SyslogProfile.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Host"
+        },
+        {
+          "name": "EEPROMPreferences"
+        },
+        {
+          "name": "Preferences"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/soosp/NetworkProfile-0.12.0.zip",
+      "archiveFileName": "NetworkProfile-0.12.0.zip",
+      "size": 98598,
+      "checksum": "SHA-256:468aaa0df6175732d5a41d5b314320db304a2a8bc53c794bcb24bbb08411f21f"
+    },
+    {
       "name": "NetworkManager",
       "version": "0.1.0",
       "author": "Péter Soós \u003chttps://github.com/soosp\u003e",
@@ -1424817,6 +1425084,41 @@
       "archiveFileName": "SyslogSender-0.2.2.zip",
       "size": 33479,
       "checksum": "SHA-256:e1e06b5f95b3559a48bb080d360235e928ecb018a9c7f91dba87b92636b97a0a"
+    },
+    {
+      "name": "SyslogSender",
+      "version": "0.2.3",
+      "author": "Péter Soós \u003chttps://github.com/soosp\u003e",
+      "maintainer": "Péter Soós \u003chttps://github.com/soosp\u003e",
+      "sentence": "Sends RFC 5424 syslog messages over UDP; forwards ESP_LOG on ESP32.",
+      "paragraph": "A sender, not a logging framework: frames and sends what ESP_LOG (ESP32), a library's logger callback, or the application hands it. No queue, no heap after begin(), thread-safe on ESP32, host-testable framing. Depends on Host for target validation.",
+      "website": "https://github.com/soosp/SyslogSender",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/soosp/SyslogSender.git",
+      "providesIncludes": [
+        "SyslogSender.h",
+        "SyslogEspLogHook.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Host"
+        },
+        {
+          "name": "Ethernet"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/soosp/SyslogSender-0.2.3.zip",
+      "archiveFileName": "SyslogSender-0.2.3.zip",
+      "size": 33824,
+      "checksum": "SHA-256:25e7a1241976fe888bc066bd8d574229393b98268efcf18ff792eebaaf2077c2"
     },
     {
       "name": "SparkFun SFA40 Arduino Library",
@@ -1454358,6 +1454660,51 @@
       "checksum": "SHA-256:bc9f1100cfad4c1f1a0aa6c856d8adacf26dc0b89d37e7991640375ccae42256"
     },
     {
+      "name": "BlueGraysIoT",
+      "version": "0.2.0",
+      "author": "Yunus Emre Eke \u003cinfo@bluegrays.com\u003e",
+      "maintainer": "BlueGrays \u003cinfo@bluegrays.com\u003e",
+      "sentence": "Control ESP32, ESP8266 and Raspberry Pi Pico W boards from the BlueGrays app over a secure WebSocket.",
+      "paragraph": "Switches, sliders, colors and live sensor values with charts in the BlueGrays mobile app. TLS with bundled root certificates, automatic Wi-Fi and server reconnects, rate limiting and state restore after a power cut. The BlueGrays app generates the code. The device key travels only in the connection header and is never printed.",
+      "website": "https://bluegrays.com",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/yemreeke/BlueGraysIoT.git",
+      "providesIncludes": [
+        "BlueGraysIoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "WebSockets",
+          "version": "\u003e=2.6.0"
+        },
+        {
+          "name": "ArduinoJson",
+          "version": "\u003e=7.0.0"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "Adafruit NeoPixel"
+        },
+        {
+          "name": "ESP32Servo"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/yemreeke/BlueGraysIoT-0.2.0.zip",
+      "archiveFileName": "BlueGraysIoT-0.2.0.zip",
+      "size": 55490,
+      "checksum": "SHA-256:9dd8a5395ef0fe6d95fe3bcef433541abbae9cc2bcc44bf5b6c5857cf8cc788a"
+    },
+    {
       "name": "MicroTaskMonitor",
       "version": "1.0.0",
       "author": "MicroTask Monitor Contributors",
@@ -1459303,6 +1459650,38 @@
       "checksum": "SHA-256:ff1488137dd14245aecc0b77952437fd5e7c1323be22b596c2479a8f293a0489"
     },
     {
+      "name": "SesEpaper",
+      "version": "2.2.0",
+      "author": "DocBigs-Lab",
+      "maintainer": "DocBigs-Lab",
+      "sentence": "Drivers for black/white/red e-paper panels from SES-imagotag shelf labels: 7.4\" (Pervasive E2741ES083), 5.81\" (E2581JS061, E2581JS0G1), 5.65\" (E2565JS0B1) and 4.2\" (E2417JS0D1).",
+      "paragraph": "Epd74: 800x480, IST7x32. Epd581: 720x256 (VUSION 5.9), driver generation 06 or 0G detected from the panel OTP, parameters read from the OTP. Epd565: 600x448, IST7136, parameters read from the panel OTP. Epd42: 400x300, UC8176-compatible, adjustable temperature. Adafruit GFX based. Tested on the Waveshare e-Paper ESP32 Driver Board and the Seengreat ESP32-C6 E-Paper Driver Board.",
+      "website": "https://github.com/DocBigs-Lab/ses-imagotag-bwr-epaper",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/DocBigs-Lab/ses-imagotag-bwr-epaper.git",
+      "providesIncludes": [
+        "Epd74.h",
+        "Epd581.h",
+        "Epd565.h",
+        "Epd42.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/DocBigs-Lab/SesEpaper-2.2.0.zip",
+      "archiveFileName": "SesEpaper-2.2.0.zip",
+      "size": 2607685,
+      "checksum": "SHA-256:66718fe9d018440efc513a86532a9b3d7ac231b6db10feee3890871085d288a9"
+    },
+    {
       "name": "C3Portal",
       "version": "2.0.0",
       "author": "Oleg Nikitin",
@@ -1459367,6 +1459746,27 @@
       "archiveFileName": "RP2040_ppm-2.0.0.zip",
       "size": 63484,
       "checksum": "SHA-256:cf730f6e56c414377839b45aa2f214233bda931bdb5a212ae734c528fc9074e6"
+    },
+    {
+      "name": "RP2040_ppm",
+      "version": "2.1.0",
+      "author": "fanfanlatulipe26",
+      "maintainer": "fanfanlatulipe26",
+      "sentence": "RP2040_ppm is a library that provides decoding and coding of PPM signals widely used in RC transmitters and receivers equipments.",
+      "paragraph": "The library uses the Programmable I/O (PIO) hardware subsystem of the Raspberry Pi RP2040 processor and all output or input waveforms are managed by the hardware, requesting only a small load to the CPU.",
+      "website": "https://github.com/fanfanlatulipe26/RP2040_ppm",
+      "category": "Communication",
+      "architectures": [
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/fanfanlatulipe26/RP2040_ppm.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/fanfanlatulipe26/RP2040_ppm-2.1.0.zip",
+      "archiveFileName": "RP2040_ppm-2.1.0.zip",
+      "size": 63597,
+      "checksum": "SHA-256:814212d3de3f0fec41c9083bee7c1b434771bc0efed4ebcd80938650d3a03537"
     },
     {
       "name": "ESP32StorageLibrary",
@@ -1459770,6 +1460170,37 @@
       "archiveFileName": "SolumEpaper-0.1.0.zip",
       "size": 898309,
       "checksum": "SHA-256:350617072e94e1df05a55901f094b081b93cdec5f0ad124ce3cfb2058fd66df7"
+    },
+    {
+      "name": "SolumEpaper",
+      "version": "0.2.0",
+      "author": "DocBigs-Lab",
+      "maintainer": "DocBigs-Lab",
+      "sentence": "Drivers for e-paper panels from SOLUM shelf labels: 2.0\" black/white/yellow/red (EL020L8C4C) 2.9\" black/white/red (EL029D3WRA) and 3.5\" black/white/yellow/red (ELM35R8C4C).",
+      "paragraph": "Epd20: 200x152, four colours (black, white, yellow, red), 2 bit per pixel, init sequence after the OpenEPaperLink Solum firmware. Epd29: 384x168, black/white/red, SSD16xx controller (panel HINK-E029A07-A1). Epd35: 480x224, four colours, same init as Epd20. Adafruit GFX based. Tested on the Seengreat ESP32-C6 E-Paper Driver Board and the Waveshare e-Paper ESP32 Driver Board, with the Arduino library and the ESPHome component. Also an ESPHome external component (solum_epaper).",
+      "website": "https://github.com/DocBigs-Lab/solum-epaper",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/DocBigs-Lab/solum-epaper.git",
+      "providesIncludes": [
+        "Epd20.h",
+        "Epd29.h",
+        "Epd35.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/DocBigs-Lab/SolumEpaper-0.2.0.zip",
+      "archiveFileName": "SolumEpaper-0.2.0.zip",
+      "size": 3443117,
+      "checksum": "SHA-256:cdc4b432eefbc3d8744a50a76015cd64d216a52e788cfe823d7089fcde6be31b"
     },
     {
       "name": "ESP32Syslog",
@@ -1463710,6 +1464141,36 @@
       "checksum": "SHA-256:bc69b800c4f72b9f0815c320ba1bc7752a6e6973d38c395b43a840e1e031ed84"
     },
     {
+      "name": "AetheriumIoT",
+      "version": "1.0.1",
+      "author": "Aetherium Labs",
+      "maintainer": "Aetherium Labs",
+      "sentence": "Connect ESP32 / ESP8266 to an Aetherium IoT dashboard with one API key.",
+      "paragraph": "Send and receive keywords (bool, int, long, float, double, string) over MQTT, get control values from the dashboard, rules and schedules, and receive OTA firmware updates.",
+      "website": "https://aetheriumlabs.in/iot-library",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/firozkhandeveloper-prog/AetheriumIOT.git",
+      "providesIncludes": [
+        "AetheriumIoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PubSubClient"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/firozkhandeveloper-prog/AetheriumIoT-1.0.1.zip",
+      "archiveFileName": "AetheriumIoT-1.0.1.zip",
+      "size": 13539,
+      "checksum": "SHA-256:03ee5f63648e504008ef63e20be812a512ae67960141cce673848c540926a68d"
+    },
+    {
       "name": "TinyGsmA7670E",
       "version": "1.0.0",
       "author": "fwino",
@@ -1464985,6 +1465446,36 @@
       "checksum": "SHA-256:171c9df7c5fe4ea91bbbdcaf58b1b3863045187e8009ce77ebb3ea906a7a72e9"
     },
     {
+      "name": "BleKbdHost",
+      "version": "0.4.0",
+      "author": "lwgena",
+      "maintainer": "lwgena",
+      "sentence": "Connect external BLE HID keyboards to ESP32 and M5Stack (non-blocking HOGP Central/Host).",
+      "paragraph": "Connects physical Bluetooth Low Energy keyboards to ESP32, M5Stack, and M5StickC projects in a few lines of code using NimBLE-Arduino. Features NVS auto-reconnection, Just Works and 6-digit passcode (MITM) pairing, US/JIS keymaps, numpad/media key decoding, key-release events, and non-blocking UI hooks.",
+      "website": "https://github.com/tinyalg/BleKbdHost",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tinyalg/BleKbdHost-Arduino.git",
+      "providesIncludes": [
+        "BleKbdHost.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino",
+          "version": "\u003e=2.5.2"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tinyalg/BleKbdHost-0.4.0.zip",
+      "archiveFileName": "BleKbdHost-0.4.0.zip",
+      "size": 37135,
+      "checksum": "SHA-256:a36a68d941ee810be78dd8357700502d116d335686c4e17b30016a038783a646"
+    },
+    {
       "name": "nulllab_aq01",
       "version": "1.0.0",
       "author": "anka",
@@ -1465372,6 +1465863,43 @@
       "archiveFileName": "AgriQLEdge-3.10.2.zip",
       "size": 610481,
       "checksum": "SHA-256:637e9534475c03dac6b83c2398b9a25fb568b6d8b7ed5f79398a5cfe0f1eaf52"
+    },
+    {
+      "name": "AgriQLEdge",
+      "version": "3.10.3",
+      "author": "Sbruice Singh / ASPF",
+      "maintainer": "Sbruice Singh / ASPF",
+      "sentence": "Power-cut-safe sensor reading log on raw flash, readable by the AgriQL server.",
+      "paragraph": "Append-only, no heap, about 14 KB of flash and 664 bytes of RAM. Batches readings into checksummed frames, never programs a byte twice, recovers from torn writes, rotates erases across the partition, and forwards whole segments to a gateway. Precompiled for Cortex-M0+/M3/M4/M7/M33 (any float ABI), Xtensa (ESP32, ESP32-S2, ESP32-S3), RISC-V (ESP32-C2/C3/C5/C6/C61/H2/P4, RP2350) and AVR Mega 2560/1280 and Nano Every (ATmega4809). Not for UNO R3 / Nano classic (too small).",
+      "website": "https://agriculture-service-of-product-farm.github.io/AgriQL/embedded/",
+      "category": "Data Storage",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "samd",
+        "sam",
+        "mbed_nano",
+        "mbed_portenta",
+        "mbed_giga",
+        "mbed_rp2040",
+        "rp2040",
+        "renesas_uno",
+        "renesas_portenta",
+        "esp32",
+        "stm32",
+        "nrf52"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge.git",
+      "providesIncludes": [
+        "AgriQLEdge.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Agriculture-Service-of-Product-Farm/AgriQLEdge-3.10.3.zip",
+      "archiveFileName": "AgriQLEdge-3.10.3.zip",
+      "size": 717605,
+      "checksum": "SHA-256:5209aebcdb7ba15851ffb546517e8445136fc731f35cfafd78fe4b27f6be951c"
     },
     {
       "name": "TEXHOUM_ALPHABOT",
@@ -1466974,6 +1467502,178 @@
       "archiveFileName": "LoRaSecure-1.0.0.zip",
       "size": 23455,
       "checksum": "SHA-256:53f8c46b5de1f3c8261ab1de3c744f0d3c056f805af8e2991877c43cd2cdfc94"
+    },
+    {
+      "name": "XDB401",
+      "version": "1.0.0",
+      "author": "Don Gibson, Greybeard Precision Studio",
+      "maintainer": "Don Gibson \u003cgreybeardprecision@gmail.com\u003e",
+      "sentence": "ESP32 Arduino I2C driver for the XDB401 pressure and temperature sensor.",
+      "paragraph": "Reads pressure and temperature with configurable pressure averaging, zeroing, and hysteresis.",
+      "website": "https://github.com/RigelSixSix/XDB401-I2C",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/RigelSixSix/XDB401-I2C.git",
+      "providesIncludes": [
+        "XDB401.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/RigelSixSix/XDB401-1.0.0.zip",
+      "archiveFileName": "XDB401-1.0.0.zip",
+      "size": 20443,
+      "checksum": "SHA-256:af814f724cb8f99addcf04ad7a5a30709a9edac5d10b5d49282fbb42a974c67c"
+    },
+    {
+      "name": "AirNginESP8266",
+      "version": "0.1.1",
+      "author": "AirNgin Team",
+      "maintainer": "AirNgin Team \u003cdev@airngin.com\u003e",
+      "sentence": "Connect ESP8266 Wi-Fi devices to AirNgin using MQTT over TLS.",
+      "paragraph": "Includes app provisioning by SoftAP or mDNS, command replies, telemetry, and optional AES-256-GCM payloads.",
+      "website": "https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino.git",
+      "providesIncludes": [
+        "AirNginESP8266.h"
+      ],
+      "dependencies": [
+        {
+          "name": "MQTT",
+          "version": "\u003e=2.6.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNginESP8266-0.1.1.zip",
+      "archiveFileName": "AirNginESP8266-0.1.1.zip",
+      "size": 84321,
+      "checksum": "SHA-256:567ddedc00cd50196f471b6aa88f8744ac7dd81d8b69a1dfd7ec0c009fde2672"
+    },
+    {
+      "name": "AirNginESP8266",
+      "version": "0.1.2",
+      "author": "AirNgin Team",
+      "maintainer": "AirNgin Team \u003cdev@airngin.com\u003e",
+      "sentence": "Connect ESP8266 Wi-Fi devices to AirNgin using MQTT over TLS.",
+      "paragraph": "Includes app provisioning by SoftAP or mDNS, command replies, telemetry, and optional AES-256-GCM payloads.",
+      "website": "https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/DevNgin-org/AirNgin-ESP8266-Arduino.git",
+      "providesIncludes": [
+        "AirNginESP8266.h"
+      ],
+      "dependencies": [
+        {
+          "name": "MQTT",
+          "version": "\u003e=2.6.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNginESP8266-0.1.2.zip",
+      "archiveFileName": "AirNginESP8266-0.1.2.zip",
+      "size": 84349,
+      "checksum": "SHA-256:58561384721611b7bab5e31fefa7a88ccfdb11bdde5bfbf91592db90333905fd"
+    },
+    {
+      "name": "ESP32PhoneDisplay",
+      "version": "0.1.0",
+      "author": "Jon Lotz",
+      "maintainer": "Jon Lotz",
+      "sentence": "Use your iPhone as a wireless display for ESP32 projects.",
+      "paragraph": "Drop-in replacement for Adafruit_GFX that renders over BLE or WiFi to the ESP32PhoneDisplay iPhone app. Efficient binary protocol sends single commands for text, circles, and all shapes. Supports custom transports (LoRa, serial, etc.) via GraphicsTransport interface. BLE and WiFi transports included.",
+      "website": "https://github.com/jon-arduino/ESP32PhoneDisplay",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jon-arduino/ESP32PhoneDisplay.git",
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "NimBLE-Arduino"
+        },
+        {
+          "name": "AsyncTCP"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32PhoneDisplay-0.1.0.zip",
+      "archiveFileName": "ESP32PhoneDisplay-0.1.0.zip",
+      "size": 45455,
+      "checksum": "SHA-256:fd24361767bde5385842e9af7d175c096a649f3a75b902ce188c409a164f93d0"
+    },
+    {
+      "name": "ESP32PhoneDisplay",
+      "version": "1.0.0",
+      "author": "Jon Lotz",
+      "maintainer": "Jon Lotz",
+      "sentence": "Use an iPhone as a wireless display for your ESP32 project.",
+      "paragraph": "Draw graphics and receive touch input over BLE or WiFi using the RemoteGraphics iOS app. Compatible with Adafruit GFX API. Supports BLE, WiFi, and simultaneous dual-transport. Includes RemoteTouchScreen (Adafruit_TouchScreen compatible) and Adafruit_TFTLCD compat layer for easy porting.",
+      "website": "https://github.com/jon-arduino/ESP32PhoneDisplay",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jon-arduino/ESP32PhoneDisplay.git",
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino"
+        },
+        {
+          "name": "AsyncTCP"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/jon-arduino/ESP32PhoneDisplay-1.0.0.zip",
+      "archiveFileName": "ESP32PhoneDisplay-1.0.0.zip",
+      "size": 169337,
+      "checksum": "SHA-256:cf4557b96b53c3e96e3f0a7308b758e2379590aff312500fda469f71de15e1d2"
+    },
+    {
+      "name": "CanSat Kit v2 library",
+      "version": "1.0.0",
+      "author": "Grzegorz Gajoch \u003cgrzegorz@gajoch.pl\u003e, Michal Gumiela \u003cmichal.gumiela@gmail.com\u003e",
+      "maintainer": "Grzegorz Gajoch \u003cgrzegorz@gajoch.pl\u003e",
+      "sentence": "Library for the CanSat Kit v2 board (RP2350).",
+      "paragraph": "SX1278 LoRa radio driver with background receive/transmit buffers, BMP280 pressure sensor driver and pin definitions of the CanSat Kit v2 board. Requires the arduino-pico core.",
+      "website": "https://github.com/CanSatKit/CanSatKit-v2-library",
+      "category": "Communication",
+      "architectures": [
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/CanSatKit/CanSatKit-v2-library.git",
+      "providesIncludes": [
+        "CanSatKit.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/CanSatKit/CanSat_Kit_v2_library-1.0.0.zip",
+      "archiveFileName": "CanSat_Kit_v2_library-1.0.0.zip",
+      "size": 47998,
+      "checksum": "SHA-256:4c81f41cf6ce7640416fbd0687ba3d143d6e320fa137e6ac051ac1346ec1f359"
     }
   ]
 }
