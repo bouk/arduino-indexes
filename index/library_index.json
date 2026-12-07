@@ -855259,6 +855259,30 @@
       "checksum": "SHA-256:96600a62e762b082156a2cc7e5dc3ceab487843a3a27b95ba0910bc21ba568c8"
     },
     {
+      "name": "SmoothProgress",
+      "version": "1.5.0",
+      "author": "Dejan Gjorgjevikj \u003cdejan.gjorgjevikj@gmail.com\u003e",
+      "maintainer": "Dejan Gjorgjevikj \u003cdejan.gjorgjevikj@gmail.com\u003e",
+      "sentence": "Smooth (pixel-by-pixel) horizontal and vertical progress bars and dials for character LCD displays (16x2, 20x4, ...).",
+      "paragraph": "Allows showing up to 4 independent smooth progress bars on a single character LCD displays like 1602, 2004, 1604, ... Supports horizontal and vertical progress bars, and dials (a pointer moving along a scale). Supports several (predefined) or user defined visual styles for the progress bars. Enables storing data for the styles in RAM or FLASH (PROGMEM). Uses LiquidCrystal (LiquidCrystal_I2C, hd44780), or mostly any library for character LCD displays that use Hitachi HD44780 or compatible controller that implements write(uint8_t), setCursor(uint8_t, uint8_t) and createChar(uint8_t, uint8_t[]) member functions. Supports parallel use of multiple character LCD displays.",
+      "website": "https://github.com/Gjorgjevikj/SmoothProgress.git",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Gjorgjevikj/SmoothProgress.git",
+      "providesIncludes": [
+        "SmoothProgress.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Gjorgjevikj/SmoothProgress-1.5.0.zip",
+      "archiveFileName": "SmoothProgress-1.5.0.zip",
+      "size": 337100,
+      "checksum": "SHA-256:2c3ec9409cfcb220a9a87b4d92d585079f5403440eea006c0d5903e88db91a9a"
+    },
+    {
       "name": "RMDX",
       "version": "1.0.0",
       "author": "Matthieu Vigne",
@@ -941334,6 +941358,28 @@
       "checksum": "SHA-256:734656581884636b8a9bc09231c983f3dd482314fb55102e108254c4d32ffa97"
     },
     {
+      "name": "nrf_to_nrf",
+      "version": "1.7.4",
+      "author": "TMRh20",
+      "maintainer": "TMRh20",
+      "sentence": "OSI Layer 2 - NRF52x to NRF24L01+ ESB communication",
+      "paragraph": "Communicate to \u0026 from both NRF52x and NRF24L01+ using the API of the RF24 library",
+      "website": "https://github.com/TMRh20/nrf_to_nrf",
+      "category": "Communication",
+      "architectures": [
+        "nordicnrf52",
+        "nrf52"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/TMRh20/nrf_to_nrf.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/TMRh20/nrf_to_nrf-1.7.4.zip",
+      "archiveFileName": "nrf_to_nrf-1.7.4.zip",
+      "size": 97291,
+      "checksum": "SHA-256:9c97590332caebc82d326c8305b9b594a2a7410dbcd445bf3cd2ba5bbb9abe2b"
+    },
+    {
       "name": "ConfigAssist",
       "version": "2.6.0",
       "author": "gemi254 \u003cgemi254@hotmail.com\u003e",
@@ -1013826,6 +1013872,35 @@
       "checksum": "SHA-256:79a61cfad818919a3100ebad020d937ebfc9b084b73966f888973734ff5c5796"
     },
     {
+      "name": "PestoLink-Receive",
+      "version": "1.13.0",
+      "author": "Alfredo Systems",
+      "maintainer": "Jacob Williams",
+      "sentence": "Library for communicating over BLE to PestoLink-Online.",
+      "paragraph": "This library runs on a robot so it can be controlled by a driver with a driverstation running PestoLink-Online.",
+      "website": "https://github.com/AlfredoSystems/PestoLink-Receive",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/AlfredoSystems/PestoLink-Receive.git",
+      "providesIncludes": [
+        "PestoLink-Receive.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoBLE"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/AlfredoSystems/PestoLink_Receive-1.13.0.zip",
+      "archiveFileName": "PestoLink_Receive-1.13.0.zip",
+      "size": 18500,
+      "checksum": "SHA-256:fce1112a284a41c72f3283557f55e638aff621c8bbef23b67e00064ee55eb03a"
+    },
+    {
       "name": "Serial_Monitor",
       "version": "4.0.3",
       "author": "Adrian \u003cadrian@gmail.com\u003e",
@@ -1049750,6 +1049825,28 @@
       "archiveFileName": "EspNowCam-0.2.2.zip",
       "size": 1352438,
       "checksum": "SHA-256:c09d32082e44120137088dae84ca5f13fe3a60c79564f2e254fba55dd94c8b77"
+    },
+    {
+      "name": "EspNowCam",
+      "version": "0.2.3",
+      "author": "@hpsaturn",
+      "maintainer": "Antonio Vanegas \u003chpsaturn@gmail.com\u003e",
+      "license": "GPL-3.0-only",
+      "sentence": "ESPNowCam, a straightforward video streamer for popular ESP32Cam models, leveraging the ESPNow protocol. No need for IPs, routers, or credentials—keeping it simple! :D",
+      "paragraph": "ESPNowCam supports ESP32 Cameras for give an easy video streamer from popular ESP32Cam models and it uses ESPNow protocol. No IP, No routers, No credentials. It has broadcast and P2P support. **This library is for general purpose**, as it receives pointers to data, such as buffers, strings, images, or any byte-formatted content. This versatility allows you to transmit larger packages. Tested on ESP32S3 cameras. Please visit my ESP32 Telegram channel https://t.me/esp_es and ask any doubt.",
+      "website": "https://github.com/hpsaturn/esp32s3-cam",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/hpsaturn/esp32s3-cam.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/hpsaturn/EspNowCam-0.2.3.zip",
+      "archiveFileName": "EspNowCam-0.2.3.zip",
+      "size": 1383500,
+      "checksum": "SHA-256:cb6430df03ee176a74901d2cc9eb4557c1a8962dd6f3eeb987a34095006c9204"
     },
     {
       "name": "NonBlockingSequence",
@@ -1153761,6 +1153858,78 @@
       "checksum": "SHA-256:6e4a60909fbd769ff6ba4675033f971428c5c8c95fb5710db178e0f4edb12dd4"
     },
     {
+      "name": "AMY Synthesizer",
+      "version": "1.2.221",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.221.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.221.zip",
+      "size": 44314584,
+      "checksum": "SHA-256:8d201ae8cff006f52705db0d7200a7b34dba385e701c69cb72c7f3dd3cadb1ae"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.222",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.222.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.222.zip",
+      "size": 44316002,
+      "checksum": "SHA-256:b1bebe218cef8a53cddfd6d1b38339612e5f1e23ac8523ae52aa209db180f5c8"
+    },
+    {
       "name": "ArduboyI2C",
       "version": "2.0.3",
       "author": "sub1inear",
@@ -1241019,7 +1241188,7 @@
       "sentence": "pdi framework stack for easy configurable applications",
       "paragraph": "pdi framework includes all services like gpio, wifi, http, mqtt, ntp, ota, napt, espnow, mesh, server etc. which are ready to use in all applications",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241042,7 +1241211,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp devices. Designed to easily enable/disable services such as WiFi, HTTP, MQTT, SSH server, Telnet server, OTA, GPIO, Serial, and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http server, telnet, ssh server etc. which are ready to use in all applications",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241065,7 +1241234,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp devices. Designed to easily enable/disable services such as WiFi, HTTP, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http server, telnet, ssh server, sftp etc. which are ready to use in all applications",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241088,7 +1241257,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp devices. Designed to easily enable/disable services such as WiFi, HTTP, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http server, telnet, ssh server, sftp etc. which are ready to use in all applications",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241111,7 +1241280,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241134,7 +1241303,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241157,7 +1241326,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241180,7 +1241349,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241203,7 +1241372,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241226,7 +1241395,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241249,7 +1241418,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241272,7 +1241441,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241295,7 +1241464,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241318,7 +1241487,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241341,7 +1241510,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241364,7 +1241533,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241387,7 +1241556,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241410,7 +1241579,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241433,7 +1241602,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241456,7 +1241625,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241479,7 +1241648,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241502,7 +1241671,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241525,7 +1241694,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241548,7 +1241717,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241571,7 +1241740,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Time, Crontab, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, Time, Crontab, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241594,7 +1241763,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Time, Crontab, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, Time, Crontab, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241617,7 +1241786,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Time, Crontab, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, Time, Crontab, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241640,7 +1241809,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Time, Crontab, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, Time, Crontab, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241663,7 +1241832,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Time, Crontab, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, Time, Crontab, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241686,7 +1241855,7 @@
       "sentence": "Portable Device Interface (PDI) framework stack for easy configurable applications running over avr, esp8266, esp32 devices. Designed to easily manage services such as WiFi, HTTP/S, MQTT, SSH server, SFTP, Telnet server, OTA, GPIO, Serial, Time, Crontab, Commandline terminal and much more.",
       "paragraph": "pdi framework includes all services like gpio, wifi, cmd, mqtt, ntp, ota, napt, http/s server, telnet, ssh server, sftp, Time, Crontab, commandline terminal etc. which are ready to use in all applications where arduino, esp8266, esp32 devices will be used.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241709,7 +1241878,7 @@
       "sentence": "Portable Device Interface (PDI) is a C++ framework that boots your device into a tiny OS: a shell over serial, Telnet and SSH, a web portal, SFTP, MQTT, OTA updates, cron, users and files.",
       "paragraph": "Flash one sketch and the device comes up with a login shell that has 75+ commands, pipes and scripts, a web portal with users and permissions, a filesystem with /proc, /sys, /dev and /tmp, SD cards, MQTT, OTA updates over WiFi and cron jobs. Each device gets the services its hardware can carry, and your own code runs alongside them.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241732,7 +1241901,7 @@
       "sentence": "Portable Device Interface (PDI) is a C++ framework that boots your device into a tiny OS: a shell over serial, Telnet and SSH, a web portal, SFTP, MQTT, OTA updates, cron, users and files.",
       "paragraph": "Flash one sketch and the device comes up with a login shell that has 75+ commands, pipes and scripts, a web portal with users and permissions, a filesystem with /proc, /sys, /dev and /tmp, SD cards, MQTT, OTA updates over WiFi and cron jobs. Each device gets the services its hardware can carry, and your own code runs alongside them.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241755,7 +1241924,7 @@
       "sentence": "Portable Device Interface (PDI) is a C++ framework that boots your device into a tiny OS: a shell over serial, Telnet and SSH, a web portal, SFTP, MQTT, OTA updates, cron, users and files.",
       "paragraph": "Flash one sketch and the device comes up with a login shell that has 75+ commands, pipes and scripts, a web portal with users and permissions, a filesystem with /proc, /sys, /dev and /tmp, SD cards, MQTT, OTA updates over WiFi and cron jobs. Each device gets the services its hardware can carry, and your own code runs alongside them.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241778,7 +1241947,7 @@
       "sentence": "Portable Device Interface (PDI) is a C++ framework that boots your device into a tiny OS: a shell over serial, Telnet and SSH, a web portal, SFTP, MQTT, OTA updates, cron, users and files.",
       "paragraph": "Flash one sketch and the device comes up with a login shell that has 75+ commands, pipes and scripts, a web portal with users and permissions, a filesystem with /proc, /sys, /dev and /tmp, SD cards, MQTT, OTA updates over WiFi and cron jobs. Each device gets the services its hardware can carry, and your own code runs alongside them.",
       "website": "https://github.com/Suraj151/pdi-framework",
-      "category": "Other",
+      "category": "Communication",
       "architectures": [
         "avr",
         "esp8266",
@@ -1241792,6 +1241961,29 @@
       "archiveFileName": "pdi_framework-1.3.15.zip",
       "size": 8618524,
       "checksum": "SHA-256:ec8d0e83b348cf3b72dc5a00c6b87babc9257cb2ff93d1ca4727e59645315b05"
+    },
+    {
+      "name": "pdi-framework",
+      "version": "1.4.0",
+      "author": "Suraj I.",
+      "maintainer": "Suraj I. \u003csurajinamdar151@gmail.com\u003e",
+      "sentence": "Portable Device Interface (PDI) is a C++ framework that boots your device into a tiny OS: a shell over serial, Telnet and SSH, a web portal, SFTP, MQTT, OTA updates, cron, users and files.",
+      "paragraph": "Flash one sketch and the device comes up with a login shell that has 75+ commands, pipes and scripts, a web portal with users and permissions, a filesystem with /proc, /sys, /dev and /tmp, SD cards, MQTT, OTA updates over WiFi and cron jobs. Each device gets the services its hardware can carry, and your own code runs alongside them.",
+      "website": "https://github.com/Suraj151/pdi-framework",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Suraj151/pdi-framework.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Suraj151/pdi_framework-1.4.0.zip",
+      "archiveFileName": "pdi_framework-1.4.0.zip",
+      "size": 8615273,
+      "checksum": "SHA-256:7c61da72dce65c3e6aedda1517a8296673c51548409776f91b6029ec2f35cb40"
     },
     {
       "name": "Pico_Bidir_DShot",
@@ -1292228,6 +1292420,37 @@
       "checksum": "SHA-256:5f092cd72a2faef27f502184c5cbac867c54f0c13ac326f68318312df9743360"
     },
     {
+      "name": "BLE Serial - NUS",
+      "version": "2.0.1",
+      "author": "Urs Utzinger",
+      "maintainer": "Urs Utzinger",
+      "sentence": "Library creating a Nordic UART Service on a BLE device. Server mode.",
+      "paragraph": "Provides Serial over BLE. This is not a serial port emulation but a Nordic UART Service (NUS) implementation using the NimBLE-Arduino library.",
+      "website": "https://github.com/uutzinger/Arduino_BLESerial",
+      "category": "Uncategorized",
+      "architectures": [],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/uutzinger/Arduino_BLESerial.git",
+      "dependencies": [
+        {
+          "name": "NimBLE-Arduino"
+        },
+        {
+          "name": "UUtzinger_RingBuffer"
+        },
+        {
+          "name": "UUtzinger_logger",
+          "version": "\u003e=2.2.1"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/uutzinger/BLE_Serial___NUS-2.0.1.zip",
+      "archiveFileName": "BLE_Serial___NUS-2.0.1.zip",
+      "size": 84159,
+      "checksum": "SHA-256:ad4a400b1df30d37de09b35fbeafcde5164442a8278af79953824bf155040049"
+    },
+    {
       "name": "EspHelper",
       "version": "0.1.1",
       "author": "TANAKA Masayuki",
@@ -1331420,6 +1331643,30 @@
       "archiveFileName": "ESP32MultiWiFiProvision-1.3.4.zip",
       "size": 24690037,
       "checksum": "SHA-256:8766636306a7ea974a44e51c77f74fc74fb138c4e931c69d72c443dc72bec29d"
+    },
+    {
+      "name": "ESP32MultiWiFiProvision",
+      "version": "1.3.6",
+      "author": "Nainaiu Rakhaine \u003cnainaiu.rakhaine@gmail.com\u003e",
+      "maintainer": "Nainaiu Rakhaine \u003cnainaiu.rakhaine@gmail.com\u003e (https://nainaiurk.dev)",
+      "sentence": "ESP32 WiFi provisioning library with multi-network credential storage and captive portal.",
+      "paragraph": "ESP32 WiFi provisioning and configuration library supporting multiple stored WiFi networks using NVS. Features include a captive portal, automatic reconnection, connection priority modes (Last Saved, Last Connected, Strongest Signal), blocking and non-blocking APIs, and event callbacks for IoT applications.",
+      "website": "https://github.com/nainaiurk/ESP32MultiWiFiProvision",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nainaiurk/ESP32MultiWiFiProvision.git",
+      "providesIncludes": [
+        "ESP32MultiWiFiProvision.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nainaiurk/ESP32MultiWiFiProvision-1.3.6.zip",
+      "archiveFileName": "ESP32MultiWiFiProvision-1.3.6.zip",
+      "size": 24690118,
+      "checksum": "SHA-256:b00c63762a5491e6231be4e8f415dd327106f622ef6de9d0f5db845c176c0545"
     },
     {
       "name": "Adafruit TMAG5273",
@@ -1412192,6 +1412439,35 @@
       "checksum": "SHA-256:763289fa4c13b07be62065ed608a8a7eb852823ebd767dc4d90af80ac915ac4c"
     },
     {
+      "name": "Hyperwisor-IOT",
+      "version": "3.4.0",
+      "author": "NIKOLAINDUSTRY",
+      "maintainer": "NIKOLAINDUSTRY \u003csupport@nikolaindustry.com\u003e",
+      "sentence": "Connect an ESP32 to the Hyperwisor IoT platform in a few lines.",
+      "paragraph": "Wi-Fi provisioning with a captive setup portal, an authenticated real-time channel, OTA updates, GPIO control and structured JSON commands. Every device generates an ECDSA P-256 keypair on-chip and proves its identity before any data flows; the private key never leaves the ESP32.",
+      "website": "https://github.com/nikolaindustry/hyperwisor-iot-arduino-library",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nikolaindustry/hyperwisor-iot-arduino-library.git",
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "WebSockets"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nikolaindustry/Hyperwisor_IOT-3.4.0.zip",
+      "archiveFileName": "Hyperwisor_IOT-3.4.0.zip",
+      "size": 81614,
+      "checksum": "SHA-256:85ee10fbf3a1a592a4cae64decec0ea95a8df443410cdf353a5956ef71012d77"
+    },
+    {
       "name": "MakerEdu I2C Motor Driver",
       "version": "1.0.0",
       "author": "MakerEdu.vn",
@@ -1418380,6 +1418656,43 @@
       "archiveFileName": "AsyncConfigPortal-0.19.1.zip",
       "size": 233498,
       "checksum": "SHA-256:c2b2621bbb708e56a42e25daedf35dfc442464ced92ac620a41baa4208189ed8"
+    },
+    {
+      "name": "AsyncConfigPortal",
+      "version": "0.20.0",
+      "author": "Peter Soos",
+      "maintainer": "Peter Soos",
+      "license": "MIT",
+      "sentence": "Reusable modular web configuration portal for ESP32 and ESP8266.",
+      "paragraph": "HTTP digest auth, a dynamic menu, a system Status page, and an Other page (OTA with firmware-marker validation, restart, backup, password change), plus a composition API (addPage / addJsonEndpoint / addPostHandler) for project-specific pages. Ships an optional, opt-in network-configuration module.",
+      "website": "https://github.com/soosp/AsyncConfigPortal",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/soosp/AsyncConfigPortal.git",
+      "dependencies": [
+        {
+          "name": "ESP Async WebServer"
+        },
+        {
+          "name": "Async TCP"
+        },
+        {
+          "name": "ESP Async TCP"
+        },
+        {
+          "name": "HttpDigestAuth"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/soosp/AsyncConfigPortal-0.20.0.zip",
+      "archiveFileName": "AsyncConfigPortal-0.20.0.zip",
+      "size": 235437,
+      "checksum": "SHA-256:a191c23830398d23a469d1d3c15f4968c4d5b88c285084d44267436eb56424a4"
     },
     {
       "name": "AsyncWiFiPortal",
@@ -1425121,6 +1425434,41 @@
       "checksum": "SHA-256:25e7a1241976fe888bc066bd8d574229393b98268efcf18ff792eebaaf2077c2"
     },
     {
+      "name": "SyslogSender",
+      "version": "0.2.4",
+      "author": "Péter Soós \u003chttps://github.com/soosp\u003e",
+      "maintainer": "Péter Soós \u003chttps://github.com/soosp\u003e",
+      "sentence": "Sends RFC 5424 syslog messages over UDP; forwards ESP_LOG on ESP32.",
+      "paragraph": "A sender, not a logging framework: frames and sends what ESP_LOG (ESP32), a library's logger callback, or the application hands it. No queue, no heap after begin(), thread-safe on ESP32, host-testable framing. Depends on Host for target validation.",
+      "website": "https://github.com/soosp/SyslogSender",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/soosp/SyslogSender.git",
+      "providesIncludes": [
+        "SyslogSender.h",
+        "SyslogEspLogHook.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Host"
+        },
+        {
+          "name": "Ethernet"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/soosp/SyslogSender-0.2.4.zip",
+      "archiveFileName": "SyslogSender-0.2.4.zip",
+      "size": 34505,
+      "checksum": "SHA-256:1e910f541a131af429987df9a7ad254e7fe2ef876e435c06e41a23373943b98e"
+    },
+    {
       "name": "SparkFun SFA40 Arduino Library",
       "version": "1.0.0",
       "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
@@ -1429305,6 +1429653,27 @@
       "archiveFileName": "Periph-1.6.1.zip",
       "size": 1962651,
       "checksum": "SHA-256:6911f909a275e54b6d2a6b3be93ad957b5bd9b927e1f67667b412cd42c026255"
+    },
+    {
+      "name": "Periph",
+      "version": "1.6.2",
+      "author": "Till Uhde",
+      "maintainer": "Till Uhde \u003ctill@uhde.com\u003e",
+      "sentence": "Peripheral chip drivers for Arduino (I2C/SPI).",
+      "paragraph": "Drivers for sensors and actuators connected via I2C or SPI transports.",
+      "website": "https://github.com/tuhde/Periph",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tuhde/Periph-Arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/tuhde/Periph-1.6.2.zip",
+      "archiveFileName": "Periph-1.6.2.zip",
+      "size": 2259727,
+      "checksum": "SHA-256:fb4dc8cc217180771807a893250f6dfa1ba60f63525a8aaf42868adbaa9a3efb"
     },
     {
       "name": "eOS3",
@@ -1437406,6 +1437775,54 @@
       "checksum": "SHA-256:529f795e944b2fb47f7ae625a22ffb003693d277f94df6f108fd2db8987c6846"
     },
     {
+      "name": "FixedPID",
+      "version": "1.1.1",
+      "author": "citycafe578",
+      "maintainer": "citycafe578",
+      "sentence": "Small fixed-point (integer) PID controller for 32-bit microcontrollers.",
+      "paragraph": "Integer-only PID with variable and fixed timestep, velocity form, anti-windup, error deadband, derivative filter and overflow-safe saturating arithmetic. Designed for 32-bit MCUs such as the ESP32.",
+      "website": "https://github.com/citycafe578/FixedPID",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/citycafe578/FixedPID.git",
+      "providesIncludes": [
+        "FixedPID.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/citycafe578/FixedPID-1.1.1.zip",
+      "archiveFileName": "FixedPID-1.1.1.zip",
+      "size": 58188,
+      "checksum": "SHA-256:1aee77970eca348d675a31c0b66fb5a0d82c4afd5fba6047ae07b06f31a4d30f"
+    },
+    {
+      "name": "FixedPID",
+      "version": "1.2.0",
+      "author": "citycafe578",
+      "maintainer": "citycafe578",
+      "sentence": "Small fixed-point (integer) PID controller for 32-bit microcontrollers.",
+      "paragraph": "Integer-only PID with variable and fixed timestep, velocity form, anti-windup, error deadband, derivative filter and overflow-safe saturating arithmetic. Designed for 32-bit MCUs such as the ESP32.",
+      "website": "https://github.com/citycafe578/FixedPID",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/citycafe578/FixedPID.git",
+      "providesIncludes": [
+        "FixedPID.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/citycafe578/FixedPID-1.2.0.zip",
+      "archiveFileName": "FixedPID-1.2.0.zip",
+      "size": 59345,
+      "checksum": "SHA-256:52494a3660b3bfd677be147bfbebc36e17b036e679be0266a95ae47b21842ace"
+    },
+    {
       "name": "Focuspocus",
       "version": "0.1.0",
       "author": "glutio",
@@ -1438360,6 +1438777,54 @@
       "archiveFileName": "WisBlockLoRaWAN-1.0.6.zip",
       "size": 1688825,
       "checksum": "SHA-256:24e4412b47da7f6d30929549c27eebbde5c27705be5600ca010bce35d08eb954"
+    },
+    {
+      "name": "WisBlockLoRaWAN",
+      "version": "1.1.0",
+      "author": "Bernd Giesecke bernd@giesecke.tk",
+      "maintainer": "Bernd Giesecke bernd@giesecke.tk",
+      "sentence": "Unified LoRaWAN (Class A/B/C) and LoRa P2P library for RAKwireless WisBlock boards using Semtech SX1262 + LoRa Basics Modem.",
+      "paragraph": "Supports RAK4631 (nRF52840), RAK3312 (ESP32-S3) and RAK11310/RAK11300 (RP2040, Arduino-Pico core by Earle Philhower) with built-in SX1262. Provides AT command interface and C++ API. LoRaWAN engine is built on Semtech's LoRa Basics Modem (Basics Modem/LBM) stack.",
+      "website": "https://github.com/beegee-tokyo/WisBlockLoRaWAN",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/beegee-tokyo/WisBlockLoRaWAN.git",
+      "providesIncludes": [
+        "WisBlockLoRaWAN.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/beegee-tokyo/WisBlockLoRaWAN-1.1.0.zip",
+      "archiveFileName": "WisBlockLoRaWAN-1.1.0.zip",
+      "size": 1787427,
+      "checksum": "SHA-256:10fedc2c40e50a8b15ceb49f259a28500638cd077e87cb4c00afbe447c88a2d0"
+    },
+    {
+      "name": "WisBlockLoRaWAN",
+      "version": "1.1.1",
+      "author": "Bernd Giesecke bernd@giesecke.tk",
+      "maintainer": "Bernd Giesecke bernd@giesecke.tk",
+      "sentence": "Unified LoRaWAN (Class A/B/C) and LoRa P2P library for RAKwireless WisBlock boards using Semtech SX1262 + LoRa Basics Modem.",
+      "paragraph": "Supports RAK4631 (nRF52840), RAK3312 (ESP32-S3) and RAK11310/RAK11300 (RP2040, Arduino-Pico core by Earle Philhower) with built-in SX1262. Provides AT command interface and C++ API. LoRaWAN engine is built on Semtech's LoRa Basics Modem (Basics Modem/LBM) stack.",
+      "website": "https://github.com/beegee-tokyo/WisBlockLoRaWAN",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/beegee-tokyo/WisBlockLoRaWAN.git",
+      "providesIncludes": [
+        "WisBlockLoRaWAN.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/beegee-tokyo/WisBlockLoRaWAN-1.1.1.zip",
+      "archiveFileName": "WisBlockLoRaWAN-1.1.1.zip",
+      "size": 1795342,
+      "checksum": "SHA-256:bb5f41a0ae303a3d5538440d4994809d37523f97e77bd8d8c794b5c327963ddb"
     },
     {
       "name": "GroqReasoning",
@@ -1442518,6 +1442983,31 @@
       "archiveFileName": "CasioST75256-1.3.0.zip",
       "size": 1191620,
       "checksum": "SHA-256:96a6b6da6788f8608d9a22dfc95e18c56d00f19a3e0edf21d78083fa172f11a6"
+    },
+    {
+      "name": "CasioST75256",
+      "version": "1.4.0",
+      "author": "GrayKazu",
+      "maintainer": "GrayKazu",
+      "license": "MIT",
+      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: WraithUI 3 (status bar, Telex typing, i18n, touch, canvas, event queue), natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, haunted FX, MJPEG and C2V video.",
+      "paragraph": "4-gray framebuffer with diff-based partial refresh, rotation, fonts, shapes, gauges, graphs, dithering, bitmaps, icon row, plus haunted FX (glitch, static, melt, ghost trails, CRT-off). Tested on ESP32-S3, SPI mode 0.",
+      "website": "https://example.invalid/casio-st75256",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tkhoi0821-svg/Casio-classwiz-880BTG-lib.git",
+      "providesIncludes": [
+        "CasioST75256.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.4.0.zip",
+      "archiveFileName": "CasioST75256-1.4.0.zip",
+      "size": 1286347,
+      "checksum": "SHA-256:aef4e69965e67c2476bd4f325556bae312b7a24f936ed5824ab5face1a78462f"
     },
     {
       "name": "ESP32ServicePortal",
@@ -1459513,6 +1460003,30 @@
       "checksum": "SHA-256:5075a3a0efa8349d0093c9fd3677087c95cf6210f7651def89263d372eb19fc4"
     },
     {
+      "name": "Connectivitizer",
+      "version": "1.3.13",
+      "author": "Huelake",
+      "maintainer": "Huelake",
+      "sentence": "Reach a web server on your ESP32 from your app, from anywhere, without opening a port.",
+      "paragraph": "End-to-end encrypted with a key only your device and your app hold, through a relay or peer to peer. Needs no other library. For every ESP32 with Wi-Fi.",
+      "website": "https://connectivitizer.com",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/huelake/connectivitizer-esp32.git",
+      "providesIncludes": [
+        "Connectivitizer.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/huelake/Connectivitizer-1.3.13.zip",
+      "archiveFileName": "Connectivitizer-1.3.13.zip",
+      "size": 220912,
+      "checksum": "SHA-256:f38e77d4e4cb54fdb91fe7e170ddf01c3b93af580680ad0812a6832f64700e41"
+    },
+    {
       "name": "EdSoftLED",
       "version": "1.11.0",
       "author": "Ed Nieuwenhuys",
@@ -1463898,6 +1464412,126 @@
       "checksum": "SHA-256:da9eec03eb27dcf01793d2cae5fb58142b9d7a9d78c361e404994b3adb878226"
     },
     {
+      "name": "STeaMi",
+      "version": "0.68.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.1.zip",
+      "archiveFileName": "STeaMi-0.68.1.zip",
+      "size": 516785,
+      "checksum": "SHA-256:d5894f22fc32aaa6a5b8b2eceecc0fb7a59eab62462147616d402eac60ead22f"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.68.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.2.zip",
+      "archiveFileName": "STeaMi-0.68.2.zip",
+      "size": 516783,
+      "checksum": "SHA-256:567d3755255d299a0416edd156a06337330031256636517dd1cb556d31d46d54"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.68.3",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.3.zip",
+      "archiveFileName": "STeaMi-0.68.3.zip",
+      "size": 433006,
+      "checksum": "SHA-256:833fc6145758d39550512b750e77b25434c40b589ce3ef590cc955bc75450802"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.68.4",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.68.4.zip",
+      "archiveFileName": "STeaMi-0.68.4.zip",
+      "size": 433026,
+      "checksum": "SHA-256:dc80ae341ebdb7749a84862240675068a9a8a7725629ecae40ec57aa88beda9b"
+    },
+    {
       "name": "WiFiClientSecureUdp",
       "version": "1.0.0",
       "author": "Andre Lorbach",
@@ -1465742,6 +1466376,30 @@
       "checksum": "SHA-256:02144c483fc76c6e923c90dbd29cc30bbfd0c64ef1f798f8028819891529ea32"
     },
     {
+      "name": "MegaOpcua",
+      "version": "1.1.1",
+      "author": "Costello Technical \u003cyoutube@costellotechnical.com\u003e",
+      "maintainer": "Costello Technical \u003cyoutube@costellotechnical.com\u003e",
+      "sentence": "A single-client OPC UA binary server library (SecurityPolicy#None, anonymous) supporting Browse, Read, Write, and Subscriptions, optimized for the Arduino Mega 2560 over Ethernet.",
+      "paragraph": "Streaming PROGMEM-driven OPC UA Binary server for the Mega 2560: secure channel, sessions, Browse, Read and Write, plus full Subscriptions with async DataChangeNotifications. Sketch-definable PROGMEM address spaces (inline node names), dynamic variable storage, onWrite callbacks and per-variable quality. Runs in about 33 KB of Flash and 2.4-2.6 KB of SRAM; no dynamic allocation. Verified against opcua-asyncio with 92 host tests (AddressSanitizer clean).",
+      "website": "https://github.com/CostelloTechnical/MegaOpcua",
+      "category": "Communication",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/CostelloTechnical/MegaOpcua.git",
+      "providesIncludes": [
+        "MegaOpcua.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/CostelloTechnical/MegaOpcua-1.1.1.zip",
+      "archiveFileName": "MegaOpcua-1.1.1.zip",
+      "size": 53702,
+      "checksum": "SHA-256:3ac104a7e31c5d30daea2ce0a29f7012dc4c81dd09129ff2ff1700b27fc2ca16"
+    },
+    {
       "name": "DevLab_SCD4x",
       "version": "1.1.0",
       "author": "Sensirion, UNIT Electronics",
@@ -1466056,6 +1466714,36 @@
       "archiveFileName": "OpenIoT-0.4.0.zip",
       "size": 34436,
       "checksum": "SHA-256:01213d669adecc028320b7ae2fe4fdee11f270118c9ad9a5ff876cf4e5454ec1"
+    },
+    {
+      "name": "OpenIoT",
+      "version": "0.5.0",
+      "author": "cielhaidir",
+      "maintainer": "OpenIoT \u003cadmin@saidhr.my.id\u003e",
+      "sentence": "Connect ESP32 and ESP8266 boards to an OpenIoT cloud dashboard with Blynk-style virtual pins over MQTT/TLS.",
+      "paragraph": "Send sensor data with write(V1, value) and react to dashboard actions with ON_WRITE(V2). Includes TLS with bundled root CAs, auto-reconnect, online/offline status, state sync on reconnect, a WiFi setup portal (no credentials in code), secure OTA firmware updates and an online serial monitor (iot.log) on the dashboard.",
+      "website": "https://github.com/cielhaidir/openiot",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/cielhaidir/openiot.git",
+      "providesIncludes": [
+        "OpenIoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PubSubClient"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/cielhaidir/OpenIoT-0.5.0.zip",
+      "archiveFileName": "OpenIoT-0.5.0.zip",
+      "size": 37521,
+      "checksum": "SHA-256:8e8ff83e1c207da35154d8cb6613c6a389b3b3349eef36ea92cf6ab8460d6a85"
     },
     {
       "name": "Lonely Binary GFX",
@@ -1467674,6 +1468362,147 @@
       "archiveFileName": "CanSat_Kit_v2_library-1.0.0.zip",
       "size": 47998,
       "checksum": "SHA-256:4c81f41cf6ce7640416fbd0687ba3d143d6e320fa137e6ac051ac1346ec1f359"
+    },
+    {
+      "name": "Twinlet",
+      "version": "0.1.0",
+      "author": "Twinise and LAS Leicester Ltd",
+      "maintainer": "lAvArt Studio",
+      "license": "MIT",
+      "sentence": "Make a board a Twinlet device: telemetry and commands over USB serial or Wi-Fi.",
+      "paragraph": "One include, no other library, never blocks. USB serial works on any board; ESP32 and ESP8266 also connect over Wi-Fi with a pairing key and over-the-air updates. MIT licence.",
+      "website": "https://github.com/lAvArt/twinlet-arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/lAvArt/twinlet-arduino.git",
+      "providesIncludes": [
+        "Twinlet.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/lAvArt/Twinlet-0.1.0.zip",
+      "archiveFileName": "Twinlet-0.1.0.zip",
+      "size": 29719,
+      "checksum": "SHA-256:178e577d6967c38b35dabbcfe6f986d4ebf0ad980d955ba63b1bcdf668a9ab4a"
+    },
+    {
+      "name": "TankPumpGuard",
+      "version": "1.0.0",
+      "author": "Tinajon Pro",
+      "maintainer": "Tinajon Pro \u003ccontacto@tinajonpro.com\u003e",
+      "sentence": "Keep a water tank full and stop the pump when the level is not rising (dry-run protection).",
+      "paragraph": "Hardware-independent logic for an ultrasonic tank level sensor (e.g. JSN-SR04T) and a pump relay: start/stop thresholds with hysteresis, a no-rise timeout that stops the pump and latches a fault when the cistern runs dry, a minimum pause between starts, and stop on sensor failure. Includes an ESP32 example.",
+      "website": "https://tinajonpro.com/en/tank-pump-guard/",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jdsantos1994/TankPumpGuard.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/jdsantos1994/TankPumpGuard-1.0.0.zip",
+      "archiveFileName": "TankPumpGuard-1.0.0.zip",
+      "size": 9839,
+      "checksum": "SHA-256:432dfdaf4f73b88f5176660a179333b36fff5b432ba812cbef6d111d6a10a574"
+    },
+    {
+      "name": "TankPumpGuard",
+      "version": "1.0.1",
+      "author": "Tinajon Pro",
+      "maintainer": "Tinajon Pro \u003ccontacto@tinajonpro.com\u003e",
+      "sentence": "Keep a water tank full and stop the pump when the level is not rising (dry-run protection).",
+      "paragraph": "Hardware-independent logic for an ultrasonic tank level sensor (e.g. JSN-SR04T) and a pump relay: start/stop thresholds with hysteresis, a no-rise timeout that stops the pump and latches a fault when the cistern runs dry, a minimum pause between starts, and stop on sensor failure. Includes an ESP32 example.",
+      "website": "https://tinajonpro.com/en/tank-pump-guard/",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/jdsantos1994/TankPumpGuard.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/jdsantos1994/TankPumpGuard-1.0.1.zip",
+      "archiveFileName": "TankPumpGuard-1.0.1.zip",
+      "size": 11623,
+      "checksum": "SHA-256:56a7ad638b389f92d6b04f6ee70e4595f96400400678c1b739419585c2ed2ca4"
+    },
+    {
+      "name": "DriveKit",
+      "version": "0.1.0",
+      "author": "Animuni-Express",
+      "maintainer": "Animuni-Express",
+      "sentence": "Simple four-pin DC motor control for Arduino.",
+      "paragraph": "Provides forward, backward, pivot left, pivot right and stop operations for a two-channel H-bridge differential drive.",
+      "website": "https://github.com/ExpressAI-SWE/DriveKit",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ExpressAI-SWE/DriveKit.git",
+      "providesIncludes": [
+        "DriveKit.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ExpressAI-SWE/DriveKit-0.1.0.zip",
+      "archiveFileName": "DriveKit-0.1.0.zip",
+      "size": 8606,
+      "checksum": "SHA-256:3487cd8d67772c14ac91242f8b02fb3351279fe118e67e2ff831ef5ef1680a47"
+    },
+    {
+      "name": "Formigo_RTC_DS3231_TimeTemp",
+      "version": "1.0.0",
+      "author": "Formigo \u003c82189564+Formigs@users.noreply.github.com\u003e",
+      "maintainer": "Formigo \u003c82189564+Formigs@users.noreply.github.com\u003e",
+      "license": "MIT",
+      "sentence": "Simple driver for the DS3231 real-time clock and onboard temperature.",
+      "paragraph": "Set time, read time and read the onboard temperature sensor, over I2C. Tested on ESP32.",
+      "website": "https://github.com/Formigs/Formigo_RTC_DS3231_TimeTemp",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Formigs/Formigo_RTC_DS3231_TimeTemp.git",
+      "providesIncludes": [
+        "RTC_DS3231_TimeTemp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Formigs/Formigo_RTC_DS3231_TimeTemp-1.0.0.zip",
+      "archiveFileName": "Formigo_RTC_DS3231_TimeTemp-1.0.0.zip",
+      "size": 11490,
+      "checksum": "SHA-256:ce42078e61e5e8d9d0b1dd1bd98fcb835fc13e16f09e4cb6f4cdae350d7785eb"
+    },
+    {
+      "name": "Formigo_RTC_DS3231_TimeTemp",
+      "version": "1.0.1",
+      "author": "Formigo \u003c82189564+Formigs@users.noreply.github.com\u003e",
+      "maintainer": "Formigo \u003c82189564+Formigs@users.noreply.github.com\u003e",
+      "license": "MIT",
+      "sentence": "Simple driver for the DS3231 real-time clock and onboard temperature.",
+      "paragraph": "Set time, read time and read the onboard temperature sensor, over I2C. Tested on ESP32.",
+      "website": "https://github.com/Formigs/Formigo_RTC_DS3231_TimeTemp",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Formigs/Formigo_RTC_DS3231_TimeTemp.git",
+      "providesIncludes": [
+        "Formigo_RTC_DS3231_TimeTemp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Formigs/Formigo_RTC_DS3231_TimeTemp-1.0.1.zip",
+      "archiveFileName": "Formigo_RTC_DS3231_TimeTemp-1.0.1.zip",
+      "size": 11490,
+      "checksum": "SHA-256:8f6f0af86489f539b8764278d9965533521ff10ab1d5fb48c61bc126b36f88b1"
     }
   ]
 }
