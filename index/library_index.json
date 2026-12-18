@@ -214070,6 +214070,41 @@
       "checksum": "SHA-256:792ab1ef2750000a68fcfe9d6df0a8d9bff5d1a3495a48c5499eb48074ceecca"
     },
     {
+      "name": "Adafruit DAP library",
+      "version": "1.11.0",
+      "author": "Adafruit",
+      "maintainer": "Adafruit \u003cinfo@adafruit.com\u003e",
+      "sentence": "Arduino library for programming ARM Cortex and WCH CH32 microcontrollers",
+      "paragraph": "Standalone ARM SWD programming and RP2040-hosted CH32V407/CH32V467 SWIO programming from embedded images or microSD.",
+      "website": "https://github.com/adafruit/Adafruit_DAP",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/adafruit/Adafruit_DAP.git",
+      "dependencies": [
+        {
+          "name": "Adafruit SPIFlash"
+        },
+        {
+          "name": "SdFat - Adafruit Fork"
+        },
+        {
+          "name": "Adafruit TinyUSB Library"
+        },
+        {
+          "name": "SD"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_DAP_library-1.11.0.zip",
+      "archiveFileName": "Adafruit_DAP_library-1.11.0.zip",
+      "size": 1612017,
+      "checksum": "SHA-256:aa7c5094ed1d8e6943d9b4f74040a0620fe09ecdcbfe714002154e6c81beb0cf"
+    },
+    {
       "name": "log4Esp",
       "version": "1.0.0",
       "author": "Hunsalz",
@@ -907738,6 +907773,48 @@
       "checksum": "SHA-256:e6545734c85c45714dd4b0a7efc1678ed099a3ee0803e9a1e1535be094db978b"
     },
     {
+      "name": "uStepperS32",
+      "version": "1.3.0",
+      "author": "uStepper ApS",
+      "maintainer": "Thomas Olsen (thomas@ustepper.com)",
+      "sentence": "Library offering support for uStepper S32",
+      "paragraph": "uStepper S32 support library",
+      "website": "https://github.com/uStepper/uStepperS32/tree/master/",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/uStepper/uStepperS32.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.3.0.zip",
+      "archiveFileName": "uStepperS32-1.3.0.zip",
+      "size": 6895629,
+      "checksum": "SHA-256:e8b631a9f94dc525bf90e9883994a312c868422c4f426c700b5ad8e87c5232bb"
+    },
+    {
+      "name": "uStepperS32",
+      "version": "1.3.1",
+      "author": "uStepper ApS",
+      "maintainer": "Thomas Olsen (thomas@ustepper.com)",
+      "sentence": "Library offering support for uStepper S32",
+      "paragraph": "uStepper S32 support library",
+      "website": "https://github.com/uStepper/uStepperS32/tree/master/",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/uStepper/uStepperS32.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.3.1.zip",
+      "archiveFileName": "uStepperS32-1.3.1.zip",
+      "size": 6895944,
+      "checksum": "SHA-256:26786d73aa6e7a0547a66d0047386a439b9e3c46b4fd1d9312b19aac7dbbd048"
+    },
+    {
       "name": "HC4051",
       "version": "0.1.0",
       "author": "Rob Tillaart \u003crob.tillaart@gmail.com\u003e",
@@ -1252233,6 +1252310,30 @@
       "checksum": "SHA-256:0e0dab454a853622734a5b4cbfe5d99247934ff620d1bfa3905ac37390f31da4"
     },
     {
+      "name": "UM SeriesD Helper",
+      "version": "3.0.0",
+      "author": "UnexpectedMaker",
+      "maintainer": "UnexpectedMaker",
+      "sentence": "Helper library for Unexpected Maker Series[D] boards",
+      "paragraph": "Currently supports TinyS3[D], ProS3[D], FeatherS3[D], EdgeS3[D], TinyPICO[D], TinyC6[D] \u0026 FeatherS31[D]",
+      "website": "https://github.com/UnexpectedMaker/seriesd_arduino_helper",
+      "category": "Other",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/UnexpectedMaker/seriesd_arduino_helper.git",
+      "providesIncludes": [
+        "UMSeriesD.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/UnexpectedMaker/UM_SeriesD_Helper-3.0.0.zip",
+      "archiveFileName": "UM_SeriesD_Helper-3.0.0.zip",
+      "size": 12542,
+      "checksum": "SHA-256:0178b14936329b9fb8cd000bb4b72002c0767da83f2d5396f58671420a87edb6"
+    },
+    {
       "name": "LM35_XCR",
       "version": "1.0.0",
       "author": "X-croot \u003cunuvarcan111@gmail.com\u003e",
@@ -1301469,6 +1301570,30 @@
       "archiveFileName": "goBILDA_Pinpoint-1.0.0.zip",
       "size": 11130,
       "checksum": "SHA-256:5a8d2c57e3032391ef650696f5f20002858e08649f87ba5f0cea0caf0a856444"
+    },
+    {
+      "name": "goBILDA Pinpoint",
+      "version": "2.0.0",
+      "author": "goBILDA \u003ctech@gobilda.com\u003e",
+      "maintainer": "goBILDA \u003ctech@gobilda.com\u003e",
+      "sentence": "Arduino library for the goBILDA Pinpoint Odometry Computer with IMU sensor fusion.",
+      "paragraph": "This library provides an easy-to-use interface for communicating with the goBILDA Pinpoint Odometry Computer. It allows you to read encoder and IMU-based position data, retrieve device information, and configure parameters through I2C. Designed for robotics applications, it fuses odometry and inertial data to deliver accurate X/Y position and heading estimates in real time.",
+      "website": "https://github.com/goBILDA-Official/goBILDA-Pinpoint-Arduino-Library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/goBILDA-Official/goBILDA-Pinpoint-Arduino-Library.git",
+      "providesIncludes": [
+        "goBILDA_Pinpoint.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/goBILDA-Official/goBILDA_Pinpoint-2.0.0.zip",
+      "archiveFileName": "goBILDA_Pinpoint-2.0.0.zip",
+      "size": 28577,
+      "checksum": "SHA-256:ba21669f00d768c5dd6a1228efc33b2f0611b8c0352d50719933da1360a0b671"
     },
     {
       "name": "AT24CxEeprom",
@@ -1375189,6 +1375314,27 @@
       "checksum": "SHA-256:4d32365385e25cec86882a2ccafff3f30b44750e4918123c8784e9d2a63d901c"
     },
     {
+      "name": "puara-gestures",
+      "version": "1.1.1",
+      "author": "Edu_Meneses, SAT",
+      "maintainer": "Edu \u003cemeneses@sat.qc.ca\u003e, SAT \u003cinnovation@sat.qc.ca\u003e",
+      "sentence": "high-level gesture recognition utilities and data filters",
+      "paragraph": "This library provides high-level gesture recognition utilities and data filters. It provides button/sensor managers and IMU-based gesture managers to implement gesture recognition. Included data filters preprocess sensor data to filter noise and control varying intensities for example.",
+      "website": "https://github.com/Puara/puara-gestures",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Puara/puara-gestures-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Puara/puara_gestures-1.1.1.zip",
+      "archiveFileName": "puara_gestures-1.1.1.zip",
+      "size": 173781,
+      "checksum": "SHA-256:d89717045fb372bbc04fde92c1589f530f4cd3e5e66f81acb69096ed537f84a7"
+    },
+    {
       "name": "PotIO",
       "version": "1.0.0",
       "author": "Little Man Builds",
@@ -1400063,6 +1400209,30 @@
       "checksum": "SHA-256:8904579d7dd8ee09645107f888830d9c9676897e8de64a1689d54159bd6a4ed0"
     },
     {
+      "name": "EspUsbDevice",
+      "version": "3.4.1",
+      "author": "TANAKA Masayuki",
+      "maintainer": "TANAKA Masayuki",
+      "sentence": "Simple explicit USB Device library for ESP32 Arduino.",
+      "paragraph": "EspUsbDevice provides explicit USB device configuration, HID keyboard/mouse/gamepad/custom/vendor APIs, CDC ACM, USB MIDI, MSC RAM/FAT/SD helpers, vendor-specific bulk/control APIs, a CDC-NCM network device with optional lwIP/DHCP, a CCID smart card reader, USB Audio (UAC1/UAC2), a USB Video (UVC) camera, DFU firmware update, and multi-function composite devices for ESP32-S2/S3/P4/S31 Arduino sketches.",
+      "website": "https://github.com/tanakamasayuki/EspUsbDevice",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tanakamasayuki/EspUsbDevice.git",
+      "providesIncludes": [
+        "EspUsbDevice.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/EspUsbDevice-3.4.1.zip",
+      "archiveFileName": "EspUsbDevice-3.4.1.zip",
+      "size": 1186442,
+      "checksum": "SHA-256:1d7f367efc9310163dcb9d2139a017dd324f9e32f82c9442af52bac2ce7dedfa"
+    },
+    {
       "name": "GamepadCodec",
       "version": "1.0.0",
       "author": "chenliang@null-lab.com",
@@ -1421742,6 +1421912,56 @@
       "checksum": "SHA-256:00882a19c3f729859dc111f0bd2c2ae4b10ea1828046637120b5a50f496a6da4"
     },
     {
+      "name": "cyfney-cpp",
+      "version": "5.4.0",
+      "author": "anka",
+      "maintainer": "anka",
+      "license": "MIT",
+      "sentence": "Reusable C++ utilities and base classes.",
+      "paragraph": "A header-only library providing general-purpose building blocks, common tools, and foundational components for C++ projects.",
+      "website": "https://github.com/cyfney/cyfney-cpp-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/cyfney/cyfney-cpp-arduino.git",
+      "providesIncludes": [
+        "cyf.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/cyfney/cyfney_cpp-5.4.0.zip",
+      "archiveFileName": "cyfney_cpp-5.4.0.zip",
+      "size": 76457,
+      "checksum": "SHA-256:9b5b0d99eac2481e0bd58532c7b94e90c896a3277caeb8fdda7f7685fc4d5f42"
+    },
+    {
+      "name": "cyfney-cpp",
+      "version": "5.4.1",
+      "author": "anka",
+      "maintainer": "anka",
+      "license": "MIT",
+      "sentence": "Reusable C++ utilities and base classes.",
+      "paragraph": "A header-only library providing general-purpose building blocks, common tools, and foundational components for C++ projects.",
+      "website": "https://github.com/cyfney/cyfney-cpp-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/cyfney/cyfney-cpp-arduino.git",
+      "providesIncludes": [
+        "cyf.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/cyfney/cyfney_cpp-5.4.1.zip",
+      "archiveFileName": "cyfney_cpp-5.4.1.zip",
+      "size": 76448,
+      "checksum": "SHA-256:a2bc7664f7f5f00138f65a1837dafb90cdb664d236ae685c8c27fe7ab18cefe6"
+    },
+    {
       "name": "SparkFun SSD168x I2C Interface Library",
       "version": "1.0.0",
       "author": "SparkFun Electronics \u003ctechsupport@sparkfun.com\u003e",
@@ -1427945,6 +1428165,36 @@
       "checksum": "SHA-256:a9d607a9f997e108a62c698a9c522ef0f547c235ef4b2eb86d37a5c866c27c00"
     },
     {
+      "name": "FlovaSDK",
+      "version": "1.0.0",
+      "author": "Flova",
+      "maintainer": "Flova",
+      "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+      "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+      "website": "https://github.com/flova-platform/flova-sdk",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/flova-platform/flova-sdk.git",
+      "providesIncludes": [
+        "FlovaSDK.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-1.0.0.zip",
+      "archiveFileName": "FlovaSDK-1.0.0.zip",
+      "size": 136131,
+      "checksum": "SHA-256:022c511d10e0d1a45ced0677e57442344d879b430548f35064505c8a2c0834e5"
+    },
+    {
       "name": "Pulsync",
       "version": "0.2.0",
       "author": "Vineeth Rai K \u003cvineethraik@gmail.com\u003e",
@@ -1434102,6 +1434352,69 @@
       "checksum": "SHA-256:a52d44938ed07476b8b638d551322b0044d9e0d215409f122e5f468cd5bd853c"
     },
     {
+      "name": "Adafruit Monster Eyes",
+      "version": "2.4.0",
+      "author": "Adafruit Industries",
+      "maintainer": "Adafruit Industries",
+      "sentence": "Animated monster eyes for RP2040/RP2350 and ESP32, on SPI TFT, PicoDVI or parallel RGB666 displays.",
+      "paragraph": "A port of Adafruit M4_Eyes project to an Arduino library with support for more chipsets and display types. Eye appearance is read from config.eye and BMP files on the CIRCUITPY drive, and every attribute can be driven from sketch code.",
+      "website": "https://github.com/adafruit/Adafruit_Monster_Eyes",
+      "category": "Display",
+      "architectures": [
+        "rp2040",
+        "esp32"
+      ],
+      "types": [
+        "Recommended"
+      ],
+      "repository": "https://github.com/adafruit/Adafruit_Monster_Eyes.git",
+      "providesIncludes": [
+        "Adafruit_Monster_Eyes.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit GC9A01A"
+        },
+        {
+          "name": "PicoDVI - Adafruit Fork"
+        },
+        {
+          "name": "GFX Library for Arduino"
+        },
+        {
+          "name": "Adafruit SPIFlash"
+        },
+        {
+          "name": "SdFat - Adafruit Fork"
+        },
+        {
+          "name": "Adafruit TinyUSB Library"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "Adafruit TSL2585"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_Monster_Eyes-2.4.0.zip",
+      "archiveFileName": "Adafruit_Monster_Eyes-2.4.0.zip",
+      "size": 94378,
+      "checksum": "SHA-256:54b77aef3284a560ba6def73f53560c5457a90b916bfd997dc0cd205568cbb55"
+    },
+    {
       "name": "ESP32TelegramBot",
       "version": "1.0.0",
       "author": "Mahdi bin Iqbal",
@@ -1437358,6 +1437671,48 @@
       "archiveFileName": "OpenEmbeddedProbe-0.0.69.zip",
       "size": 1229952,
       "checksum": "SHA-256:fed74ca00944ed1b801c38e62f6c8c7ed26f541bedba1dcee64854100aabeb1f"
+    },
+    {
+      "name": "OpenEmbeddedProbe",
+      "version": "0.0.70",
+      "author": "Open Embedded Probe contributors",
+      "maintainer": "Open Embedded Probe contributors",
+      "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+      "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+      "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Open-Embedded-Probe/oep-probe-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.70.zip",
+      "archiveFileName": "OpenEmbeddedProbe-0.0.70.zip",
+      "size": 1232020,
+      "checksum": "SHA-256:4ad0e35029aae25e86a1be35d154d9b62232eb0344d5832008091c0c81272348"
+    },
+    {
+      "name": "OpenEmbeddedProbe",
+      "version": "0.0.71",
+      "author": "Open Embedded Probe contributors",
+      "maintainer": "Open Embedded Probe contributors",
+      "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+      "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+      "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Open-Embedded-Probe/oep-probe-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.71.zip",
+      "archiveFileName": "OpenEmbeddedProbe-0.0.71.zip",
+      "size": 1232575,
+      "checksum": "SHA-256:aab857b99a776e9c8fbc03e06bc018b0997d44a2bf69d020db37dc206105f9d2"
     },
     {
       "name": "MPU9250-DMP",
@@ -1451832,6 +1452187,30 @@
       "checksum": "SHA-256:6cac7c620c9572e989e02fe37d88ac430ec1bd1ea342928cd203c1e894405a2c"
     },
     {
+      "name": "MeshLink",
+      "version": "1.1.0",
+      "author": "code-hoysala",
+      "maintainer": "code-hoysala \u003cshashankhoysala04@outlook.com\u003e",
+      "sentence": "Peer-to-peer and pathway-configured messaging library with MAC and optional IP/port gateway endpoint support.",
+      "paragraph": "Provides zero-allocation fixed-buffer structures for local and target MAC addresses, optional gateway IP/port metadata, message callbacks, and serial pathway commands.",
+      "website": "https://github.com/code-hoysala/MeshLink",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/code-hoysala/MeshLink.git",
+      "providesIncludes": [
+        "MeshLink.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/code-hoysala/MeshLink-1.1.0.zip",
+      "archiveFileName": "MeshLink-1.1.0.zip",
+      "size": 5105,
+      "checksum": "SHA-256:e81c1aa48ef2552d216053dc34bbc0a81b74388c2cc8f07f7536c7baecd3f963"
+    },
+    {
       "name": "Bonezegei_PN5180",
       "version": "1.0.0",
       "author": "Bonezegei (Jofel Batutay)",
@@ -1465982,6 +1466361,27 @@
       "checksum": "SHA-256:444ccfad47bcfd46740009ee4fad0f9cdd160841cdb5a34b81306ca404ac17ba"
     },
     {
+      "name": "I2C_microSD_Expansion",
+      "version": "0.1.64",
+      "author": "syntax1269",
+      "maintainer": "syntax1269",
+      "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
+      "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.64.zip",
+      "archiveFileName": "I2C_microSD_Expansion-0.1.64.zip",
+      "size": 254832,
+      "checksum": "SHA-256:8e548d036c18b8e4449b858bb9dcfa61028f392309f57290a454a4dd2d83a4ef"
+    },
+    {
       "name": "WebSerialSim",
       "version": "1.0.1",
       "author": "Davide Lupi \u003ccopida.soft@gmail.com\u003e",
@@ -1466148,6 +1466548,30 @@
       "archiveFileName": "BoxIO-1.3.0.zip",
       "size": 45625,
       "checksum": "SHA-256:7b53ee13fc8505590a1c65f2c6fa25ea0b3fb19de4d511c54773e18ce4099c39"
+    },
+    {
+      "name": "BoxIO",
+      "version": "1.4.0",
+      "author": "Box IO",
+      "maintainer": "Box IO \u003ckasey@krmsproducts.net\u003e",
+      "sentence": "Talk to a self-hosted Box IO server over virtual pins.",
+      "paragraph": "ESP32, ESP8266, Teensy 4.1, SAM, SAMD, MegaAVR, and AVR talk to a Box IO server. Read and write virtual pins, set widget colors, cap the send rate, run timers, pulse a pin when the link drops, and send email or SMS. Every sketch reports its board. Optional OTA for ESP32, ESP8266, and Teensy 4.1 is off unless the sketch sets BOXIO_OTA. Teensy 4.1 uses QNEthernet.",
+      "website": "https://www.box-io.com",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Someone275/Box-io.git",
+      "providesIncludes": [
+        "BoxIO.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Someone275/BoxIO-1.4.0.zip",
+      "archiveFileName": "BoxIO-1.4.0.zip",
+      "size": 51735,
+      "checksum": "SHA-256:1038dccd397e909f83d6bc4a9c928756e0934d59cd72725ed7978fb40255dc3b"
     },
     {
       "name": "SBUS2-Telemetry-ESP32",
@@ -1471520,6 +1471944,36 @@
       "checksum": "SHA-256:919a86e14b45691fa58e2b83f018de777181812bd52232f027cae07a942260ab"
     },
     {
+      "name": "STeaMi",
+      "version": "0.78.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.78.0.zip",
+      "archiveFileName": "STeaMi-0.78.0.zip",
+      "size": 473947,
+      "checksum": "SHA-256:8675de3cf2a5f1cf8ecc67092c1d2189881e951c58f51d2b3eee10c28080417e"
+    },
+    {
       "name": "WiFiClientSecureUdp",
       "version": "1.0.0",
       "author": "Andre Lorbach",
@@ -1471542,6 +1471996,30 @@
       "archiveFileName": "WiFiClientSecureUdp-1.0.0.zip",
       "size": 21547,
       "checksum": "SHA-256:b98d32598643e409211245c7b4c3b99f27afe1bc1f36bffc8d1594d920c3e110"
+    },
+    {
+      "name": "WiFiClientSecureUdp",
+      "version": "1.0.1",
+      "author": "Andre Lorbach",
+      "maintainer": "Andre Lorbach \u003c1675286+alorbach@users.noreply.github.com\u003e",
+      "sentence": "Secure UDP client library for ESP32 with DTLS support using mbedTLS",
+      "paragraph": "WiFiClientSecureUdp provides encrypted and authenticated UDP communication for ESP32 devices. It implements DTLS (Datagram Transport Layer Security) and supports multiple authentication methods including root CA certificates, client certificates, and pre-shared keys (PSK). The library inherits from WiFiClient and provides a familiar API for secure datagram transport, making it ideal for IoT applications requiring secure UDP communication.",
+      "website": "https://github.com/alorbach/wificlientsecureudp",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/alorbach/wificlientsecureudp.git",
+      "providesIncludes": [
+        "WiFiClientSecureUdp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/alorbach/WiFiClientSecureUdp-1.0.1.zip",
+      "archiveFileName": "WiFiClientSecureUdp-1.0.1.zip",
+      "size": 34348,
+      "checksum": "SHA-256:08cfc9321beda56010f4c3ffa25b1c853a83727bbbdb87e02cd77c6b35868c18"
     },
     {
       "name": "CYD3D",
@@ -1473096,6 +1473574,42 @@
       "archiveFileName": "SunFounder_Nano_ESP32_Extension-1.0.2.zip",
       "size": 23782,
       "checksum": "SHA-256:d68c131a7019c89d9c5951fb5499d0db57228f477b341b752c636f1000b46b2d"
+    },
+    {
+      "name": "SunFounder Nano ESP32 Extension",
+      "version": "1.1.0",
+      "author": "SunFounder",
+      "maintainer": "SunFounder",
+      "license": "MIT",
+      "sentence": "All-in-one support for the SunFounder Nano ESP32 kit: TFT, camera and SD card.",
+      "paragraph": "One-call initialization for the 2.4 inch ST7789 display, the 24-pin FFC camera and the microSD card (SDMMC 1-bit). Pin map and display parameters are pre-calibrated. JPEG encode/decode uses the esp_new_jpeg library.",
+      "website": "https://github.com/sunfounder/arduino-nano-esp32-extension",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/sunfounder/arduino-nano-esp32-extension.git",
+      "providesIncludes": [
+        "SunFounder_NanoESP32_Extension.h"
+      ],
+      "dependencies": [
+        {
+          "name": "esp_new_jpeg"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/sunfounder/SunFounder_Nano_ESP32_Extension-1.1.0.zip",
+      "archiveFileName": "SunFounder_Nano_ESP32_Extension-1.1.0.zip",
+      "size": 39639,
+      "checksum": "SHA-256:77846f6d0a9470d82acac32b030f5707ddb38991ddf4019d682a7197a213bd5a"
     },
     {
       "name": "BleKbdHost",
@@ -1476769,6 +1477283,33 @@
       "checksum": "SHA-256:08a701f8783181f76e2fd0cc05a9ff004232008cc4a09599ad4fc0617316f2ba"
     },
     {
+      "name": "NextIoTCore",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Connects ESP32, ESP8266, Raspberry Pi Pico W and Arduino UNO R4 WiFi devices to NextIoT and sends data: Wi-Fi, HTTPS, the clock, an outbox, logs and deep sleep (ESP32, ESP8266).",
+      "paragraph": "The base of the NextIoT libraries and all a sensor needs: values with their time and unit, an outbox that survives outages, heartbeats, logs and deep sleep. NextIoT Control, MQTT, OTA and Setup attach to it. Needs no other library.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino-core",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino-core.git",
+      "providesIncludes": [
+        "NextIoTCore.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTCore-0.7.1.zip",
+      "archiveFileName": "NextIoTCore-0.7.1.zip",
+      "size": 61146,
+      "checksum": "SHA-256:abf1ff6d62e07bfa4cf089257977c89cdb5602cc984bb782937ed34e6c7dab73"
+    },
+    {
       "name": "NextIoT",
       "version": "0.6.1",
       "author": "NextLabs",
@@ -1476821,6 +1477362,33 @@
       "archiveFileName": "NextIoT-0.7.0.zip",
       "size": 159859,
       "checksum": "SHA-256:d3755b525dcdccdb5c64102b98f719df36a290d5c1f66817be85964cb24c4b74"
+    },
+    {
+      "name": "NextIoT",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Connects ESP32, ESP8266, Raspberry Pi Pico W and Arduino UNO R4 WiFi devices to NextIoT: data, dashboard controls, logs and updates over the air. Needs no other library.",
+      "paragraph": "One NextIoT object sends timestamped values over HTTPS or MQTT, follows dashboard switches and commands, sends logs, takes settings from the console, and installs signed updates with rollback. Works with any NextIoT: the sketch, the Serial Monitor or a phone gives the server and the device credentials; the device remembers them across updates.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino.git",
+      "providesIncludes": [
+        "NextIoT.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoT-0.7.1.zip",
+      "archiveFileName": "NextIoT-0.7.1.zip",
+      "size": 161421,
+      "checksum": "SHA-256:2284a2da9e298b6dc7b2d67320e75dda1523b36e3dac8e6f50a788f07bd64092"
     },
     {
       "name": "NextIoTControl",
@@ -1476885,6 +1477453,38 @@
       "archiveFileName": "NextIoTControl-0.7.0.zip",
       "size": 22307,
       "checksum": "SHA-256:85e2b924a6768cc514bbef97cc102bd016b7209cd654c7e2db60a50944f5e9ed"
+    },
+    {
+      "name": "NextIoTControl",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Dashboard switches, your own commands and settings from the NextIoT console. Needs NextIoT Core.",
+      "paragraph": "Switches drive pins with bindOutput(), sliders and buttons run your own commands, set_config stores settings on the device, and every command is answered. The console's Commands tab lists what the device understands.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino-control",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino-control.git",
+      "providesIncludes": [
+        "NextIoTControl.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NextIoTCore"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTControl-0.7.1.zip",
+      "archiveFileName": "NextIoTControl-0.7.1.zip",
+      "size": 22744,
+      "checksum": "SHA-256:62dc560e731cb38ad310ae4edee398e0ddbf4fc50c75c91e786f442f4c5282c8"
     },
     {
       "name": "NextIoTMqtt",
@@ -1476954,6 +1477554,41 @@
       "checksum": "SHA-256:1ad743ff465f5b54e06c5a2389c68f06351985c28b483cac2bce14964d681685"
     },
     {
+      "name": "NextIoTMqtt",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "NextIoT data and commands over one MQTT connection. Needs NextIoT Core.",
+      "paragraph": "Its own small MQTT 3.1.1 client: one connection for data and commands, receipts before a batch leaves the outbox, optional HTTPS fallback. Commands also need NextIoT Control.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino-mqtt",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino-mqtt.git",
+      "providesIncludes": [
+        "NextIoTMqtt.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NextIoTCore"
+        },
+        {
+          "name": "NextIoTControl"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTMqtt-0.7.1.zip",
+      "archiveFileName": "NextIoTMqtt-0.7.1.zip",
+      "size": 24236,
+      "checksum": "SHA-256:ffda62289ae25757e76814a94183e7382f1dc7f8579509317dcdf15800893ed8"
+    },
+    {
       "name": "NextIoTOta",
       "version": "0.6.1",
       "author": "NextLabs",
@@ -1477017,6 +1477652,39 @@
       "checksum": "SHA-256:0316de5d4c4c560100be18b91fdb93b88c01c6453c54a187e6507913bab3901d"
     },
     {
+      "name": "NextIoTOta",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Signed NextIoT updates over the air with rollback, and CA changes from the console. Needs NextIoT Core.",
+      "paragraph": "Every update is checked against NextIoT's Ed25519 key before a byte is written and its SHA-256 before it is installed; a build that cannot reach NextIoT rolls back on ESP32. The Ed25519 check is built in.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino-ota",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino-ota.git",
+      "providesIncludes": [
+        "NextIoTOta.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NextIoTCore"
+        },
+        {
+          "name": "NextIoTControl"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTOta-0.7.1.zip",
+      "archiveFileName": "NextIoTOta-0.7.1.zip",
+      "size": 35241,
+      "checksum": "SHA-256:5035dac3a572126730ed2e9856ff011a34b0dd7e1483973d3435d7cb7e7e460e"
+    },
+    {
       "name": "NextIoTRadio",
       "version": "0.6.1",
       "author": "NextLabs",
@@ -1477065,6 +1477733,31 @@
       "archiveFileName": "NextIoTRadio-0.7.0.zip",
       "size": 22611,
       "checksum": "SHA-256:dc2004aaa8ed0a2f460ac9dfdca41447c491ecbf118e8c241cf3328690138c37"
+    },
+    {
+      "name": "NextIoTRadio",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "The encrypted ESP-NOW sensor protocol of NextIoT gateways. Needs no other library.",
+      "paragraph": "AES-128-GCM keys per sensor (HKDF from a site key), replay protection, temperature and humidity records, send slots, the gateway's serial lines and a self-test against the protocol's test vectors. No String, no heap.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino-radio",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino-radio.git",
+      "providesIncludes": [
+        "NextIoTRadio.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTRadio-0.7.1.zip",
+      "archiveFileName": "NextIoTRadio-0.7.1.zip",
+      "size": 23049,
+      "checksum": "SHA-256:6c792603de1b331d58a2fcb3227cb12aefc0b044bcdad9357c5d3cf8e80bcce1"
     },
     {
       "name": "NextIoTSetup",
@@ -1477129,6 +1477822,38 @@
       "archiveFileName": "NextIoTSetup-0.7.0.zip",
       "size": 20721,
       "checksum": "SHA-256:06c0e960224f52f04e1d6672b19f62297984eae816e8d6402a44f35a4e102433"
+    },
+    {
+      "name": "NextIoTSetup",
+      "version": "0.7.1",
+      "author": "NextLabs",
+      "maintainer": "NextLabs",
+      "sentence": "Set a NextIoT device up over the Serial Monitor or from a phone, without changing its code. Needs NextIoT Core.",
+      "paragraph": "One firmware for a whole fleet: Wi-Fi, server, device ID, secret and CA are typed over Serial or into the device's own setup page from a phone, and kept across updates.",
+      "website": "https://github.com/nextlabs-iot/nextiot-arduino-setup",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nextlabs-iot/nextiot-arduino-setup.git",
+      "providesIncludes": [
+        "NextIoTSetup.h"
+      ],
+      "dependencies": [
+        {
+          "name": "NextIoTCore"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nextlabs-iot/NextIoTSetup-0.7.1.zip",
+      "archiveFileName": "NextIoTSetup-0.7.1.zip",
+      "size": 21156,
+      "checksum": "SHA-256:165bd0e465aaf9aa57c2645f9efd1e68948733f34b870980f7ca102c230e120e"
     },
     {
       "name": "oled-virtual-keyboard",
@@ -1478643,6 +1479368,40 @@
       "checksum": "SHA-256:e2f218052a951526f3093505008f9d4afe12371b5c48dcea52c9c334fe3d5450"
     },
     {
+      "name": "ES3C28P",
+      "version": "2.2.0",
+      "author": "Charles Vaillancourt",
+      "maintainer": "Charles Vaillancourt",
+      "sentence": "Helper functions to use LVGL with an ES3C28P module",
+      "paragraph": "The ES3C28P module is an ESP32S3-based device with a 2.8 inch LCD SPI display and a capacitive touchscreen. This library contains all you need to use LVGL with the device to render graphics and capture touch events.",
+      "website": "https://github.com/placidanomaly/ES3C28P",
+      "category": "Uncategorized",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/placidanomaly/ES3C28P.git",
+      "providesIncludes": [
+        "ES3C28P.h"
+      ],
+      "dependencies": [
+        {
+          "name": "lvgl",
+          "version": "\u003e=9.6.0"
+        },
+        {
+          "name": "TFT_eSPI",
+          "version": "\u003e=2.5.43"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/placidanomaly/ES3C28P-2.2.0.zip",
+      "archiveFileName": "ES3C28P-2.2.0.zip",
+      "size": 1798634,
+      "checksum": "SHA-256:5a65aa5b71094342aea4fce6c5a2ae9d86ddc979698c411fbd0e07919240f981"
+    },
+    {
       "name": "ESP32 BleKey",
       "version": "0.1.0",
       "author": "TheReider",
@@ -1478884,6 +1479643,78 @@
       "archiveFileName": "RPINOW-0.0.6.zip",
       "size": 39588,
       "checksum": "SHA-256:723b082501d005e8682745fe181f6aa5c121528f187808974e5d963cb47d5072"
+    },
+    {
+      "name": "RPINOW",
+      "version": "1.1.0",
+      "author": "chrmlinux",
+      "maintainer": "chrmlinux",
+      "sentence": "ESP-NOW node library for RPINOW / UNQNOW (onboard chip ESP-NOW).",
+      "paragraph": "Broadcast hello plus unicast to the Pi / UNO Q, whose MAC is learned from the frame header.",
+      "website": "https://github.com/chrmlinux",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/chrmlinux/RPINOW.git",
+      "providesIncludes": [
+        "espNowNode.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.1.0.zip",
+      "archiveFileName": "RPINOW-1.1.0.zip",
+      "size": 39735,
+      "checksum": "SHA-256:6b0efc96a1be94624a597e1267eb0f000ad9e00bef46a8f6cc3ef3ba76924d7c"
+    },
+    {
+      "name": "RPINOW",
+      "version": "1.1.1",
+      "author": "chrmlinux",
+      "maintainer": "chrmlinux",
+      "sentence": "ESP-NOW node library for RPINOW / UNQNOW (onboard chip ESP-NOW).",
+      "paragraph": "Broadcast hello plus unicast to the Pi / UNO Q, whose MAC is learned from the frame header.",
+      "website": "https://github.com/chrmlinux",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/chrmlinux/RPINOW.git",
+      "providesIncludes": [
+        "espNowNode.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.1.1.zip",
+      "archiveFileName": "RPINOW-1.1.1.zip",
+      "size": 41004,
+      "checksum": "SHA-256:c4687af04600b5caab647c0014b46dbad446009c923b897f3fc4f070a7b1bd3c"
+    },
+    {
+      "name": "RPINOW",
+      "version": "1.1.2",
+      "author": "chrmlinux",
+      "maintainer": "chrmlinux",
+      "sentence": "ESP-NOW node library for RPINOW / UNQNOW (onboard chip ESP-NOW).",
+      "paragraph": "Broadcast hello plus unicast to the Pi / UNO Q, whose MAC is learned from the frame header.",
+      "website": "https://github.com/chrmlinux",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/chrmlinux/RPINOW.git",
+      "providesIncludes": [
+        "espNowNode.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/chrmlinux/RPINOW-1.1.2.zip",
+      "archiveFileName": "RPINOW-1.1.2.zip",
+      "size": 50552,
+      "checksum": "SHA-256:e09092dcf820695c10ab26c75f0bf628679aa1a08a1eac5acb271b61404c9e93"
     },
     {
       "name": "mlkem",
@@ -1479629,7 +1480460,7 @@
       "url": "https://downloads.arduino.cc/libraries/github.com/UNIT-Electronics-MX/DevLab_Buzzer-1.1.0.zip",
       "archiveFileName": "DevLab_Buzzer-1.1.0.zip",
       "size": 35073,
-      "checksum": "SHA-256:afd8e9f5528f46fa767f969a969710db1c7b34650bf16c3547c299cd75f88799"
+      "checksum": "SHA-256:bca429d539fd1ab6e74a7c4d9e0040862c9838605aefdb210aea976dc95edfb7"
     },
     {
       "name": "Open-Meteo API",
@@ -1479708,6 +1480539,110 @@
       "archiveFileName": "Open_Meteo_API-1.0.2.zip",
       "size": 31791,
       "checksum": "SHA-256:9a5f7d6787b793bb5c64bbbb5c6a4ab5b4a46fb83474f6dfefc383821b901b44"
+    },
+    {
+      "name": "Open-Meteo API",
+      "version": "1.0.3",
+      "author": "Davy P.",
+      "maintainer": "Davy P.",
+      "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
+      "paragraph": "Supports current, hourly, and daily weather data, scheduled and configurable through open_meteoapi_config.h. HTTPS certificate verification is supported through a user-provided root CA certificate.",
+      "website": "https://github.com/podaen/open-meteoapi",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/podaen/open-meteoapi.git",
+      "dependencies": [
+        {
+          "name": "JsonStreamingParser"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.0.3.zip",
+      "archiveFileName": "Open_Meteo_API-1.0.3.zip",
+      "size": 31935,
+      "checksum": "SHA-256:e44bce561f95e8a6425c1c13b4a18cd9e717fe68118f75475ca2a2dd2a526196"
+    },
+    {
+      "name": "Open-Meteo API",
+      "version": "1.1.0",
+      "author": "Davy P.",
+      "maintainer": "Davy P.",
+      "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
+      "paragraph": "Supports current, hourly, and daily weather data, scheduled and configurable through open_meteoapi_config.h. HTTPS certificate verification is supported through a user-provided root CA certificate.",
+      "website": "https://github.com/podaen/open-meteoapi",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/podaen/open-meteoapi.git",
+      "dependencies": [
+        {
+          "name": "JsonStreamingParser"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.1.0.zip",
+      "archiveFileName": "Open_Meteo_API-1.1.0.zip",
+      "size": 31020,
+      "checksum": "SHA-256:ed64c668304ac218d055a536b246a35f1f51a4e2e3e07daf1ee4d5f8e686403c"
+    },
+    {
+      "name": "Open-Meteo API",
+      "version": "1.1.2",
+      "author": "Davy P.",
+      "maintainer": "Davy P.",
+      "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
+      "paragraph": "Supports current, hourly, and daily weather data, scheduled and configurable through open_meteoapi_config.h. HTTPS certificate verification is supported through a user-provided root CA certificate.",
+      "website": "https://github.com/podaen/open-meteoapi",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/podaen/open-meteoapi.git",
+      "dependencies": [
+        {
+          "name": "JsonStreamingParser"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.1.2.zip",
+      "archiveFileName": "Open_Meteo_API-1.1.2.zip",
+      "size": 31295,
+      "checksum": "SHA-256:6f40dbd371d9f61bdf0a1e4acc93deb630335d6d0bc55044b5192b81ca1e41c6"
+    },
+    {
+      "name": "Open-Meteo API",
+      "version": "1.1.4",
+      "author": "Davy P.",
+      "maintainer": "Davy P.",
+      "sentence": "ESP32 library for retrieving current, hourly, and daily weather data from the Open-Meteo API and sync time scheduled.",
+      "paragraph": "Supports current, hourly, and daily weather data, scheduled and configurable through open_meteoapi_config.h. HTTPS certificate verification is supported through a user-provided root CA certificate.",
+      "website": "https://github.com/podaen/open-meteoapi",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/podaen/open-meteoapi.git",
+      "dependencies": [
+        {
+          "name": "JsonStreamingParser"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/podaen/Open_Meteo_API-1.1.4.zip",
+      "archiveFileName": "Open_Meteo_API-1.1.4.zip",
+      "size": 31297,
+      "checksum": "SHA-256:9f9daae0892b5c0f57fe318f1d9329da2cf9ce8f00aa1934e47986ef7b8bf729"
     },
     {
       "name": "JC3636W518-Driver",
@@ -1480196,6 +1481131,36 @@
       "checksum": "SHA-256:70d93518dd3b9582ea104572b3a7483ac388fbfad270304d033f2baab0121766"
     },
     {
+      "name": "boxrig",
+      "version": "1.1.0",
+      "author": "Kouji Matsui",
+      "maintainer": "Kouji Matsui \u003ck@kekyo.net\u003e",
+      "sentence": "Compact serial log or Unicode VT terminal with optional Kitty graphics for LovyanGFX displays.",
+      "paragraph": "Use ASCII logs by default or enable UTF-8, terminal replies, local scrollback, selection and image rendering when building your sketch.",
+      "website": "https://github.com/kekyo/boxrig",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kekyo/boxrig-artifacts.git",
+      "providesIncludes": [
+        "boxrig.h"
+      ],
+      "dependencies": [
+        {
+          "name": "LovyanGFX",
+          "version": "\u003e=1.3.1"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kekyo/boxrig-1.1.0.zip",
+      "archiveFileName": "boxrig-1.1.0.zip",
+      "size": 1133547,
+      "checksum": "SHA-256:310ee21fce102d431c7af975c5fd2664af374014a1cb49ad4b7476abc5543ff7"
+    },
+    {
       "name": "DeltaMotion",
       "version": "0.1.0",
       "author": "DeltaMotion contributors",
@@ -1480247,6 +1481212,162 @@
       "archiveFileName": "Chrysty-0.1.0.zip",
       "size": 58733,
       "checksum": "SHA-256:fb0346f151d0a7e265b61c67568f73823ebaf5ee4a8eb308b3456ec30e6525e6"
+    },
+    {
+      "name": "Chrysty",
+      "version": "0.1.1",
+      "author": "chrysty",
+      "maintainer": "chrysty \u003csupport@chrysty.dev\u003e",
+      "sentence": "Make your board a device you talk to in chrysty: commands, readings, events, photos and a 2-second stop.",
+      "paragraph": "Its agent in chrysty runs its commands, reads its readings and tells people when something happens. Over Wi-Fi, Ethernet, a modem of your own, or USB through a computer.",
+      "website": "https://github.com/ngandimoun/chrysty-arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ngandimoun/chrysty-arduino.git",
+      "providesIncludes": [
+        "Chrysty.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ngandimoun/Chrysty-0.1.1.zip",
+      "archiveFileName": "Chrysty-0.1.1.zip",
+      "size": 58893,
+      "checksum": "SHA-256:3b301706fc05136081a0f3c01760e7fc2325a4d2fd01500ee55b92f8d635320b"
+    },
+    {
+      "name": "MinShell",
+      "version": "0.9.0",
+      "author": "Serkan KAYGIN",
+      "maintainer": "Serkan KAYGIN",
+      "sentence": "A small-footprint command shell (CLI) for Arduino boards, over serial or any Stream.",
+      "paragraph": "One function per command, parsed arguments (integers, hex, fixed-point decimals, enums, strings), fixed response formats and several Stream endpoints. No heap use, little flash and RAM. For AVR and ESP32.",
+      "website": "https://github.com/skaygin/min-shell",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/skaygin/min-shell.git",
+      "providesIncludes": [
+        "MinShell.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/skaygin/MinShell-0.9.0.zip",
+      "archiveFileName": "MinShell-0.9.0.zip",
+      "size": 134271,
+      "checksum": "SHA-256:040e76c264a604768e9dfa3440f75eceba8607e91e2b98d704ca9cfacbfbf94a"
+    },
+    {
+      "name": "DESFire_AC",
+      "version": "1.0.1",
+      "author": "AndroidCrypto androidcrypto@gmx.de",
+      "maintainer": "AndroidCrypto",
+      "sentence": "AES-128 authentication and file management for Mifare DESFire EVx cards on ESP32.",
+      "paragraph": "Supports standard, backup, value, and record files across Plain, MAC, and Encrypted communication modes using a PN532 reader.",
+      "website": "https://github.com/AndroidCrypto/DESFire_AC",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/AndroidCrypto/DESFire_AC.git",
+      "dependencies": [
+        {
+          "name": "Adafruit PN532"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/AndroidCrypto/DESFire_AC-1.0.1.zip",
+      "archiveFileName": "DESFire_AC-1.0.1.zip",
+      "size": 685555,
+      "checksum": "SHA-256:8dd968c725267785eabbe402f06c67c5777977d40cb0dffb98dcc87fc3b6b67b"
+    },
+    {
+      "name": "IniFileSD",
+      "version": "2.3.1",
+      "author": "Yves Cordier \u003caltituduino@gmail.com\u003e",
+      "maintainer": "Yves Cordier \u003caltituduino@gmail.com\u003e",
+      "sentence": "Lightweight .ini configuration file parser and SD card reader for Arduino.",
+      "paragraph": "Reads and parses key=value configuration files from an SD card into a lightweight linked-list table without heavy dynamic buffers. Includes C-string manipulation utilities (trim, upper, split_in_place) and IPv4 address parsing.",
+      "website": "https://github.com/yvescordier/IniFileSD",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/yvescordier/IniFileSD.git",
+      "dependencies": [
+        {
+          "name": "SD"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/IniFileSD-2.3.1.zip",
+      "archiveFileName": "IniFileSD-2.3.1.zip",
+      "size": 19409,
+      "checksum": "SHA-256:8490c492e878de9d020951862274dcea5ed09f318929d922650e06f5de94c6b8"
+    },
+    {
+      "name": "DataFile",
+      "version": "2.2.0",
+      "author": "Cordier Yves",
+      "maintainer": "Cordier Yves",
+      "sentence": "Lecture de valeurs numériques (entiers et flottants) depuis des fichiers texte sur carte SD avec commentaires et séparateurs.",
+      "paragraph": "Encapsule un objet File (bibliothèque SD) par composition pour extraire entiers positifs, entiers signés et flottants (point, virgule et notation scientifique), ignorer les commentaires de ligne, naviguer avec délimiteurs et repositionner le flux.",
+      "website": "https://github.com/yvescordier/DataFile",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/yvescordier/DataFile.git",
+      "dependencies": [
+        {
+          "name": "SD"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/yvescordier/DataFile-2.2.0.zip",
+      "archiveFileName": "DataFile-2.2.0.zip",
+      "size": 16082,
+      "checksum": "SHA-256:a838908e725805441b11624a64f4b8a2987830de841880734360efaac2bd2770"
+    },
+    {
+      "name": "IoTStudio",
+      "version": "0.1.0",
+      "author": "Mohammad Shoaib",
+      "maintainer": "Mohammad Shoaib",
+      "sentence": "Typed telemetry and device discovery for IoT Studio.",
+      "paragraph": "Generate device manifests and newline-delimited JSON telemetry using the IoT Studio protocol.",
+      "website": "https://github.com/shoaib-git-123/IoTStudio-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shoaib-git-123/IoTStudio-Arduino.git",
+      "providesIncludes": [
+        "IoTStudio.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shoaib-git-123/IoTStudio-0.1.0.zip",
+      "archiveFileName": "IoTStudio-0.1.0.zip",
+      "size": 7851,
+      "checksum": "SHA-256:c20ff974be6d319d4018ad7a1ae3faa0b7f6b3f2c236cf0ee6bccc0f89a9002a"
     }
   ]
 }
