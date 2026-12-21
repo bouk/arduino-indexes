@@ -97005,6 +97005,27 @@
       "checksum": "SHA-256:ebf0a09288c53008e3d694a3bd2e365242862bc1b90d08f2c28bd56c9a2ed717"
     },
     {
+      "name": "Etherkit JTEncode",
+      "version": "1.6.0",
+      "author": "Jason Milldrum \u003cmilldrum@gmail.com\u003e",
+      "maintainer": "Jason Milldrum \u003cmilldrum@gmail.com\u003e",
+      "sentence": "Generate JT65, JT9, JT4, FT8, FT4, WSPR, FSQ, and OHFD30/60/120 symbols on your Arduino.",
+      "paragraph": "This library generates channel symbols for JT65, JT9, JT4, FT8, FT4, WSPR, FSQ, and open-hf-2800 OHFD30/OHFD60/OHFD120 asynchronous deep-SNR beacon and telemetry modes. Provide a properly formatted Type 6 message for JT65, JT9, or JT4 (13 valid characters), a Type 0.0 or 0.5 message for FT8/FT4 (v2.0.0 protocol), a callsign, Maidenhead grid locator, and power output for WSPR, an arbitrary FSQ message (up to 130 characters non-directed or 100 directed), or an OHFD callsign/grid/power beacon or typed telemetry frame. When paired with a phase-continuous synthesizer such as the Si5351, a beacon or telemetry transmitter can be built on Arduino.",
+      "website": "https://github.com/etherkit/JTEncode",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/etherkit/JTEncode.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/etherkit/Etherkit_JTEncode-1.6.0.zip",
+      "archiveFileName": "Etherkit_JTEncode-1.6.0.zip",
+      "size": 135610,
+      "checksum": "SHA-256:075c8987ba96c35bc63f77d87dbd50a0599f6367f556f489d36e9a583e9fc869"
+    },
+    {
       "name": "ESPert",
       "version": "1.1.1",
       "author": "Jimmy\u003cjimmy@espert.io\u003e",
@@ -566122,6 +566143,30 @@
       "checksum": "SHA-256:11670317fee11a79f03e6dc0bba5265d232f10f0951f5573b8d053324696d661"
     },
     {
+      "name": "HeliOS",
+      "version": "0.5.0",
+      "author": "Manny Peterson \u003cmanny@heliosproj.org\u003e",
+      "maintainer": "Manny Peterson \u003cmanny@heliosproj.org\u003e",
+      "sentence": "An open source, community delivered, embedded operating system project.",
+      "paragraph": "HeliOS is an embedded operating system that is free for everyone to use. While called an operating system, HeliOS is a multitasking kernel for use in embedded applications. Its rich, fully documented, API allows the user to control every aspect of the system and access kernel services for task (process) management, scheduler management, inter-process communication, memory management and more while maintaining a tiny footprint for a broad range of low-power embedded devices.",
+      "website": "https://github.com/heliosproj/HeliOS",
+      "category": "Timing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/heliosproj/HeliOS.git",
+      "providesIncludes": [
+        "HeliOS.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/heliosproj/HeliOS-0.5.0.zip",
+      "archiveFileName": "HeliOS-0.5.0.zip",
+      "size": 1239298,
+      "checksum": "SHA-256:70edd5d25cb2b36c921ab815b86eaf7cb9a78824ed825a459acde382ec0743ca"
+    },
+    {
       "name": "Freenove WS2812 Lib for ESP32",
       "version": "1.0.1",
       "author": "Freenove",
@@ -902602,6 +902647,30 @@
       "checksum": "SHA-256:90b1fd3cf8e511ef023aeb748636e8da64728a6a578ad9b723a95501a8c6221f"
     },
     {
+      "name": "EspUsbHost",
+      "version": "2.11.2",
+      "author": "TANAKA Masayuki",
+      "maintainer": "TANAKA Masayuki",
+      "sentence": "USB Host library for ESP32-S3, ESP32-S2 and ESP32-P4 Arduino sketches.",
+      "paragraph": "EspUsbHost processes USB events in a background FreeRTOS task, so loop() needs no polling call: register callbacks and call begin(). Supports HID keyboard with international layouts, mouse, gamepad, consumer and system control, keyboard LEDs and vendor reports, CDC ACM and FTDI/CP210x/CH34x USB serial adapters as Arduino Streams, USB MIDI in/out, USB Audio isochronous streaming, Mass Storage with FatFs/VFS and fs::FS access, CDC-NCM/CDC-ECM Ethernet adapters as raw frames or an lwIP interface, CCID smart card readers, generic vendor bulk/control transfers, hubs, and multiple simultaneous devices.",
+      "website": "https://github.com/tanakamasayuki/EspUsbHost",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tanakamasayuki/EspUsbHost.git",
+      "providesIncludes": [
+        "EspUsbHost.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/EspUsbHost-2.11.2.zip",
+      "archiveFileName": "EspUsbHost-2.11.2.zip",
+      "size": 1581642,
+      "checksum": "SHA-256:188d9d0c09022f40867d652881e8ab5191a233a6f9c6b1cae7e021f5f0ae7e1c"
+    },
+    {
       "name": "Nokia 1.8 Inch Display SPFD54124B",
       "version": "1.0.0",
       "author": "Abhishek Tiwari",
@@ -908098,6 +908167,27 @@
       "archiveFileName": "uStepperS32-1.4.1.zip",
       "size": 6801407,
       "checksum": "SHA-256:e4a802a6ee7a1d5603ba8e84f16fb2cfe5c58b0246b34221dab9bd8468587c48"
+    },
+    {
+      "name": "uStepperS32",
+      "version": "1.5.0",
+      "author": "uStepper ApS",
+      "maintainer": "Thomas Olsen (thomas@ustepper.com)",
+      "sentence": "Library offering support for uStepper S32",
+      "paragraph": "uStepper S32 support library",
+      "website": "https://github.com/uStepper/uStepperS32/tree/master/",
+      "category": "Device Control",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/uStepper/uStepperS32.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/uStepper/uStepperS32-1.5.0.zip",
+      "archiveFileName": "uStepperS32-1.5.0.zip",
+      "size": 6832696,
+      "checksum": "SHA-256:0592082650686e33a8e6cda9ed217877659904ed4e2c32574e7b9890c78fc383"
     },
     {
       "name": "HC4051",
@@ -924757,6 +924847,31 @@
       "archiveFileName": "107_Arduino_littlefs-0.6.0.zip",
       "size": 51645,
       "checksum": "SHA-256:29035c3efa3c3a851e936df2bdc8cdb0aad82085ae28d9bbedfdfe5f57a0bc6f"
+    },
+    {
+      "name": "107-Arduino-littlefs",
+      "version": "0.6.1",
+      "author": "Alexander Entinger \u003cconsulting@lxrobotics.com\u003e",
+      "maintainer": "Alexander Entinger \u003cconsulting@lxrobotics.com\u003e",
+      "sentence": "Arduino library providing a modern C++ wrapper around littlefs.",
+      "website": "https://github.com/107-systems/107-Arduino-littlefs",
+      "category": "Data Storage",
+      "architectures": [
+        "rp2040",
+        "renesas_portenta",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/107-systems/107-Arduino-littlefs.git",
+      "providesIncludes": [
+        "107-Arduino-littlefs.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/107-systems/107_Arduino_littlefs-0.6.1.zip",
+      "archiveFileName": "107_Arduino_littlefs-0.6.1.zip",
+      "size": 52515,
+      "checksum": "SHA-256:c442c9b49ef21fb269baeb53c13bd59a1864f734ee7cf82cd05dd9256a7f6cee"
     },
     {
       "name": "Bluebird",
@@ -1140190,6 +1140305,32 @@
       "checksum": "SHA-256:f662a778742299c5718621b6002a7ffc485bdf3f6e86be4a0c4e81cde42b9001"
     },
     {
+      "name": "ConnectionHelper",
+      "version": "3.1.0",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "MIT",
+      "sentence": "Library for setting up WiFi and OTA (Over The Air)",
+      "paragraph": "Reduce boilerplate in WiFi and OTA setup.",
+      "website": "https://github.com/Johboh/ConnectionHelper",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ConnectionHelper.git",
+      "providesIncludes": [
+        "OtaHelper.h",
+        "WiFiHelper.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ConnectionHelper-3.1.0.zip",
+      "archiveFileName": "ConnectionHelper-3.1.0.zip",
+      "size": 40391,
+      "checksum": "SHA-256:f1d05c82a08a3c2153ea458767eb45baae32bf9dbd81bb830773aba26ddf277d"
+    },
+    {
       "name": "MQTTRemote",
       "version": "1.0.0",
       "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
@@ -1231963,6 +1232104,46 @@
       "checksum": "SHA-256:ea5d21184b6612682e54c83421081421a214b0b6a3baa57593988a11dccb9228"
     },
     {
+      "name": "MiniIot",
+      "version": "3.0.0",
+      "author": "天才小坑Bee",
+      "maintainer": "admin@dgwht.com",
+      "sentence": "将 ESP8266、ESP32、STM32 设备连接到 www.miniiot.top 物联网平台。",
+      "paragraph": "网络(WiFi/W5500)与传输(MQTT/AT)均可插拔替换，统一配置，兼容裸机与 FreeRTOS。依赖 ArduinoJson 7 与 PubSubClient。",
+      "website": "https://github.com/miniiot/miniiot-arduino.git",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/miniiot/miniiot-arduino.git",
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "PubSubClient"
+        },
+        {
+          "name": "Ethernet"
+        },
+        {
+          "name": "EthernetWebServer"
+        },
+        {
+          "name": "STM32duino FreeRTOS"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/miniiot/MiniIot-3.0.0.zip",
+      "archiveFileName": "MiniIot-3.0.0.zip",
+      "size": 51956,
+      "checksum": "SHA-256:88d6b83370b019e36e836d3495191be90501d206a53db0de5f6d220a3a851f8d"
+    },
+    {
       "name": "ESP32_ppm",
       "version": "1.0.0",
       "author": "fanfanlatulipe26",
@@ -1235000,6 +1235181,28 @@
       "checksum": "SHA-256:8036443d174439186f5bb5b7039c229e34a2be10ac546679d80c2517c7d0beea"
     },
     {
+      "name": "ieee-802_15_4",
+      "version": "1.0.9",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-2.0-or-later OR GPL-3.0-or-later",
+      "sentence": "Simplified version of sending and receiving messages over 802.15.4",
+      "paragraph": "Supports sending frames between devices, as well as data requests and broadcasts.",
+      "website": "https://github.com/Johboh/ieee-802_15_4",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4-1.0.9.zip",
+      "archiveFileName": "ieee_802_15_4-1.0.9.zip",
+      "size": 56947,
+      "checksum": "SHA-256:b73b2110e3cb354b1d5ef54e0c1c810857fbeebb875609c2e46fb313d3263f1b"
+    },
+    {
       "name": "ieee-802_15_4-network-shared",
       "version": "0.6.0",
       "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
@@ -1235174,6 +1235377,50 @@
       "archiveFileName": "ieee_802_15_4_network_shared-0.6.7.zip",
       "size": 21615,
       "checksum": "SHA-256:fa923aab1c3f832192087222b4dfde6765fb2951ae633eb11bba6521be760237"
+    },
+    {
+      "name": "ieee-802_15_4-network-shared",
+      "version": "0.7.0",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "Shared code for the IEEE 802.15.4 Network.",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-shared for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-shared",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-shared.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_shared-0.7.0.zip",
+      "archiveFileName": "ieee_802_15_4_network_shared-0.7.0.zip",
+      "size": 22106,
+      "checksum": "SHA-256:aab5abb43f1e7db03b3eb7d609ad006bbe2adc0fb3a750a89d34428a8855e659"
+    },
+    {
+      "name": "ieee-802_15_4-network-shared",
+      "version": "0.8.0",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "Shared code for the IEEE 802.15.4 Network.",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-shared for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-shared",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-shared.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_shared-0.8.0.zip",
+      "archiveFileName": "ieee_802_15_4_network_shared-0.8.0.zip",
+      "size": 23280,
+      "checksum": "SHA-256:70812271f196387572e4d05a77a9ece81661afbed6aa12a9560ff2fee364d8e1"
     },
     {
       "name": "NesGamepad",
@@ -1242365,6 +1242612,42 @@
       "checksum": "SHA-256:69d8ecd00f9ce1c84346b705dbb37a44f62ce5e45b167f169d16c4c94b45a591"
     },
     {
+      "name": "ieee-802_15_4-network-host",
+      "version": "1.1.2",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Host",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-host for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-host",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-host.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.9"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.7.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_host-1.1.2.zip",
+      "archiveFileName": "ieee_802_15_4_network_host-1.1.2.zip",
+      "size": 32420,
+      "checksum": "SHA-256:77da40ac4eaec5df3bc75a97e7695dbc4418c27b110c8033e9db6ad43e9f1cf0"
+    },
+    {
       "name": "ieee-802_15_4-network-node",
       "version": "0.1.0",
       "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
@@ -1242695,6 +1242978,46 @@
       "archiveFileName": "ieee_802_15_4_network_node-1.1.1.zip",
       "size": 35023,
       "checksum": "SHA-256:ac65ff06cd7408357151fc1952fa5e298f75a606bed355d0dd40bd2782ed93e6"
+    },
+    {
+      "name": "ieee-802_15_4-network-node",
+      "version": "1.1.2",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Node",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-node for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-node",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-node.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.9"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.7.0"
+        },
+        {
+          "name": "ConnectionHelper",
+          "version": "\u003e=3.0.17"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-1.1.2.zip",
+      "archiveFileName": "ieee_802_15_4_network_node-1.1.2.zip",
+      "size": 40022,
+      "checksum": "SHA-256:a639107b8677755e5e6b51999bb1542385d8dafc4fdfdb89ff98089464ab46a2"
     },
     {
       "name": "Servo_TCA",
@@ -1265241,6 +1265564,27 @@
       "archiveFileName": "ESPNowAutoPairing-1.0.1.zip",
       "size": 15301,
       "checksum": "SHA-256:899ba03841385fba6ca3e55db66e051a3d43941f37da6f324b1a96057950af22"
+    },
+    {
+      "name": "ESPNowAutoPairing",
+      "version": "1.0.2",
+      "author": "tomorrow56",
+      "maintainer": "tomorrow56 \u003chttps://x.com/tomorrow56\u003e",
+      "sentence": "ESP-NOW auto pairing library for ESP32",
+      "paragraph": "This library provides automatic pairing functionality for ESP-NOW communication between ESP32 devices. It supports Master/Slave role selection and persistent pairing data storage.",
+      "website": "https://github.com/tomorrow56/ESPNowAutoPairing",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tomorrow56/ESPNowAutoPairing.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/tomorrow56/ESPNowAutoPairing-1.0.2.zip",
+      "archiveFileName": "ESPNowAutoPairing-1.0.2.zip",
+      "size": 15532,
+      "checksum": "SHA-256:3597910c49d4f4b1812ef3e8eac5b127e84d337ae7609e8780b2f15f39187f28"
     },
     {
       "name": "ESPComm",
@@ -1321889,6 +1322233,30 @@
       "checksum": "SHA-256:3338b26da233e44a5a517707467078bef37a11791ede68532bd97a201cd9bc3a"
     },
     {
+      "name": "ESP32-HTTP-Client",
+      "version": "1.10.1",
+      "author": "Pedro Fonseca",
+      "maintainer": "Pedro Fonseca \u003cpedropereira.pp26@gmail.com\u003e",
+      "sentence": "Zero-heap HTTP/HTTPS client for ESP32 with streaming JSON parse, REST auth, TLS, SOAP, GraphQL, and JSON-RPC 2.0.",
+      "paragraph": "Lightweight HTTP/HTTPS request client for ESP32 (Arduino and PlatformIO). Stream JSON responses directly into C++ variables and structs without ArduinoJson, send POST JSON sensor payloads, authenticate with JWT Bearer/Basic/API Key, validate TLS with setCACert/bundles/mTLS, and connect to SOAP 1.1/1.2, GraphQL, JSON-RPC 2.0, LLM APIs, and stateless MCP HTTP bridges.",
+      "website": "https://github.com/PedroFnseca/esp32-http-client",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/PedroFnseca/esp32-http-client.git",
+      "providesIncludes": [
+        "ESP32HTTPClient.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/PedroFnseca/ESP32_HTTP_Client-1.10.1.zip",
+      "archiveFileName": "ESP32_HTTP_Client-1.10.1.zip",
+      "size": 6142102,
+      "checksum": "SHA-256:7efe3b995aa57763fbac1672ea68dad1f943d6220395337587ffe9b9a474bd68"
+    },
+    {
       "name": "PZEM004Tv40_R4",
       "version": "1.0.0",
       "author": "Bharani Dharan Rangaraj \u003cbharanidharanrangaraj@gmail.com\u003e",
@@ -1324419,6 +1324787,47 @@
       "archiveFileName": "RoboServo-1.4.1.zip",
       "size": 67100,
       "checksum": "SHA-256:447bf51dc878030dbbb4a30aa27e29a033475079030000e464cd094fbf1a7c0d"
+    },
+    {
+      "name": "RoboServo",
+      "version": "1.4.2",
+      "author": "dunknowcoding",
+      "maintainer": "dunknowcoding",
+      "sentence": "A high-performance servo control library for ESP32, ESP8266, nRF52/nRF53, RP2040, STM32, AVR, UNO R4, UNO Q, and Mbed boards.",
+      "paragraph": "RoboServo provides easy-to-use functions for controlling multiple servos on ESP32 variants, ESP8266, ArduinoNRF nRF52/nRF53 boards, Adafruit/Nordic DK cores, RP2040/RP2350, STM32, AVR (UNO/Nano/Mega), Arduino UNO R4, Arduino UNO Q, and Mbed boards such as Nano 33 BLE. Features include support for 180/270/360 degree servos, grouped servo control, configurable rotation ranges and frequencies (40-400Hz), automatic GPIO validation per variant, and optimized PWM generation with intelligent channel management.",
+      "website": "https://github.com/dunknowcoding/RoboServo",
+      "category": "Device Control",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "nrf52",
+        "rp2040",
+        "stm32",
+        "avr",
+        "renesas_uno",
+        "mbed_nano",
+        "mbed_portenta",
+        "mbed_rp2040",
+        "mbed_giga",
+        "mbed_nicla",
+        "mbed_opta",
+        "mbed_edge",
+        "mbed_stella",
+        "zephyr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dunknowcoding/RoboServo.git",
+      "providesIncludes": [
+        "RoboServo.h",
+        "RoboMotor.h",
+        "RoboDrivers.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dunknowcoding/RoboServo-1.4.2.zip",
+      "archiveFileName": "RoboServo-1.4.2.zip",
+      "size": 70101,
+      "checksum": "SHA-256:9e256168c6e5a7c3537e0659824408da792fe4258dcbba7316c166d261be5309"
     },
     {
       "name": "BL0940_SPI",
@@ -1418129,6 +1418538,35 @@
       "checksum": "SHA-256:85ee10fbf3a1a592a4cae64decec0ea95a8df443410cdf353a5956ef71012d77"
     },
     {
+      "name": "Hyperwisor-IOT",
+      "version": "3.5.0",
+      "author": "NIKOLAINDUSTRY",
+      "maintainer": "NIKOLAINDUSTRY \u003csupport@nikolaindustry.com\u003e",
+      "sentence": "Connect an ESP32 to the Hyperwisor IoT platform in a few lines.",
+      "paragraph": "Wi-Fi provisioning with a captive setup portal, an authenticated real-time channel, OTA updates, GPIO control and structured JSON commands. Every device generates an ECDSA P-256 keypair on-chip and proves its identity before any data flows; the private key never leaves the ESP32.",
+      "website": "https://github.com/nikolaindustry/hyperwisor-iot-arduino-library",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/nikolaindustry/hyperwisor-iot-arduino-library.git",
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "WebSockets"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/nikolaindustry/Hyperwisor_IOT-3.5.0.zip",
+      "archiveFileName": "Hyperwisor_IOT-3.5.0.zip",
+      "size": 86188,
+      "checksum": "SHA-256:09a838458ec810d46e6ebef959854221e66d10e40801f08d5d146a0a52324a5c"
+    },
+    {
       "name": "MakerEdu I2C Motor Driver",
       "version": "1.0.0",
       "author": "MakerEdu.vn",
@@ -1438724,6 +1439162,27 @@
       "archiveFileName": "OpenEmbeddedProbe-0.0.72.zip",
       "size": 1234030,
       "checksum": "SHA-256:8400cd63cde4831ca94a2998ee3defcd9e233dde35e94bf7a57d3ef7698a7539"
+    },
+    {
+      "name": "OpenEmbeddedProbe",
+      "version": "0.0.73",
+      "author": "Open Embedded Probe contributors",
+      "maintainer": "Open Embedded Probe contributors",
+      "sentence": "Open Embedded Probe (OEP): turn an ESP32 / RP2040 / RP2350 board into a debug probe, target console and test fixture that hosts drive through one open protocol.",
+      "paragraph": "Debug wires (RVSWD / SWIO for WCH CH32, SWD), a target console, GPIO / UART fixtures and logic capture, declared by name, under a session lock, over USB vendor bulk, HID, CDC, USB-Serial/JTAG or a UART bridge. The protocol is fixed; capabilities are declared by the probe and anyone can add their own interfaces. Specification: https://github.com/Open-Embedded-Probe/oep-spec",
+      "website": "https://github.com/Open-Embedded-Probe/oep-probe-arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Open-Embedded-Probe/oep-probe-arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Open-Embedded-Probe/OpenEmbeddedProbe-0.0.73.zip",
+      "archiveFileName": "OpenEmbeddedProbe-0.0.73.zip",
+      "size": 1234521,
+      "checksum": "SHA-256:619661405ccc5e8fefbac43b5489c3ed3dcc14a6d2c3b2ce4b6dc193e53c6139"
     },
     {
       "name": "MPU9250-DMP",
@@ -1467515,6 +1467974,27 @@
       "checksum": "SHA-256:2d2742291bb56ce4e236ce3a9b7c522edd689d2ed23fe719f38f31392c9b0175"
     },
     {
+      "name": "I2C_microSD_Expansion",
+      "version": "0.1.73",
+      "author": "syntax1269",
+      "maintainer": "syntax1269",
+      "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
+      "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.73.zip",
+      "archiveFileName": "I2C_microSD_Expansion-0.1.73.zip",
+      "size": 275083,
+      "checksum": "SHA-256:2c6dc0188df2f7868350d643f646c090da38a273bf541a23dc60d17f78681095"
+    },
+    {
       "name": "WebSerialSim",
       "version": "1.0.1",
       "author": "Davide Lupi \u003ccopida.soft@gmail.com\u003e",
@@ -1473233,6 +1473713,66 @@
       "archiveFileName": "STeaMi-0.79.1.zip",
       "size": 512063,
       "checksum": "SHA-256:249a68b64657879b5daa926b277d1636b8d3566aa0bceb206e30545e8bb9d63d"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.79.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.79.2.zip",
+      "archiveFileName": "STeaMi-0.79.2.zip",
+      "size": 512268,
+      "checksum": "SHA-256:2e8ec2fd0badbfba0563e63fa15b115d05fd54ff360bfb855d5d693ae116e70a"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.79.3",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.79.3.zip",
+      "archiveFileName": "STeaMi-0.79.3.zip",
+      "size": 512423,
+      "checksum": "SHA-256:2bd73e1c70055422bbbb6bccd395c7e79f9cb83ec5959571152d128624916d54"
     },
     {
       "name": "WiFiClientSecureUdp",
@@ -1483023,6 +1483563,61 @@
       "checksum": "SHA-256:b95eb629ff78420826832c3991172a7fcd3d93825188d6abc7c73fd939fc86ed"
     },
     {
+      "name": "Pinstream",
+      "version": "1.0.705",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "C++11 header-only iostream-style pin I/O, servo, and logging library for Arduino.",
+      "paragraph": "Provides stream-like operators (\u003c\u003c / \u003e\u003e) for digital/analog pins, PWM, standard Servo, Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ESP32, RP2040, and Arduino Nano R4.",
+      "website": "https://github.com/kururin-ittyan/Pinstream",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "esp32",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Pinstream.git",
+      "providesIncludes": [
+        "Pinstream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.0.705.zip",
+      "archiveFileName": "Pinstream-1.0.705.zip",
+      "size": 76943,
+      "checksum": "SHA-256:3e8f0e0812bbc0ffb30f7f694d1ae4428578f1e862b4c71c54ff12adbe35d6ea"
+    },
+    {
+      "name": "Pinstream",
+      "version": "1.1.1",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "C++11 header-only iostream-style pin I/O, multi-servo, and logging library for Arduino.",
+      "paragraph": "Provides stream-like operators (\u003c\u003c / \u003e\u003e) for digital/analog pins, PWM, servos (Servo / VarSpeedServo / ServoEasing / ServoEaser through one servo:: syntax), Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ATmega4809 (Nano Every), ESP32, M5Stack / M5Stack Core2, RP2040, RP2350 (Pico 2 / 2 W), Arduino Nano R4, and Arduino UNO R4 Minima / WiFi.",
+      "website": "https://github.com/kururin-ittyan/Pinstream",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "esp32",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Pinstream.git",
+      "providesIncludes": [
+        "Pinstream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.1.1.zip",
+      "archiveFileName": "Pinstream-1.1.1.zip",
+      "size": 96032,
+      "checksum": "SHA-256:84269a3c8b59e19b61b36bd48ad46b53f392d9f706c2ef1dba163a52f68fc67b"
+    },
+    {
       "name": "DU_UI",
       "version": "1.0.0",
       "author": "dkworks108 \u003cdkworks108@gmail.com\u003e",
@@ -1483547,6 +1484142,925 @@
       "archiveFileName": "TICKEY-0.1.0.zip",
       "size": 49183748,
       "checksum": "SHA-256:1eef8436fe87415e3423ff4777f2f44e05d50300dfc1f19eacea597b7f42b277"
+    },
+    {
+      "name": "IoTAPS",
+      "version": "1.0.0",
+      "author": "IoTAPS",
+      "maintainer": "IoTAPS \u003csupport@iotaps.com\u003e",
+      "sentence": "Enterprise IoT device SDK for ESP32, ESP8266, Raspberry Pi Pico W, Arduino Wi-Fi, Ethernet, Cellular, Linux, and AVR boards over verified MQTT/TLS.",
+      "paragraph": "Official IoTAPS Library v1.0.0. Connect production fleets to IoTAPS with verified MQTT over TLS, datastreams (virtualWrite), real-time dashboard commands (IOTAPS_WRITE), non-blocking RTOS networking, multi-network failover, flash-backed offline buffering, AP Hotspot and Bluetooth LE provisioning, structured remote logs, and Ed25519-signed OTA firmware updates.",
+      "website": "https://github.com/iotaps/iotaps-library",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/iotaps/iotaps-library.git",
+      "providesIncludes": [
+        "IoTAPS.h"
+      ],
+      "dependencies": [
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/iotaps/IoTAPS-1.0.0.zip",
+      "archiveFileName": "IoTAPS-1.0.0.zip",
+      "size": 230981,
+      "checksum": "SHA-256:bf347c36b31a246bb1d4a369afdc0cd4b24b6cf01edde5af891efc8f79a61b44"
+    },
+    {
+      "name": "Tiny EEPROM Counter",
+      "version": "0.1.2",
+      "author": "Kandul504 \u003cwiktor.kandulski@gmail.com\u003e",
+      "maintainer": "Kandul504 \u003cwiktor.kandulski@gmail.com\u003e",
+      "license": "MIT",
+      "sentence": "Step counter library with 0 metadata and wear-leveling",
+      "paragraph": "A step counter library for Arduino with limited EEPROM. Does wear-leveling with 0 metadata",
+      "website": "https://github.com/Kandul504/TinyEepromCounter",
+      "category": "Data Storage",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Kandul504/TinyEepromCounter.git",
+      "providesIncludes": [
+        "tiny_eeprom_counter.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Kandul504/Tiny_EEPROM_Counter-0.1.2.zip",
+      "archiveFileName": "Tiny_EEPROM_Counter-0.1.2.zip",
+      "size": 6549,
+      "checksum": "SHA-256:16c453b2011cfe9bac08abddac2a205cd0e8c5990358e5753445d2c703339cc3"
+    },
+    {
+      "name": "parserDSMR",
+      "version": "1.0.1",
+      "author": "Willem Aandewiel",
+      "maintainer": "Willem Aandewiel",
+      "sentence": "Portable DSMR and P1 smart meter telegram parser.",
+      "paragraph": "Platform-independent smart meter telegram parser with OBIS decoding, CRC validation, Dutch, Belgian and European profiles and M-Bus support.",
+      "website": "https://github.com/mrWheel/parserDSMR",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mrWheel/parserDSMR.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/mrWheel/parserDSMR-1.0.1.zip",
+      "archiveFileName": "parserDSMR-1.0.1.zip",
+      "size": 35116648,
+      "checksum": "SHA-256:502a9f32147334a28a5d197be122388c13c391595552543be23d45c27f5a1248"
+    },
+    {
+      "name": "TinyParts",
+      "version": "0.1.1",
+      "author": "Mimi",
+      "maintainer": "Mimi",
+      "sentence": "Tiny pay-only-for-what-you-use building blocks: debounced button, H-bridge motor with short brake, periodic timer.",
+      "paragraph": "Header-only, no heap, no float, no virtual functions. Each module is a separate header so unused parts cost nothing. Board-independent: standard Arduino API only.",
+      "website": "https://github.com/mimi-muse-kun/tinyparts",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/mimi-muse-kun/tinyparts.git",
+      "providesIncludes": [
+        "TinyParts.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/mimi-muse-kun/TinyParts-0.1.1.zip",
+      "archiveFileName": "TinyParts-0.1.1.zip",
+      "size": 13207,
+      "checksum": "SHA-256:014b580093190a85d4fde600850ecd4af6a172e28a3e58c8ceffcdeab16354ae"
+    },
+    {
+      "name": "DS1302_NTP_Sync",
+      "version": "2.0.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sets a DS1302 real-time clock from NTP at the exact start of a second and measures its drift.",
+      "paragraph": "Small DS1302 driver plus NTP sync for ESP32. Writes the time on the second boundary, measures the module's offset in milliseconds, estimates daily drift, and can restore system time from the module without internet.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git",
+      "providesIncludes": [
+        "DS1302_NTP_Sync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1302_NTP_Sync-2.0.0.zip",
+      "archiveFileName": "DS1302_NTP_Sync-2.0.0.zip",
+      "size": 24082,
+      "checksum": "SHA-256:c769e82a36c602015a2e966ba60868b40f173dd0b92ef2c64542c6252cfd4ce2"
+    },
+    {
+      "name": "DS1302_NTP_Sync",
+      "version": "2.1.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sets a DS1302 real-time clock from NTP at the exact start of a second and measures its drift.",
+      "paragraph": "Small DS1302 driver plus NTP sync for ESP32. Writes the time on the second boundary, measures the module's offset in milliseconds, estimates daily drift, and can restore system time from the module without internet.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git",
+      "providesIncludes": [
+        "DS1302_NTP_Sync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1302_NTP_Sync-2.1.0.zip",
+      "archiveFileName": "DS1302_NTP_Sync-2.1.0.zip",
+      "size": 26398,
+      "checksum": "SHA-256:e61c0f93d31592da7835c96b5993dd7fac83517ad13b83bc8c50761df28a2a2f"
+    },
+    {
+      "name": "DS1302_NTP_Sync",
+      "version": "2.1.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sets a DS1302 real-time clock from NTP at the exact start of a second and measures its drift.",
+      "paragraph": "Small DS1302 driver plus NTP sync for ESP32. Writes the time on the second boundary, measures the module's offset in milliseconds, estimates daily drift, and can restore system time from the module without internet.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git",
+      "providesIncludes": [
+        "DS1302_NTP_Sync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1302_NTP_Sync-2.1.1.zip",
+      "archiveFileName": "DS1302_NTP_Sync-2.1.1.zip",
+      "size": 32929,
+      "checksum": "SHA-256:b876a1cd84c2b85027ef14136c38b35b681ac38b4b135ad73d9de3d8bf7cf749"
+    },
+    {
+      "name": "DS1302_NTP_Sync",
+      "version": "2.1.2",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sets a DS1302 real-time clock from NTP at the exact start of a second and measures its drift.",
+      "paragraph": "Small DS1302 driver plus NTP sync for ESP32. Writes the time on the second boundary, measures the module's offset in milliseconds, estimates daily drift, and can restore system time from the module without internet.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git",
+      "providesIncludes": [
+        "DS1302_NTP_Sync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1302_NTP_Sync-2.1.2.zip",
+      "archiveFileName": "DS1302_NTP_Sync-2.1.2.zip",
+      "size": 34444,
+      "checksum": "SHA-256:f81459bcbd4f83f2cdaebe28bcc35b3bc6a7b38040760c6d35e135a34d19fb60"
+    },
+    {
+      "name": "DS1302_NTP_Sync",
+      "version": "2.1.3",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sets a DS1302 real-time clock from NTP at the exact start of a second and measures its drift.",
+      "paragraph": "Small DS1302 driver plus NTP sync for ESP32. Writes the time on the second boundary, measures the module's offset in milliseconds, estimates daily drift, and can restore system time from the module without internet.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/ESP32S3-DS1302-NTP-Sync.git",
+      "providesIncludes": [
+        "DS1302_NTP_Sync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1302_NTP_Sync-2.1.3.zip",
+      "archiveFileName": "DS1302_NTP_Sync-2.1.3.zip",
+      "size": 39205,
+      "checksum": "SHA-256:85cd8ce73f056e0838e8193efe6d8d4bdca19f7fdbbe563850840a4f76a4af52"
+    },
+    {
+      "name": "Universal RTC NTP Sync",
+      "version": "0.1.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sync five types of real-time clocks from an ESP32 and compare their drift.",
+      "paragraph": "For DS1302, DS3231, DS1307, PCF8563 and PCF8523. Includes offline clock recovery, UTC timestamps and independent drift measurements.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git",
+      "providesIncludes": [
+        "UniversalRtcNtp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/Universal_RTC_NTP_Sync-0.1.0.zip",
+      "archiveFileName": "Universal_RTC_NTP_Sync-0.1.0.zip",
+      "size": 28456,
+      "checksum": "SHA-256:5394c710874ebdcf4a27c3abe4637bfa22ed4e516d22fd2a3b48904bd7006f50"
+    },
+    {
+      "name": "Universal RTC NTP Sync",
+      "version": "0.2.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sync five types of real-time clocks from an ESP32 and compare their drift.",
+      "paragraph": "For DS1302, DS3231, DS1307, PCF8563 and PCF8523. Includes offline clock recovery, UTC timestamps and independent drift measurements.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git",
+      "providesIncludes": [
+        "UniversalRtcNtp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/Universal_RTC_NTP_Sync-0.2.0.zip",
+      "archiveFileName": "Universal_RTC_NTP_Sync-0.2.0.zip",
+      "size": 30810,
+      "checksum": "SHA-256:2899fe4e6a7875d6bbd063060a4d890d2040b936f37e378f3914a3d68e4eb74f"
+    },
+    {
+      "name": "Universal RTC NTP Sync",
+      "version": "0.2.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sync five types of real-time clocks from an ESP32 and compare their drift.",
+      "paragraph": "For DS1302, DS3231, DS1307, PCF8563 and PCF8523. Includes offline clock recovery, UTC timestamps and independent drift measurements.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git",
+      "providesIncludes": [
+        "UniversalRtcNtp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/Universal_RTC_NTP_Sync-0.2.1.zip",
+      "archiveFileName": "Universal_RTC_NTP_Sync-0.2.1.zip",
+      "size": 37355,
+      "checksum": "SHA-256:4a4e8cef2d6cc6437aa879d8c0f302fe953dd22fbda29c2c501148c37966f64c"
+    },
+    {
+      "name": "Universal RTC NTP Sync",
+      "version": "0.2.2",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sync five types of real-time clocks from an ESP32 and compare their drift.",
+      "paragraph": "For DS1302, DS3231, DS1307, PCF8563 and PCF8523. Includes offline clock recovery, UTC timestamps and independent drift measurements.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git",
+      "providesIncludes": [
+        "UniversalRtcNtp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/Universal_RTC_NTP_Sync-0.2.2.zip",
+      "archiveFileName": "Universal_RTC_NTP_Sync-0.2.2.zip",
+      "size": 42194,
+      "checksum": "SHA-256:ed605d5dc078c7c8da95d7ef3873b8ceb5b5e9ce2e019531ded8b30b3c2e1ebd"
+    },
+    {
+      "name": "Universal RTC NTP Sync",
+      "version": "0.2.3",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Sync five types of real-time clocks from an ESP32 and compare their drift.",
+      "paragraph": "For DS1302, DS3231, DS1307, PCF8563 and PCF8523. Includes offline clock recovery, UTC timestamps and independent drift measurements.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/Universal-RTC-NTP-Sync.git",
+      "providesIncludes": [
+        "UniversalRtcNtp.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/Universal_RTC_NTP_Sync-0.2.3.zip",
+      "archiveFileName": "Universal_RTC_NTP_Sync-0.2.3.zip",
+      "size": 46099,
+      "checksum": "SHA-256:679c45749f09f35e25b84723a764eb84629620352e914d99a95daf49177ce86f"
+    },
+    {
+      "name": "DS3231Health",
+      "version": "0.1.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Experimental release with simulated register tests. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.1.0.zip",
+      "archiveFileName": "DS3231Health-0.1.0.zip",
+      "size": 7934,
+      "checksum": "SHA-256:0cbf72810f43473d14452eb3d2057a42f9f315beb48edb21a855479f346084fa"
+    },
+    {
+      "name": "DS3231Health",
+      "version": "0.2.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.2.0.zip",
+      "archiveFileName": "DS3231Health-0.2.0.zip",
+      "size": 18787,
+      "checksum": "SHA-256:b79b31cdeb3039cee3e4169cc208b3b7138cb378a2a012df9ec82e2a5e43f1b2"
+    },
+    {
+      "name": "DS3231Health",
+      "version": "0.3.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.3.0.zip",
+      "archiveFileName": "DS3231Health-0.3.0.zip",
+      "size": 20990,
+      "checksum": "SHA-256:5c97675efdee1318a2ec5ebe47644b8a486d39d849d33981d9242ea3910b9049"
+    },
+    {
+      "name": "DS3231Health",
+      "version": "0.3.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.3.1.zip",
+      "archiveFileName": "DS3231Health-0.3.1.zip",
+      "size": 27517,
+      "checksum": "SHA-256:3bc94bcb479e0309facc0ca84a030ecc26c6bce60f38309ff4f154409c6924a7"
+    },
+    {
+      "name": "DS3231Health",
+      "version": "0.3.2",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.3.2.zip",
+      "archiveFileName": "DS3231Health-0.3.2.zip",
+      "size": 28753,
+      "checksum": "SHA-256:9a0aae6e974f19f9551671e0d67e56cfdc04782f7acc190d595f49dfd469ce29"
+    },
+    {
+      "name": "DS3231Health",
+      "version": "0.3.3",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.3.3.zip",
+      "archiveFileName": "DS3231Health-0.3.3.zip",
+      "size": 31621,
+      "checksum": "SHA-256:b5a749835a8451d6d04daa286af985357f15a48d197ec1647a316e665b18d210"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.1.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Experimental release with simulated register tests. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.1.0.zip",
+      "archiveFileName": "DS1307RamJournal-0.1.0.zip",
+      "size": 8859,
+      "checksum": "SHA-256:093096073033961008df60c0bc9a42b7a59581fcc267996b1dce6f7e9596a69b"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.2.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.2.0.zip",
+      "archiveFileName": "DS1307RamJournal-0.2.0.zip",
+      "size": 19888,
+      "checksum": "SHA-256:86a10473bef55c363eb94321f05bceea7d3b783b6d12581d8430a26446d9a865"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.3.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.3.0.zip",
+      "archiveFileName": "DS1307RamJournal-0.3.0.zip",
+      "size": 22110,
+      "checksum": "SHA-256:aa98230a319a41153f67668363445dc2628085090622b77b6fb1b8ae15af6d07"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.3.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.3.1.zip",
+      "archiveFileName": "DS1307RamJournal-0.3.1.zip",
+      "size": 28646,
+      "checksum": "SHA-256:c3bb2a427a84766b51ae6783979319dec7e1eddac8e759fbe99e92f6f2985713"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.3.2",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.3.2.zip",
+      "archiveFileName": "DS1307RamJournal-0.3.2.zip",
+      "size": 29900,
+      "checksum": "SHA-256:9fd0da0b5ab896ba6287335119297518790de5d4c5103eb81e2a97162cda6515"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.3.3",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.3.3.zip",
+      "archiveFileName": "DS1307RamJournal-0.3.3.zip",
+      "size": 32787,
+      "checksum": "SHA-256:654c84d7f2125df6f98c4228752e4fcd177cb8ca9f6aaa0c4a561c12b2ca2f9a"
+    },
+    {
+      "name": "PCF8563Countdown",
+      "version": "0.1.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Experimental release with simulated register tests. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.1.0.zip",
+      "archiveFileName": "PCF8563Countdown-0.1.0.zip",
+      "size": 8241,
+      "checksum": "SHA-256:4de86e69e5c7aa8903f9cdab42a8cf1882c5c357ca7ccdb268e405a1b2e01861"
+    },
+    {
+      "name": "PCF8563Countdown",
+      "version": "0.2.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.2.0.zip",
+      "archiveFileName": "PCF8563Countdown-0.2.0.zip",
+      "size": 19265,
+      "checksum": "SHA-256:211879105e56f4d16e3363b2508a2136fde20a8eea530aac01e539e85e882817"
+    },
+    {
+      "name": "PCF8563Countdown",
+      "version": "0.3.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.3.0.zip",
+      "archiveFileName": "PCF8563Countdown-0.3.0.zip",
+      "size": 21502,
+      "checksum": "SHA-256:2a0fa01f9ad3f52988a6382313f012fd2e6dd8261bd70aa9e2ba01cb0ca705a0"
+    },
+    {
+      "name": "PCF8563Countdown",
+      "version": "0.3.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.3.1.zip",
+      "archiveFileName": "PCF8563Countdown-0.3.1.zip",
+      "size": 28036,
+      "checksum": "SHA-256:450ac617b2915efcbe05721de59e55a95ec9502e8fd2898f60cf0694fd0e8cff"
+    },
+    {
+      "name": "PCF8563Countdown",
+      "version": "0.3.2",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.3.2.zip",
+      "archiveFileName": "PCF8563Countdown-0.3.2.zip",
+      "size": 29296,
+      "checksum": "SHA-256:5a291c13ec67f9c6e0ff20713a79b3849582640a6a312cfab242e8fd3ecb7264"
+    },
+    {
+      "name": "PCF8563Countdown",
+      "version": "0.3.3",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.3.3.zip",
+      "archiveFileName": "PCF8563Countdown-0.3.3.zip",
+      "size": 32185,
+      "checksum": "SHA-256:caf66f69b17e044c273f5aef15b4ae7453a63cba423b19231df540a64c9c8571"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.1.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Experimental release with simulated register tests. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.1.0.zip",
+      "archiveFileName": "PCF8523Trim-0.1.0.zip",
+      "size": 8428,
+      "checksum": "SHA-256:e7ae387692c8e8118a58de0f11b8b8e723fd0fb673238d67f03b4b9f8edd2a5c"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.2.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.2.0.zip",
+      "archiveFileName": "PCF8523Trim-0.2.0.zip",
+      "size": 19373,
+      "checksum": "SHA-256:35a2d0d2d2b7b10a53f73645256647bbdc2b368a7e3b256b3e5560b4cf5beb1a"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.3.0",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.3.0.zip",
+      "archiveFileName": "PCF8523Trim-0.3.0.zip",
+      "size": 21570,
+      "checksum": "SHA-256:3b47a79483ee16dfa8ebe37c152f90a8ccccbc3936b9a4bb4c22716a884117af"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.3.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.3.1.zip",
+      "archiveFileName": "PCF8523Trim-0.3.1.zip",
+      "size": 28095,
+      "checksum": "SHA-256:6eedc563d6321e7336832f559835eacba830feca76c1fb45fe0b6c74962413fd"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.3.2",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.3.2.zip",
+      "archiveFileName": "PCF8523Trim-0.3.2.zip",
+      "size": 31894,
+      "checksum": "SHA-256:facd2bd67200bbe27937b349bdaf059e245bb54e792f310d92ea90b1e3608894"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.3.3",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Optional AutoSync adds NTP, offline RTC recovery and drift measurement. Simulated tests only. Physical verification is pending.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.3.3.zip",
+      "archiveFileName": "PCF8523Trim-0.3.3.zip",
+      "size": 34733,
+      "checksum": "SHA-256:051ae1e3d6cb0da5ac8736b300108877a28f6979dfa58d1c12bc96b4e3d0c1e3"
     }
   ]
 }
