@@ -584125,6 +584125,31 @@
       "checksum": "SHA-256:a81bec6958feef8c99f3f03e717cceba879a599be5da54a643659ed26f092612"
     },
     {
+      "name": "NimBLE-Arduino",
+      "version": "2.6.1",
+      "author": "h2zero",
+      "maintainer": "Ryan Powell \u003cryan@nable-embedded.io\u003e",
+      "sentence": "Bluetooth low energy (BLE) library for Arduino based on NimBLE.",
+      "paragraph": "A light-weight alternative to the original bluedroid based BLE library for esp32 and Nordic nRF5 devices (must use n-able-Arduino core). Uses 50% less flash space and approximately 100KB less ram with the same functionality. Nearly 100% compatible with existing application code, migration guide included.",
+      "website": "https://github.com/h2zero/NimBLE-Arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "arm-ble"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/h2zero/NimBLE-Arduino.git",
+      "providesIncludes": [
+        "NimBLEDevice.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/h2zero/NimBLE_Arduino-2.6.1.zip",
+      "archiveFileName": "NimBLE_Arduino-2.6.1.zip",
+      "size": 1592805,
+      "checksum": "SHA-256:dc3e8bc22c4c8f1c86b5bc1fa7c8c74443f19f796c5e2476ce04b75a5d2aeb8f"
+    },
+    {
       "name": "LC_lilParser",
       "version": "1.0.0",
       "author": "jim lee",
@@ -822286,6 +822311,37 @@
       "archiveFileName": "TeeRec-0.12.0.zip",
       "size": 4549904,
       "checksum": "SHA-256:742cbc48ee31a78c1dba2c93f065f1a910e71d9a53070f5120ef9f43d96d05e6"
+    },
+    {
+      "name": "TeeRec",
+      "version": "1.0.0",
+      "author": "Jan Benda \u003cjan.benda@uni-tuebingen.de\u003e",
+      "maintainer": "Jan Benda \u003cjan.benda@uni-tuebingen.de\u003e",
+      "license": "GPL 3",
+      "sentence": "Teensy recorder libraries.",
+      "paragraph": "Continuous high-speed and multi-channel analog data acquisition. Support for storage as wave files on SD card with rich meta data, audio monitor, display, PWM and analog test signals, real-time clock, push buttons, blinking LEDs, and configuration via serial input or from file.",
+      "website": "https://github.com/janscience/TeeRec",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "teensy",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/janscience/TeeRec.git",
+      "dependencies": [
+        {
+          "name": "MicroConfig"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/janscience/TeeRec-1.0.0.zip",
+      "archiveFileName": "TeeRec-1.0.0.zip",
+      "size": 4553986,
+      "checksum": "SHA-256:076f870b3e5748557d5d3c8274c3f8b1a2c6c8782e43ce222447b9ea88fe27ff"
     },
     {
       "name": "mini-ppm-info",
@@ -1139612,6 +1139668,43 @@
       "checksum": "SHA-256:b1995f235213c2f67138e4e602b9500de99634fb7daeb4beaf10ffe5d96054c5"
     },
     {
+      "name": "TeeGrid",
+      "version": "1.4.0",
+      "author": "Jan Benda \u003cjan.benda@uni-tuebingen.de\u003e",
+      "maintainer": "Jan Benda \u003cjan.benda@uni-tuebingen.de\u003e",
+      "license": "GPL 3",
+      "sentence": "Record electric fish with electrode arrays based on Teensy_Amp amplifiers and Teensy microcontrollers.",
+      "paragraph": "Loggers for continuous recordings of 8 or 16 amplified input channels.",
+      "website": "https://github.com/janscience/TeeGrid",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "teensy",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/janscience/TeeGrid.git",
+      "dependencies": [
+        {
+          "name": "MicroConfig"
+        },
+        {
+          "name": "TeeRec"
+        },
+        {
+          "name": "ESensors"
+        },
+        {
+          "name": "I2C_EEPROM"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/janscience/TeeGrid-1.4.0.zip",
+      "archiveFileName": "TeeGrid-1.4.0.zip",
+      "size": 51246845,
+      "checksum": "SHA-256:10ccc934151914c374290c57be0a161fbe38053549f8acebd1d5987fa293fe1e"
+    },
+    {
       "name": "Waveshare_ST7262_LVGL",
       "version": "0.1.0",
       "author": "iamfaraz",
@@ -1156215,6 +1156308,150 @@
       "archiveFileName": "AMY_Synthesizer-1.2.226.zip",
       "size": 44323940,
       "checksum": "SHA-256:1fd3a7ce355163984752116084592ae5c05b9ca03eb80e185d24434230851066"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.227",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.227.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.227.zip",
+      "size": 44324295,
+      "checksum": "SHA-256:b0a19d0c60449254219e8db6817a7c5a6341f03eb233d90dc79b522bc0ec57b1"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.228",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.228.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.228.zip",
+      "size": 44324552,
+      "checksum": "SHA-256:62a82dc60ddee2ec13bc8704913cbe5e32511085beebed491e78a8eec7b578d4"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.229",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.229.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.229.zip",
+      "size": 44324552,
+      "checksum": "SHA-256:710960df91a07c50fc930af5a64cdd594422a5525abe92a864d8de4b9f2d3ec8"
+    },
+    {
+      "name": "AMY Synthesizer",
+      "version": "1.2.230",
+      "author": "Brian Whitman \u003cbrian@variogram.com\u003e, DAn Ellis \u003cdan.ellis@gmail.com\u003e",
+      "maintainer": "Brian Whitman \u003cbrian@variogram.com\u003e",
+      "sentence": "AMY, the Music Synthesizer Library",
+      "paragraph": "AMY supports many types of oscillators, filters, envelopes, analog, FM, PCM, Karplus-strong, reverb, chorus, echo",
+      "website": "http://github.com/shorepine/amy",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp32",
+        "stm32",
+        "rp2040",
+        "mbed_rp2040",
+        "rp2350",
+        "mbed_rp2350",
+        "teensy",
+        "STM32F1",
+        "STM32F4",
+        "STM32H7",
+        "nrf52",
+        "samd",
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/shorepine/amy.git",
+      "providesIncludes": [
+        "AMY-Arduino.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/shorepine/AMY_Synthesizer-1.2.230.zip",
+      "archiveFileName": "AMY_Synthesizer-1.2.230.zip",
+      "size": 44339198,
+      "checksum": "SHA-256:754161360be652114635b0ca67dccd3e7cceb937c8900864729915461785b194"
     },
     {
       "name": "ArduboyI2C",
@@ -1242648,6 +1242885,42 @@
       "checksum": "SHA-256:77da40ac4eaec5df3bc75a97e7695dbc4418c27b110c8033e9db6ad43e9f1cf0"
     },
     {
+      "name": "ieee-802_15_4-network-host",
+      "version": "2.0.0",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Host",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-host for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-host",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-host.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.9"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.8.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_host-2.0.0.zip",
+      "archiveFileName": "ieee_802_15_4_network_host-2.0.0.zip",
+      "size": 37144,
+      "checksum": "SHA-256:2890d33a457e2e96fda0c9edf1da4707db432fbbd9d501a711fa6a9214c2f8fc"
+    },
+    {
       "name": "ieee-802_15_4-network-node",
       "version": "0.1.0",
       "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
@@ -1243018,6 +1243291,86 @@
       "archiveFileName": "ieee_802_15_4_network_node-1.1.2.zip",
       "size": 40022,
       "checksum": "SHA-256:a639107b8677755e5e6b51999bb1542385d8dafc4fdfdb89ff98089464ab46a2"
+    },
+    {
+      "name": "ieee-802_15_4-network-node",
+      "version": "2.0.0",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Node",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-node for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-node",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-node.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.9"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.8.0"
+        },
+        {
+          "name": "ConnectionHelper",
+          "version": "\u003e=3.1.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-2.0.0.zip",
+      "archiveFileName": "ieee_802_15_4_network_node-2.0.0.zip",
+      "size": 46384,
+      "checksum": "SHA-256:9b52d8cda6eb7f795ae99019e4db68763a4a8873d8db96e2e4d6b3bf3e331943"
+    },
+    {
+      "name": "ieee-802_15_4-network-node",
+      "version": "2.0.1",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "IEEE 802.15.4 Network Node",
+      "paragraph": "See https://github.com/Johboh/ieee-802_15_4-network-node for more details.",
+      "website": "https://github.com/Johboh/ieee-802_15_4-network-node",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/ieee-802_15_4-network-node.git",
+      "dependencies": [
+        {
+          "name": "GCMEncryption",
+          "version": "\u003e=1.0.0"
+        },
+        {
+          "name": "ieee-802_15_4",
+          "version": "\u003e=1.0.9"
+        },
+        {
+          "name": "ieee-802_15_4-network-shared",
+          "version": "\u003e=0.8.0"
+        },
+        {
+          "name": "ConnectionHelper",
+          "version": "\u003e=3.1.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/ieee_802_15_4_network_node-2.0.1.zip",
+      "archiveFileName": "ieee_802_15_4_network_node-2.0.1.zip",
+      "size": 46720,
+      "checksum": "SHA-256:6e308b7185c55922cf59a6e5e6c7f759cd2e1fa07dc4dd660d5b5edfcddc602d"
     },
     {
       "name": "Servo_TCA",
@@ -1294294,6 +1294647,28 @@
       "archiveFileName": "BULLM_ExtendModule-2.0.0.zip",
       "size": 26832,
       "checksum": "SHA-256:1596d354e6a6d398294c4a7a4bdd02b8fde275e428dc5b2d8d6fcc5adf49eda5"
+    },
+    {
+      "name": "BULLM_ExtendModule",
+      "version": "3.0.0",
+      "author": "BULLM",
+      "maintainer": "YYZ \u003ci@yyznm.cn\u003e",
+      "license": "MIT",
+      "sentence": "Control some expansion boards of BULLM.",
+      "paragraph": "have fun !!!",
+      "website": "https://github.com/bull-m/BULLM_ExtendModule",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/bull-m/BULLM_ExtendModule.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/bull-m/BULLM_ExtendModule-3.0.0.zip",
+      "archiveFileName": "BULLM_ExtendModule-3.0.0.zip",
+      "size": 30972,
+      "checksum": "SHA-256:c43f23294475be7db140a5f34ab71804ae91b0063c8d335d2b4c9f5094b00a5d"
     },
     {
       "name": "AssuraVisionSerial",
@@ -1356740,6 +1357115,32 @@
       "checksum": "SHA-256:ba8b88980ab9d1064f1e777489d59f70855048dc25e7099b41ed2df88ed34a16"
     },
     {
+      "name": "FTPSclientOPTA",
+      "version": "0.4.0",
+      "author": "dorkmo",
+      "maintainer": "dorkmo \u003cdorkmo@gmail.com\u003e",
+      "sentence": "Explicit FTPS client library for Arduino Opta.",
+      "paragraph": "Provides secure FTP file transfers over Explicit TLS using Mbed networking on Arduino Opta devices.",
+      "website": "https://github.com/dorkmo/FTPSclientOPTA",
+      "category": "Communication",
+      "architectures": [
+        "mbed_opta"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dorkmo/FTPSclientOPTA.git",
+      "dependencies": [
+        {
+          "name": "Ethernet"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dorkmo/FTPSclientOPTA-0.4.0.zip",
+      "archiveFileName": "FTPSclientOPTA-0.4.0.zip",
+      "size": 277336,
+      "checksum": "SHA-256:89324e40a8da769bd006797cdfaae6673bd6952e2016fa8a6fbbb7e4752ddc74"
+    },
+    {
       "name": "xelp",
       "version": "0.2.5",
       "author": "M. A. Chatterjee \u003cdeftio@deftio.com\u003e",
@@ -1369643,6 +1370044,37 @@
       "archiveFileName": "AutoconnectoSDK-1.8.12.zip",
       "size": 274867,
       "checksum": "SHA-256:c0549f388142d6755a04eb4902f1a7663519b4668fcc6a047bd8697d303c5939"
+    },
+    {
+      "name": "AutoconnectoSDK",
+      "version": "1.8.13",
+      "author": "Autoconnecto",
+      "maintainer": "Autoconnecto \u003chttps://github.com/autoconnecto/autoconnecto-sdk/issues\u003e",
+      "license": "MIT",
+      "sentence": "ESP32 MQTT and HTTPS IoT client for Autoconnecto - telemetry, attributes, RPC, OTA.",
+      "paragraph": "Connect an ESP32 to the Autoconnecto IoT platform (India) over MQTTS and MQTT-over-WSS: telemetry, shared and client attributes, RPC, and OTA. Tested on ESP32. Requires ArduinoJson.",
+      "website": "https://github.com/autoconnecto/autoconnecto-sdk",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/autoconnecto/autoconnecto-sdk.git",
+      "providesIncludes": [
+        "AutoconnectoSDK.h",
+        "OtaUpdate.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/AutoconnectoSDK-1.8.13.zip",
+      "archiveFileName": "AutoconnectoSDK-1.8.13.zip",
+      "size": 281831,
+      "checksum": "SHA-256:1a15e1f30d8a85bc918cd183250ea9d7a1fc101bf7a434b39d583db96a71b5b1"
     },
     {
       "name": "SPIKeyPad",
@@ -1401482,6 +1401914,30 @@
       "checksum": "SHA-256:1d7f367efc9310163dcb9d2139a017dd324f9e32f82c9442af52bac2ce7dedfa"
     },
     {
+      "name": "EspUsbDevice",
+      "version": "3.4.2",
+      "author": "TANAKA Masayuki",
+      "maintainer": "TANAKA Masayuki",
+      "sentence": "Simple explicit USB Device library for ESP32 Arduino.",
+      "paragraph": "EspUsbDevice provides explicit USB device configuration, HID keyboard/mouse/gamepad/custom/vendor APIs, CDC ACM, USB MIDI, MSC RAM/FAT/SD helpers, vendor-specific bulk/control APIs, a CDC-NCM network device with optional lwIP/DHCP, a CCID smart card reader, USB Audio (UAC1/UAC2), a USB Video (UVC) camera, DFU firmware update, and multi-function composite devices for ESP32-S2/S3/P4/S31 Arduino sketches.",
+      "website": "https://github.com/tanakamasayuki/EspUsbDevice",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tanakamasayuki/EspUsbDevice.git",
+      "providesIncludes": [
+        "EspUsbDevice.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tanakamasayuki/EspUsbDevice-3.4.2.zip",
+      "archiveFileName": "EspUsbDevice-3.4.2.zip",
+      "size": 1186775,
+      "checksum": "SHA-256:395140b4582b7500b76282d0fd38e88304947bbdef5b02b77aedf8d6fb1cfcab"
+    },
+    {
       "name": "GamepadCodec",
       "version": "1.0.0",
       "author": "chenliang@null-lab.com",
@@ -1429599,6 +1430055,31 @@
       "checksum": "SHA-256:0b33bc685a83c4d6b6b4e1893b84449b2326ad417e1f02144919edb103c30fbc"
     },
     {
+      "name": "FlovaSDK",
+      "version": "3.0.0",
+      "author": "Flova",
+      "maintainer": "Flova",
+      "sentence": "Connect ESP32 and ESP8266 Arduino devices to Flova with bounded local-first datastreams.",
+      "paragraph": "Provides provisioning, secure Device Link transport, persistence, scheduling, and OTA services for ESP32 and ESP8266.",
+      "website": "https://github.com/flova-platform/flova-sdk",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/flova-platform/flova-sdk.git",
+      "providesIncludes": [
+        "FlovaSDK.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/flova-platform/FlovaSDK-3.0.0.zip",
+      "archiveFileName": "FlovaSDK-3.0.0.zip",
+      "size": 138303,
+      "checksum": "SHA-256:634c90927e7f8a500957e12eab236a1f3f7f1b37fe618d814c49f6491d11958e"
+    },
+    {
       "name": "Pulsync",
       "version": "0.2.0",
       "author": "Vineeth Rai K \u003cvineethraik@gmail.com\u003e",
@@ -1442474,6 +1442955,35 @@
       "checksum": "SHA-256:f418cdd5542aace366cda4e572a0f097cec1312ff6556763a2e2d957a7262d7f"
     },
     {
+      "name": "ESP32-ICND2153-Panel",
+      "version": "0.3.1",
+      "author": "n0cturnality",
+      "maintainer": "n0cturnality",
+      "sentence": "ESP32 DMA driver for HUB75-style LED panels with ChipOne ICND2153 PWM driver chips.",
+      "paragraph": "Flicker-free, tear-free refresh in hardware (I2S DMA), chaining, steady dim colours with brightness by LED current, Adafruit GFX drawing, colour mapping that matches ESP32-HUB75-MatrixPanel-DMA, and an API close to that library's so existing sketches port with few changes. Tested on 96x48 1/24-scan P2.5 panels (one, and three chained) with a classic ESP32.",
+      "website": "https://github.com/n0cturnality/ESP32-ICND2153-Panel",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/n0cturnality/ESP32-ICND2153-Panel.git",
+      "providesIncludes": [
+        "ICND2153PanelDMA.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/n0cturnality/ESP32_ICND2153_Panel-0.3.1.zip",
+      "archiveFileName": "ESP32_ICND2153_Panel-0.3.1.zip",
+      "size": 45252,
+      "checksum": "SHA-256:ecd0a4cbf09d35b4a65ced9b65152a30eec4a3b3994fec1242d06ca5c51408a2"
+    },
+    {
       "name": "MoleGraphManual",
       "version": "4.4.0",
       "author": "e-Mole",
@@ -1448794,6 +1449304,30 @@
       "checksum": "SHA-256:e13252d6a6de9f4ffc193bb895300d785d4d1b28b2e5769d00aadb6c11b3090c"
     },
     {
+      "name": "azaraC",
+      "version": "3.0.0",
+      "author": "A-vrice",
+      "maintainer": "A-vrice",
+      "sentence": "QZSS L1S DCX/CAMF and QZQSM decoder for Arduino",
+      "paragraph": "Decodes QZSS L1S disaster alert messages from UBX (RXM-SFRBX) or NMEA ($QZQSM). All 12 JMA DC Report sub-types supported. Definition tables auto-generated from azarashi. No heap allocation. No external dependencies. Corresponds to IS-QZSS-DCR-017 (MT=43, all 12 categories), IS-QZSS-DCX-004 Rev.004 and EWSS-CAMF v1.2 (MT=44). Definition tables are auto-generated from the azarashi version pinned in .azarashi-version.",
+      "website": "https://github.com/A-vrice/azaraC",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/A-vrice/azaraC.git",
+      "providesIncludes": [
+        "azaraC.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/A-vrice/azaraC-3.0.0.zip",
+      "archiveFileName": "azaraC-3.0.0.zip",
+      "size": 1298492,
+      "checksum": "SHA-256:70c5b1e02670e5d1656399cd2e13c053cb60034b0996100480483290220f9a6d"
+    },
+    {
       "name": "ReflectINI",
       "version": "1.0.0",
       "author": "Michael michi.fu@quickline.ch",
@@ -1450969,6 +1451503,31 @@
       "archiveFileName": "CasioST75256-1.7.0.zip",
       "size": 1595277,
       "checksum": "SHA-256:60b38f63cba43ec4439b490afdab5d7e593d5892f7fdbc92f1cc47878b2dc022"
+    },
+    {
+      "name": "CasioST75256",
+      "version": "1.8.0",
+      "author": "GrayKazu",
+      "maintainer": "GrayKazu",
+      "license": "MIT",
+      "sentence": "Driver for the ST75256 192x63 LCD (+ icon row) of the fake Casio fx-880BTG: WraithUI 3 (status bar, Telex typing, i18n, touch, canvas, event queue), natural-display scientific calculator (CasioMath, CasioCalc), Unicode fonts and icons, QR codes, haunted FX, MJPEG and C2V video. Also builds as a plain ESP-IDF component (no Arduino core).",
+      "paragraph": "4-gray framebuffer with diff-based partial refresh, rotation, fonts, shapes, gauges, graphs, dithering, bitmaps, icon row, plus haunted FX (glitch, static, melt, ghost trails, CRT-off). Tested on ESP32-S3, SPI mode 0.",
+      "website": "https://example.invalid/casio-st75256",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tkhoi0821-svg/Casio-classwiz-880BTG-lib.git",
+      "providesIncludes": [
+        "CasioST75256.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tkhoi0821-svg/CasioST75256-1.8.0.zip",
+      "archiveFileName": "CasioST75256-1.8.0.zip",
+      "size": 1614822,
+      "checksum": "SHA-256:a24729d4c1c89ab721beff1f930b7433cf5f9ad84c0acd539f4be76aa41cd326"
     },
     {
       "name": "ESP32ServicePortal",
@@ -1467995,6 +1468554,48 @@
       "checksum": "SHA-256:2c6dc0188df2f7868350d643f646c090da38a273bf541a23dc60d17f78681095"
     },
     {
+      "name": "I2C_microSD_Expansion",
+      "version": "0.1.74",
+      "author": "syntax1269",
+      "maintainer": "syntax1269",
+      "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
+      "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.74.zip",
+      "archiveFileName": "I2C_microSD_Expansion-0.1.74.zip",
+      "size": 275279,
+      "checksum": "SHA-256:cacf9d27615886e680fac4869e4f8fe27930616d2881d0692bbc315ce67d83fa"
+    },
+    {
+      "name": "I2C_microSD_Expansion",
+      "version": "0.1.75",
+      "author": "syntax1269",
+      "maintainer": "syntax1269",
+      "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
+      "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.75.zip",
+      "archiveFileName": "I2C_microSD_Expansion-0.1.75.zip",
+      "size": 275460,
+      "checksum": "SHA-256:971bcf0a62ba1c3a167b702f760a195df3082f3a4c65e962a52a0b4bf441af4a"
+    },
+    {
       "name": "WebSerialSim",
       "version": "1.0.1",
       "author": "Davide Lupi \u003ccopida.soft@gmail.com\u003e",
@@ -1484631,6 +1485232,30 @@
       "checksum": "SHA-256:b5a749835a8451d6d04daa286af985357f15a48d197ec1647a316e665b18d210"
     },
     {
+      "name": "DS3231Health",
+      "version": "0.3.4",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DS3231 temperature, alarm flags, oscillator status and aging offset without changing the clock.",
+      "paragraph": "Inspect a read-only status snapshot and track temperature extrema on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS3231-Health.git",
+      "providesIncludes": [
+        "DS3231Health.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS3231Health-0.3.4.zip",
+      "archiveFileName": "DS3231Health-0.3.4.zip",
+      "size": 31434,
+      "checksum": "SHA-256:0bac37ac844d46657a472774ae5bddaed98131e768e0007eb9b462f761a95931"
+    },
+    {
       "name": "DS1307RamJournal",
       "version": "0.1.0",
       "author": "omerfatihozdemir3866-cyber",
@@ -1484773,6 +1485398,30 @@
       "archiveFileName": "DS1307RamJournal-0.3.3.zip",
       "size": 32787,
       "checksum": "SHA-256:654c84d7f2125df6f98c4228752e4fcd177cb8ca9f6aaa0c4a561c12b2ca2f9a"
+    },
+    {
+      "name": "DS1307RamJournal",
+      "version": "0.3.4",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Store small records in DS1307 battery-backed RAM with two alternating slots.",
+      "paragraph": "A checked 23-byte journal with generation numbers, CRC and recovery from interrupted updates. Optional AutoSync adds NTP, offline RTC recovery and drift measurement.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal",
+      "category": "Data Storage",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DS1307-RamJournal.git",
+      "providesIncludes": [
+        "DS1307RamJournal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DS1307RamJournal-0.3.4.zip",
+      "archiveFileName": "DS1307RamJournal-0.3.4.zip",
+      "size": 32596,
+      "checksum": "SHA-256:24670a7b607106baaa992c951a6705f75061ebcbdfc2312aa53fc2c8be250554"
     },
     {
       "name": "PCF8563Countdown",
@@ -1484919,6 +1485568,30 @@
       "checksum": "SHA-256:caf66f69b17e044c273f5aef15b4ae7453a63cba423b19231df540a64c9c8571"
     },
     {
+      "name": "PCF8563Countdown",
+      "version": "0.3.4",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Plan and run PCF8563 hardware countdowns using four selectable timer frequencies.",
+      "paragraph": "Calculate nominal periods, poll events and preserve alarm flags on ESP32. Optional AutoSync adds NTP, offline RTC recovery and drift measurement.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8563-Countdown.git",
+      "providesIncludes": [
+        "PCF8563Countdown.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8563Countdown-0.3.4.zip",
+      "archiveFileName": "PCF8563Countdown-0.3.4.zip",
+      "size": 31996,
+      "checksum": "SHA-256:6adabba84d09d096aac117cef85df66e2545074bc75bdce59af1e464eb6939fb"
+    },
+    {
       "name": "PCF8523Trim",
       "version": "0.1.0",
       "author": "omerfatihozdemir3866-cyber",
@@ -1485061,6 +1485734,380 @@
       "archiveFileName": "PCF8523Trim-0.3.3.zip",
       "size": 34733,
       "checksum": "SHA-256:051ae1e3d6cb0da5ac8736b300108877a28f6979dfa58d1c12bc96b4e3d0c1e3"
+    },
+    {
+      "name": "PCF8523Trim",
+      "version": "0.3.4",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Estimate a PCF8523 offset setting from measured clock drift and the current trim.",
+      "paragraph": "Compare two correction modes, predict residual error and optionally verify a register write. Optional AutoSync adds NTP, offline RTC recovery and drift measurement.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim",
+      "category": "Timing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/PCF8523-Trim.git",
+      "providesIncludes": [
+        "PCF8523Trim.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/PCF8523Trim-0.3.4.zip",
+      "archiveFileName": "PCF8523Trim-0.3.4.zip",
+      "size": 34543,
+      "checksum": "SHA-256:f559e57daf97f090b12196bfa319d07b9a8b326b13c46abc698135ca62ab6d4d"
+    },
+    {
+      "name": "AVARemote",
+      "version": "2.0.0",
+      "author": "Reefwing Software",
+      "maintainer": "Reefwing Software",
+      "sentence": "Drive a robot from the AVA BLE Remote app, with a failsafe that stops the motors if the link drops.",
+      "paragraph": "Works with the DFRobot Bluno and Romeo BLE, any Arduino with an HM-10 module, the UNO R4 WiFi, Nano 33 BLE, ESP32, Raspberry Pi Pico 2 W and Acebott ESP32 cars.",
+      "website": "https://github.com/Reefwing-Software/Reefwing-AVARemote",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Reefwing-Software/Reefwing-AVARemote.git",
+      "providesIncludes": [
+        "AVARemote.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Reefwing-Software/AVARemote-2.0.0.zip",
+      "archiveFileName": "AVARemote-2.0.0.zip",
+      "size": 19285,
+      "checksum": "SHA-256:1dbf9e20897c8ba0354eff0448da0e556e1a45bf91d359d957b0a13b66274e24"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.2.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.2.0.zip",
+      "archiveFileName": "Wirestream-1.2.0.zip",
+      "size": 76004,
+      "checksum": "SHA-256:143c3236bc61e917f5a5d9537b52c4ae6f147cadb6a1bf4363993ba38b82d886"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.3.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.3.0.zip",
+      "archiveFileName": "Wirestream-1.3.0.zip",
+      "size": 78388,
+      "checksum": "SHA-256:a37d42aad12c6e07807f492036fddf460c5818f747c029a80cf026d6a726a8ee"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.4.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.4.0.zip",
+      "archiveFileName": "Wirestream-1.4.0.zip",
+      "size": 80729,
+      "checksum": "SHA-256:5894cd9043d5584a92978f9b732aa5ed8d9a542dd6d837586793457d977c4c24"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.5.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.5.0.zip",
+      "archiveFileName": "Wirestream-1.5.0.zip",
+      "size": 83813,
+      "checksum": "SHA-256:71f4b2fd6f94919d1c786fa66d62bea98d6c2a4de3b9b40d0f2c3077cae1fa6a"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.6.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.6.0.zip",
+      "archiveFileName": "Wirestream-1.6.0.zip",
+      "size": 84040,
+      "checksum": "SHA-256:8a7b66b0b20e528f09152b3494e2eb946384a6b6f4b166a3f9345142e63aca68"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.7.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.7.0.zip",
+      "archiveFileName": "Wirestream-1.7.0.zip",
+      "size": 85591,
+      "checksum": "SHA-256:0bfec1781f3f155a7c4e1fa500ad2fd9d0aa94af061ec5abe88b47903db50176"
+    },
+    {
+      "name": "Wirestream",
+      "version": "1.8.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.8.0.zip",
+      "archiveFileName": "Wirestream-1.8.0.zip",
+      "size": 85921,
+      "checksum": "SHA-256:fb006436429159b1eeed36dc0e5a3427382daa6b8c9ddabe0b47b359e98021dd"
+    },
+    {
+      "name": "switchPad32",
+      "version": "0.1.0",
+      "author": "yuuki1998",
+      "maintainer": "yuuki1998 \u003c221832162+yuuki1998-gif@users.noreply.github.com\u003e",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "sentence": "Nintendo Switch Pro Controller, compatible pads and Joy-Cons, wireless on the ESP32-S3 through a USB Bluetooth dongle or on the original ESP32's own radio.",
+      "paragraph": "Built like DualSense32 and sharing its dongle host stack (HCI, pairing, L2CAP, SDP), so an ESP32-S3 with no Bluetooth Classic radio can still talk to a Switch pad. The session runs the Switch conversation itself: full report mode, stick and motion calibration read from the pad's flash, motion and rumble on, player lamps, HD rumble. Third-party pads that refuse part of that keep working on default calibration. Left and right Joy-Cons connect together on the ESP32-S3 with a dongle.",
+      "website": "https://github.com/yuuki1998-gif/switchPad32",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/yuuki1998-gif/switchPad32.git",
+      "providesIncludes": [
+        "switchPad32.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/yuuki1998-gif/switchPad32-0.1.0.zip",
+      "archiveFileName": "switchPad32-0.1.0.zip",
+      "size": 176813,
+      "checksum": "SHA-256:550d61e0a3c03656052d53729274677b72d869b6930db7a4b401fceefff97e13"
+    },
+    {
+      "name": "StableSignal",
+      "version": "1.0.0",
+      "author": "poyeshsoftware",
+      "maintainer": "poyeshsoftware \u003cpoyeshsoftware@gmail.com\u003e",
+      "sentence": "Debounce digital transitions and filter analog thresholds with separate rise and fall times.",
+      "paragraph": "Detect stale samples, reset pending transitions after outages and track rejected changes using a caller-provided 32-bit clock. No allocation, interrupts or blocking delays.",
+      "website": "https://github.com/poyeshsoftware/StableSignal",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/poyeshsoftware/StableSignal.git",
+      "providesIncludes": [
+        "StableSignal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/poyeshsoftware/StableSignal-1.0.0.zip",
+      "archiveFileName": "StableSignal-1.0.0.zip",
+      "size": 8458,
+      "checksum": "SHA-256:e8730acc11aef0eb8f4536e210691256a5d3ac27611b3a7e926a68ca7ce653d0"
+    },
+    {
+      "name": "StableSignal",
+      "version": "1.0.1",
+      "author": "poyeshsoftware",
+      "maintainer": "poyeshsoftware \u003cpoyeshsoftware@gmail.com\u003e",
+      "sentence": "Debounce digital transitions and filter analog thresholds with separate rise and fall times.",
+      "paragraph": "Detect stale samples, reset pending transitions after outages and track rejected changes using a caller-provided 32-bit clock. No allocation, interrupts or blocking delays.",
+      "website": "https://github.com/poyeshsoftware/StableSignal",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/poyeshsoftware/StableSignal.git",
+      "providesIncludes": [
+        "StableSignal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/poyeshsoftware/StableSignal-1.0.1.zip",
+      "archiveFileName": "StableSignal-1.0.1.zip",
+      "size": 9745,
+      "checksum": "SHA-256:af74745ccaeaff404a8790c2ca3a0eee083067d5e1d606b2ab12fc59d735b024"
+    },
+    {
+      "name": "Servostream",
+      "version": "1.0.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Small, non-blocking servo motion and sequence library.",
+      "paragraph": "Separates ServoDriver (Servo.h / PCA9685 via Wirestream with Status error checking), ServoMotion (9 bytes/servo on AVR, 1us resolution, easing, Follow sensor tracking, pause/resume), and ServoController (20ms output throttling, PROGMEM per-axis config, multi-servo sync, PROGMEM keyframes, callbacks).",
+      "website": "https://github.com/kururin-ittyan/Servostream",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Servostream.git",
+      "providesIncludes": [
+        "Servostream.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Wirestream"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Servostream-1.0.0.zip",
+      "archiveFileName": "Servostream-1.0.0.zip",
+      "size": 35717,
+      "checksum": "SHA-256:169145dcac7f67fbac957c88f66165444bcdc61aa59e831a996f632d0e46b73e"
+    },
+    {
+      "name": "RoboKit",
+      "version": "1.4.0",
+      "author": "profrobertoinfo",
+      "maintainer": "profrobertoinfo \u003cprofrobertoinfo@gmail.com\u003e",
+      "sentence": "Biblioteca para sensores LM35, LDR, DHT11, HC-SR04, LEDs, PWM, sensores IR, potenciometro, botao e motores DC no Arduino UNO.",
+      "paragraph": "Leitura de temperatura, luminosidade, umidade e distancia, alem de controle de LEDs e saida PWM na porta 3.",
+      "website": "https://github.com/profrobertoinfo/RoboKit",
+      "category": "Sensors",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/profrobertoinfo/RoboKit.git",
+      "providesIncludes": [
+        "RoboKit.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/profrobertoinfo/RoboKit-1.4.0.zip",
+      "archiveFileName": "RoboKit-1.4.0.zip",
+      "size": 21847,
+      "checksum": "SHA-256:e64db95b39ddaaa52635530b076a9fffd1884c03bd5aafd1320cbbdee67c906d"
     }
   ]
 }
