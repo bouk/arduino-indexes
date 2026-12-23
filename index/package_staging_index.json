@@ -19690,6 +19690,120 @@
           ],
           "name": "Arduino Q Boards",
           "architecture": "zephyr",
+          "version": "1.2.0-beta",
+          "category": "Arduino",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_unoq-4e8c2355.tar.zst",
+          "archiveFileName": "ArduinoCore-zephyr_unoq-4e8c2355.tar.zst",
+          "checksum": "SHA-256:801e73bd1d00f7d743ba1e89ac3c265ddb3e1813affa4f3108e29df2d4f2bb52",
+          "size": "6542311",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "Arduino UNO Q"
+            },
+            {
+              "name": "Arduino Ventuno Q"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino7"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino6"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.2"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.5"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.5.0"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [
+            {
+              "name": "Arduino_RouterBridge",
+              "version": "0.4.4"
+            },
+            {
+              "name": "Arduino_RPClite",
+              "version": "0.3.1"
+            },
+            {
+              "name": "MsgPack",
+              "version": "0.4.2"
+            },
+            {
+              "name": "DebugLog",
+              "version": "0.8.4"
+            },
+            {
+              "name": "ArxTypeTraits",
+              "version": "0.3.2"
+            },
+            {
+              "name": "ArxContainer",
+              "version": "0.7.0"
+            }
+          ],
+          "name": "Arduino Q Boards",
+          "architecture": "zephyr",
           "version": "1.2.0-alpha",
           "category": "Arduino",
           "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_unoq-ebe488e0.tar.zst",
@@ -26027,6 +26141,119 @@
           "libraryDependencies": [],
           "name": "Arduino Zephyr Boards",
           "architecture": "zephyr_main",
+          "version": "1.2.0-beta",
+          "category": "Arduino",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_main-4e8c2355.tar.zst",
+          "archiveFileName": "ArduinoCore-zephyr_main-4e8c2355.tar.zst",
+          "checksum": "SHA-256:46a8bd4855529ee9b0ce890221db28e2dfb5ceeedbd3f3c127c1da96722c8d29",
+          "size": "40262408",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "Arduino Giga R1"
+            },
+            {
+              "name": "Arduino Nano 33 BLE"
+            },
+            {
+              "name": "Arduino Nano Matter"
+            },
+            {
+              "name": "Arduino Nano RP2040 Connect"
+            },
+            {
+              "name": "Arduino Nano XL Link"
+            },
+            {
+              "name": "Arduino Nicla Sense ME"
+            },
+            {
+              "name": "Arduino Nicla Vision"
+            },
+            {
+              "name": "Arduino Opta"
+            },
+            {
+              "name": "Arduino Portenta C33"
+            },
+            {
+              "name": "Arduino Portenta H7"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino7"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino6"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.2"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.5"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.5.0"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [],
+          "name": "Arduino Zephyr Boards",
+          "architecture": "zephyr_main",
           "version": "1.2.0-alpha",
           "category": "Arduino",
           "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_main-ebe488e0.tar.zst",
@@ -27704,6 +27931,104 @@
               "packager": "arduino",
               "name": "zephyr-sketch-tool",
               "version": "0.1.0"
+            }
+          ]
+        },
+        {
+          "libraryDependencies": [],
+          "name": "Zephyr Community Boards",
+          "architecture": "zephyr_contrib",
+          "version": "1.2.0-beta",
+          "category": "Contributed",
+          "url": "https://downloads.arduino.cc/cores/zephyr/ArduinoCore-zephyr_contrib-4e8c2355.tar.zst",
+          "archiveFileName": "ArduinoCore-zephyr_contrib-4e8c2355.tar.zst",
+          "checksum": "SHA-256:1ee7f49027cdc7569da9cfbc227fb730e9d7e284f647c4fcdc3c07582d51992c",
+          "size": "18942899",
+          "help": {
+            "online": "https://www.arduino.cc/en/Reference/HomePage"
+          },
+          "boards": [
+            {
+              "name": "NXP FRDM MCXN947"
+            },
+            {
+              "name": "NXP FRDM RW612"
+            },
+            {
+              "name": "Renesas RA8D1 EK"
+            },
+            {
+              "name": "Seeed Studio XIAO nRF52840"
+            },
+            {
+              "name": "Seeed Studio XIAO nRF54L15"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "adb",
+              "version": "32.0.0"
+            },
+            {
+              "packager": "zephyr",
+              "name": "arm-zephyr-eabi",
+              "version": "1.0.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bin2uf2",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino7"
+            },
+            {
+              "packager": "arduino",
+              "name": "dfu-util",
+              "version": "0.11.0-arduino6"
+            },
+            {
+              "packager": "arduino",
+              "name": "gen-rodata-ld",
+              "version": "0.1.2"
+            },
+            {
+              "packager": "SiliconLabs",
+              "name": "openocd",
+              "version": "0.12.0-arduino1-static"
+            },
+            {
+              "packager": "arduino",
+              "name": "remoteocd",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "rp2040tools",
+              "version": "1.1.0-rc1"
+            },
+            {
+              "packager": "arduino",
+              "name": "scripting-tools",
+              "version": "0.0.7"
+            },
+            {
+              "packager": "arduino",
+              "name": "sync-zephyr-artifacts",
+              "version": "0.2.5"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-check-size",
+              "version": "0.1.1"
+            },
+            {
+              "packager": "arduino",
+              "name": "zephyr-sketch-tool",
+              "version": "0.5.0"
             }
           ]
         },
@@ -33113,6 +33438,47 @@
         },
         {
           "name": "bin2uf2",
+          "version": "0.1.1",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bin2uf2-0.1.1-aarch64-linux-gnu.tar.zst",
+              "archiveFileName": "bin2uf2-0.1.1-aarch64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:ca53043e6323b2b6e27d45be9996765afcda47148ecb82ba9c8d5c686cd10bfe",
+              "size": "1315841"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/bin2uf2-0.1.1-arm64-apple-darwin.tar.zst",
+              "archiveFileName": "bin2uf2-0.1.1-arm64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:e428e34cc363ce27bb4f5f55ce309e0a474cd155fe1b8bd2cd2454c3cfde2edd",
+              "size": "1437041"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/bin2uf2-0.1.1-i686-mingw32.tar.zst",
+              "archiveFileName": "bin2uf2-0.1.1-i686-mingw32.tar.zst",
+              "checksum": "SHA-256:0d9af38c902c20fb87822f4a8d38df5f7a0f6b7eeaec6d7aef83c5e90ddf71f7",
+              "size": "1444635"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/bin2uf2-0.1.1-x86_64-apple-darwin.tar.zst",
+              "archiveFileName": "bin2uf2-0.1.1-x86_64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:1de0fb1ab54404f0f5b7fe0d606ffa7ac2386406a76ddd2eeb0a5c68a15cb5ce",
+              "size": "1529357"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/bin2uf2-0.1.1-x86_64-linux-gnu.tar.zst",
+              "archiveFileName": "bin2uf2-0.1.1-x86_64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:c956f6756a0913b61e36a1e0cbd6dbbb5119eece2e81f5e688acb97ddc0e6cd6",
+              "size": "1433575"
+            }
+          ]
+        },
+        {
+          "name": "bin2uf2",
           "version": "0.1.0",
           "systems": [
             {
@@ -35569,6 +35935,47 @@
         },
         {
           "name": "gen-rodata-ld",
+          "version": "0.1.2",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/gen-rodata-ld-0.1.2-aarch64-linux-gnu.tar.zst",
+              "archiveFileName": "gen-rodata-ld-0.1.2-aarch64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:6b3f9da8f79b97411f0710c7ca09e98062cd1126787ba48bc2bd151f5f80887a",
+              "size": "1511290"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/gen-rodata-ld-0.1.2-arm64-apple-darwin.tar.zst",
+              "archiveFileName": "gen-rodata-ld-0.1.2-arm64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:bad524c3b8ca08f7bd60bd14906c80692456c83b1378cc3983dab19fb6e42148",
+              "size": "1616308"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/gen-rodata-ld-0.1.2-i686-mingw32.tar.zst",
+              "archiveFileName": "gen-rodata-ld-0.1.2-i686-mingw32.tar.zst",
+              "checksum": "SHA-256:f853a43c6a73edf3e1f64ff6299d233ded2a3e452557692c738abfb6a5c4524b",
+              "size": "1629991"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/gen-rodata-ld-0.1.2-x86_64-apple-darwin.tar.zst",
+              "archiveFileName": "gen-rodata-ld-0.1.2-x86_64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:9b87c653c7b179e3cc6a09aff5ff9c5a253b9755bdf2ba2974e785db7c3e2e17",
+              "size": "1726160"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/gen-rodata-ld-0.1.2-x86_64-linux-gnu.tar.zst",
+              "archiveFileName": "gen-rodata-ld-0.1.2-x86_64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:a41abfc703653498ba25475194d0b654885c151876eb0104ecb58cd7e7c1eb58",
+              "size": "1650875"
+            }
+          ]
+        },
+        {
+          "name": "gen-rodata-ld",
           "version": "0.1.1",
           "systems": [
             {
@@ -37076,6 +37483,47 @@
         },
         {
           "name": "sync-zephyr-artifacts",
+          "version": "0.2.5",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.5-aarch64-linux-gnu.tar.zst",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.5-aarch64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:7eec620a23bdf2d065026dcf1097ba120b370b11dd565af3c50a1d860aa05825",
+              "size": "4836090"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.5-arm64-apple-darwin.tar.zst",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.5-arm64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:825fe4b80cd06911a866e655806e972314ca8c6f7b4d0466e8d1f4a6420bb19d",
+              "size": "5010648"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.5-i686-mingw32.tar.zst",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.5-i686-mingw32.tar.zst",
+              "checksum": "SHA-256:7fd12da74a4eee17070d108a254dab6b02d14a5aee82b74adee99e6d21fd9b5a",
+              "size": "5258026"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.5-x86_64-apple-darwin.tar.zst",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.5-x86_64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:8d62b87e882c759ab28dc602d54af14d2d17ecbab7eafd9632fea013363e61e0",
+              "size": "5380924"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/sync-zephyr-artifacts-0.2.5-x86_64-linux-gnu.tar.zst",
+              "archiveFileName": "sync-zephyr-artifacts-0.2.5-x86_64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:a51f2b298583c74ced4a4109308cda5892f4f92e61b0591d2f9df6fa13c7db0f",
+              "size": "5357592"
+            }
+          ]
+        },
+        {
+          "name": "sync-zephyr-artifacts",
           "version": "0.2.4",
           "systems": [
             {
@@ -37398,6 +37846,47 @@
               "archiveFileName": "drivers-arduino-windows-1.6.9.zip",
               "checksum": "SHA-256:10d456ab18d164d42545255db8bef4ac9e1bf660cc89acb7a0980b5a486654ac",
               "size": "7071714"
+            }
+          ]
+        },
+        {
+          "name": "zephyr-check-size",
+          "version": "0.1.1",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/zephyr-check-size-0.1.1-aarch64-linux-gnu.tar.zst",
+              "archiveFileName": "zephyr-check-size-0.1.1-aarch64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:045b225f62a2f85da5805c597b42ddbfccf4aec167e267b0c3851ffe8c604c1a",
+              "size": "1566536"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/zephyr-check-size-0.1.1-arm64-apple-darwin.tar.zst",
+              "archiveFileName": "zephyr-check-size-0.1.1-arm64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:6de609b6914dcda7da5b020f0b563eb6ff00d9beda7b241c4b615eafeb952a2c",
+              "size": "1611283"
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/tools/zephyr-check-size-0.1.1-i686-mingw32.tar.zst",
+              "archiveFileName": "zephyr-check-size-0.1.1-i686-mingw32.tar.zst",
+              "checksum": "SHA-256:eaee418aead5f4b097fb72aea64eeebd2cdc55fc42aaa766f1c0c447eea27b87",
+              "size": "1700308"
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/zephyr-check-size-0.1.1-x86_64-apple-darwin.tar.zst",
+              "archiveFileName": "zephyr-check-size-0.1.1-x86_64-apple-darwin.tar.zst",
+              "checksum": "SHA-256:e20d7823e227aeaeb5e7bb282ce76e745bd7da02c65a07c3e4814dbac2207fc5",
+              "size": "1718393"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/zephyr-check-size-0.1.1-x86_64-linux-gnu.tar.zst",
+              "archiveFileName": "zephyr-check-size-0.1.1-x86_64-linux-gnu.tar.zst",
+              "checksum": "SHA-256:16f9ae04aceda68c095f6759aa27dcbad004a872b8c9ddbdb8a60faa5b5b0ce1",
+              "size": "1709847"
             }
           ]
         },

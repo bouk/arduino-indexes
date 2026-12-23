@@ -608913,6 +608913,30 @@
       "checksum": "SHA-256:2922e19130aba0176adfbc265188fa6bf987901cd9389e7fc439af830462ba0e"
     },
     {
+      "name": "InkplateLibrary",
+      "version": "11.2.4",
+      "author": "Soldered \u003chello@soldered.com\u003e",
+      "maintainer": "David Zovko \u003chello@soldered.com\u003e",
+      "sentence": "Inkplate boards driver library",
+      "paragraph": "Implements drawing and system functions for Inkplate series of e-paper displays",
+      "website": "https://github.com/SolderedElectronics/Inkplate-Arduino-library",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/e-radionicacom/Inkplate-6-Arduino-library.git",
+      "providesIncludes": [
+        "Inkplate.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/e-radionicacom/InkplateLibrary-11.2.4.zip",
+      "archiveFileName": "InkplateLibrary-11.2.4.zip",
+      "size": 54018316,
+      "checksum": "SHA-256:729193dcda4a3de98a9c9f3454e32a4719aac1c90c11f811d5aaed9759f60057"
+    },
+    {
       "name": "NHB_AD7794",
       "version": "1.0.0",
       "author": "Jaimy Juliano",
@@ -816048,6 +816072,30 @@
       "checksum": "SHA-256:ec8970de6635a1cacd8eb25fb137cbc6c5a2741afcb4ff158864f8cd61bfce62"
     },
     {
+      "name": "ESP32-USB-Soft-Host",
+      "version": "1.1.1",
+      "author": "tobozo \u003ctobozo@noreply.github.com\u003e",
+      "maintainer": "tobozo \u003ctobozo@noreply.github.com\u003e",
+      "sentence": "\"An Arduino wrapper to @sdima1357's usb_soft_host esp-idf example\"",
+      "paragraph": "\"ESP32-USB-Soft-Host is a pure software USB host through general IO pins. It can connect up to 4 USB-LS HID devices simultaneously.\"",
+      "website": "https://github.com/tobozo/ESP32-USB-Soft-Host",
+      "category": "Device Control",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/tobozo/ESP32-USB-Soft-Host.git",
+      "providesIncludes": [
+        "ESP32-USB-Soft-Host.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/tobozo/ESP32_USB_Soft_Host-1.1.1.zip",
+      "archiveFileName": "ESP32_USB_Soft_Host-1.1.1.zip",
+      "size": 1259001,
+      "checksum": "SHA-256:9d8e8703001450240af6cb1c0ecb9df5d8e2d5af3f533e2cf03678e0275109bd"
+    },
+    {
       "name": "LGFXMeter",
       "version": "0.1.1",
       "author": "tobozo",
@@ -840597,6 +840645,308 @@
       "archiveFileName": "Adafruit_WipperSnapper-1.0.0-beta.124.zip",
       "size": 458149,
       "checksum": "SHA-256:d46fb636085a13aeef8f75092489f54f5954daeabbe35c4460dc85dbf944a32d"
+    },
+    {
+      "name": "Adafruit WipperSnapper",
+      "version": "2.0.0-beta.1",
+      "author": "Adafruit",
+      "maintainer": "Adafruit \u003cadafruitio@adafruit.com\u003e",
+      "sentence": "Arduino application for Adafruit.io WipperSnapper",
+      "paragraph": "Arduino application for Adafruit.io WipperSnapper",
+      "website": "https://github.com/adafruit/Adafruit_Wippersnapper_Arduino",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/adafruit/Adafruit_Wippersnapper_Arduino.git",
+      "dependencies": [
+        {
+          "name": "OmronD6T - Community Fork"
+        },
+        {
+          "name": "SdFat - Adafruit Fork"
+        },
+        {
+          "name": "Adafruit NeoPixel"
+        },
+        {
+          "name": "Adafruit SPA06_003"
+        },
+        {
+          "name": "Adafruit SPIFlash"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "Adafruit DotStar"
+        },
+        {
+          "name": "Adafruit HDC302x"
+        },
+        {
+          "name": "Adafruit INA219"
+        },
+        {
+          "name": "Adafruit INA260 Library"
+        },
+        {
+          "name": "Adafruit INA237 and INA238 Library"
+        },
+        {
+          "name": "Adafruit LTR329 and LTR303"
+        },
+        {
+          "name": "Adafruit LTR390 Library"
+        },
+        {
+          "name": "Adafruit MCP3421"
+        },
+        {
+          "name": "Adafruit MLX90632 Library"
+        },
+        {
+          "name": "Adafruit NAU7802 Library"
+        },
+        {
+          "name": "Adafruit SleepyDog Library"
+        },
+        {
+          "name": "Adafruit TMP117"
+        },
+        {
+          "name": "Adafruit TinyUSB Library"
+        },
+        {
+          "name": "Adafruit AHTX0"
+        },
+        {
+          "name": "Adafruit AS5600 Library"
+        },
+        {
+          "name": "Adafruit BME280 Library"
+        },
+        {
+          "name": "Adafruit BMP280 Library"
+        },
+        {
+          "name": "Adafruit BMP3XX Library"
+        },
+        {
+          "name": "Adafruit BMP5xx Library"
+        },
+        {
+          "name": "Adafruit DPS310"
+        },
+        {
+          "name": "Adafruit DS248x"
+        },
+        {
+          "name": "Adafruit SCD30"
+        },
+        {
+          "name": "Adafruit SGP30 Sensor"
+        },
+        {
+          "name": "Adafruit SGP40 Sensor"
+        },
+        {
+          "name": "Adafruit SGP41"
+        },
+        {
+          "name": "Sensirion I2C SCD4x"
+        },
+        {
+          "name": "Sensirion I2C SEN5X"
+        },
+        {
+          "name": "Sensirion I2C SEN66"
+        },
+        {
+          "name": "arduino-sht"
+        },
+        {
+          "name": "Adafruit Si7021 Library"
+        },
+        {
+          "name": "Adafruit MQTT Library"
+        },
+        {
+          "name": "Adafruit MS8607"
+        },
+        {
+          "name": "Adafruit MCP9808 Library"
+        },
+        {
+          "name": "Adafruit MCP9600 Library"
+        },
+        {
+          "name": "Adafruit MPL115A2"
+        },
+        {
+          "name": "Adafruit MPRLS Library"
+        },
+        {
+          "name": "Adafruit TSL2591 Library"
+        },
+        {
+          "name": "Adafruit_VL53L0X"
+        },
+        {
+          "name": "Adafruit VL53L1X"
+        },
+        {
+          "name": "STM32duino VL53L4CD"
+        },
+        {
+          "name": "STM32duino VL53L4CX"
+        },
+        {
+          "name": "Adafruit_VL6180X"
+        },
+        {
+          "name": "Adafruit PM25 AQI Sensor"
+        },
+        {
+          "name": "Adafruit QMC5883P Library"
+        },
+        {
+          "name": "Adafruit VCNL4020 Library"
+        },
+        {
+          "name": "Adafruit VCNL4040"
+        },
+        {
+          "name": "Adafruit VCNL4200 Library"
+        },
+        {
+          "name": "Adafruit VEML7700 Library"
+        },
+        {
+          "name": "Adafruit LC709203F"
+        },
+        {
+          "name": "Adafruit LPS2X"
+        },
+        {
+          "name": "Adafruit LPS28"
+        },
+        {
+          "name": "Adafruit LPS35HW"
+        },
+        {
+          "name": "Adafruit seesaw Library"
+        },
+        {
+          "name": "Adafruit BME680 Library"
+        },
+        {
+          "name": "Adafruit MAX1704X"
+        },
+        {
+          "name": "Adafruit ADT7410 Library"
+        },
+        {
+          "name": "Adafruit HTS221"
+        },
+        {
+          "name": "Adafruit HTU21DF Library"
+        },
+        {
+          "name": "Adafruit HTU31D Library"
+        },
+        {
+          "name": "Adafruit PCT2075"
+        },
+        {
+          "name": "hp_BH1750"
+        },
+        {
+          "name": "ENS160 - Adafruit Fork"
+        },
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "Sensirion Core"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "StreamUtils"
+        },
+        {
+          "name": "Adafruit SHT4x Library"
+        },
+        {
+          "name": "Adafruit LED Backpack Library"
+        },
+        {
+          "name": "Adafruit LiquidCrystal"
+        },
+        {
+          "name": "Adafruit uBlox"
+        },
+        {
+          "name": "Adafruit SH110X"
+        },
+        {
+          "name": "Adafruit SSD1306"
+        },
+        {
+          "name": "Adafruit EPD"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "GFX Library for Arduino"
+        },
+        {
+          "name": "Adafruit AW9523"
+        },
+        {
+          "name": "Adafruit MCP23017 Arduino Library"
+        },
+        {
+          "name": "Adafruit TCA8418"
+        },
+        {
+          "name": "Adafruit ADS1X15"
+        },
+        {
+          "name": "Adafruit PCF8574"
+        },
+        {
+          "name": "Adafruit APDS9999"
+        },
+        {
+          "name": "Adafruit AS7331 Library"
+        },
+        {
+          "name": "Adafruit STCC4"
+        },
+        {
+          "name": "Adafruit VCNL4030"
+        },
+        {
+          "name": "Adafruit MAX44009"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/adafruit/Adafruit_WipperSnapper-2.0.0-beta.1.zip",
+      "archiveFileName": "Adafruit_WipperSnapper-2.0.0-beta.1.zip",
+      "size": 8677479,
+      "checksum": "SHA-256:36d05844ab5ac8bae5847803504ed18c1f59bb34e124fb4a5758d30798745ea3"
     },
     {
       "name": "Goldfish4Tech",
@@ -916946,6 +917296,244 @@
       "checksum": "SHA-256:0e05a4bc3e01d4e19ae6d5efaaafc89d251608b0fd652ff4ba2474fc4b75a47e"
     },
     {
+      "name": "Simple-SolarTracker-Arduino",
+      "version": "0.7.3",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Helioduino: Simple automation controller for solar tracking systems.",
+      "paragraph": "Allows one to set up a system of panels, servos, LDRs, relays, and other objects useful in controlling both single and dual axis sun tracking solar panel systems, and provides data monitoring \u0026 collection abilities while operating panel axis servos and/or linear actuators across the day as the sun moves to maintain optimal panel alignment. Works with a large variety of widely-available aquarium/hobbyist equipment, including popular GPS, RTC, EEPROM, SD card, WiFi, and other modules compatible with Arduino. Can be setup to calculate sun position accurately as possible or to auto-balance two opposing photoresistors per panel axis. With the right setup Helioduino can automatically do things like: drive large panels with multiple in-step linear actuators, engaging axis brakes to prevent large panels from moving/taking strain off motors that can then disengage, spray/wipe panels on routine to keep panels clean, deploy panels at sunrise and retract at sunset or when its too windy out, remind when to realign panels, or even provide panel heating during cold temperatures or when ice is detected.",
+      "website": "https://github.com/NachtRaveVL/Simple-SolarTracker-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-SolarTracker-Arduino.git",
+      "providesIncludes": [
+        "Helioduino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_SolarTracker_Arduino-0.7.3.zip",
+      "archiveFileName": "Simple_SolarTracker_Arduino-0.7.3.zip",
+      "size": 1224420,
+      "checksum": "SHA-256:b9652e462d06359bbd213bd85e9b1c58d72467d444ffc563669598a0585cb764"
+    },
+    {
+      "name": "Simple-SolarTracker-Arduino",
+      "version": "0.7.4",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Helioduino: Simple automation controller for solar tracking systems.",
+      "paragraph": "Allows one to set up a system of panels, servos, LDRs, relays, and other objects useful in controlling both single and dual axis sun tracking solar panel systems, and provides data monitoring \u0026 collection abilities while operating panel axis servos and/or linear actuators across the day as the sun moves to maintain optimal panel alignment. Works with a large variety of widely-available aquarium/hobbyist equipment, including popular GPS, RTC, EEPROM, SD card, WiFi, and other modules compatible with Arduino. Can be setup to calculate sun position accurately as possible or to auto-balance two opposing photoresistors per panel axis. With the right setup Helioduino can automatically do things like: drive large panels with multiple in-step linear actuators, engaging axis brakes to prevent large panels from moving/taking strain off motors that can then disengage, spray/wipe panels on routine to keep panels clean, deploy panels at sunrise and retract at sunset or when its too windy out, remind when to realign panels, or even provide panel heating during cold temperatures or when ice is detected.",
+      "website": "https://github.com/NachtRaveVL/Simple-SolarTracker-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-SolarTracker-Arduino.git",
+      "providesIncludes": [
+        "Helioduino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_SolarTracker_Arduino-0.7.4.zip",
+      "archiveFileName": "Simple_SolarTracker_Arduino-0.7.4.zip",
+      "size": 1228530,
+      "checksum": "SHA-256:70e1129d5bd1f0807d02cbf89d68cc4c53dbeff9b97ed10f6c4e0fbde20ab82f"
+    },
+    {
       "name": "Simple-Hydroponics-Arduino",
       "version": "0.2.0",
       "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
@@ -917591,6 +918179,250 @@
       "archiveFileName": "Simple_Hydroponics_Arduino-0.7.2.zip",
       "size": 15180885,
       "checksum": "SHA-256:7984d2eba322668cbb60b0072caed48e2ab5cb7a0d6e696f93e5edc2a1697794"
+    },
+    {
+      "name": "Simple-Hydroponics-Arduino",
+      "version": "0.7.3",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Hydruino: Simple automation controller for hydroponic grow systems.",
+      "paragraph": "Allows one to set up a system of reservoirs, pumps, probes, relays, and other objects useful in automating the daily lighting, feed dosing, watering, and data monitoring \u0026 collection processes involved in hydroponically grown fruits, vegetables, teas, herbs, and salves. Works with a large variety of widely-available aquarium/hobbyist equipment, including popular GPS, RTC, EEPROM, SD card, WiFi, and other modules compatible with Arduino. Contains a large library of crop data to select from that will automatically aim the system for the best growing parameters during the various growth phases for the system configured, along with fully customizable weekly feed/additive amounts and daily feeding/lighting scheduling. With the right setup Hydruino can automatically do things like: enable grow lights for the needed period each day (potentially only turning on to augment daily sunlight hours), drive water pumps and auto-dosers during feedings, spray leafy plants in the morning before lights/sunrise, heat cold water to a specific temp for tropical plants, use CO2 sensors to manage air circulation fans to maintain optimal grow tent parameters, remind when to prune plants, or even use soil moisture sensing to dynamically determine watering schedule.",
+      "website": "https://github.com/NachtRaveVL/Simple-Hydroponics-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-Hydroponics-Arduino.git",
+      "providesIncludes": [
+        "Hydruino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DallasTemperature"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_Hydroponics_Arduino-0.7.3.zip",
+      "archiveFileName": "Simple_Hydroponics_Arduino-0.7.3.zip",
+      "size": 15182218,
+      "checksum": "SHA-256:8718f18a3c8d17bf13726e232379940357dfaab707083e13a415f674192d284a"
+    },
+    {
+      "name": "Simple-Hydroponics-Arduino",
+      "version": "0.7.4",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Hydruino: Simple automation controller for hydroponic grow systems.",
+      "paragraph": "Allows one to set up a system of reservoirs, pumps, probes, relays, and other objects useful in automating the daily lighting, feed dosing, watering, and data monitoring \u0026 collection processes involved in hydroponically grown fruits, vegetables, teas, herbs, and salves. Works with a large variety of widely-available aquarium/hobbyist equipment, including popular GPS, RTC, EEPROM, SD card, WiFi, and other modules compatible with Arduino. Contains a large library of crop data to select from that will automatically aim the system for the best growing parameters during the various growth phases for the system configured, along with fully customizable weekly feed/additive amounts and daily feeding/lighting scheduling. With the right setup Hydruino can automatically do things like: enable grow lights for the needed period each day (potentially only turning on to augment daily sunlight hours), drive water pumps and auto-dosers during feedings, spray leafy plants in the morning before lights/sunrise, heat cold water to a specific temp for tropical plants, use CO2 sensors to manage air circulation fans to maintain optimal grow tent parameters, remind when to prune plants, or even use soil moisture sensing to dynamically determine watering schedule.",
+      "website": "https://github.com/NachtRaveVL/Simple-Hydroponics-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-Hydroponics-Arduino.git",
+      "providesIncludes": [
+        "Hydruino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DallasTemperature"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_Hydroponics_Arduino-0.7.4.zip",
+      "archiveFileName": "Simple_Hydroponics_Arduino-0.7.4.zip",
+      "size": 15186528,
+      "checksum": "SHA-256:e6cb21d5463f0bfff2c154024c4f68b3cd2467341e9456f0312862586bd3eefe"
     },
     {
       "name": "mqtt5nano",
@@ -1031936,6 +1032768,30 @@
       "checksum": "SHA-256:fc2fec7934eba69afc9e442a2c5c63e217b84843e800872b9926d77971ce9604"
     },
     {
+      "name": "ghostl",
+      "version": "2.0.0",
+      "author": "Dirk Kaar \u003cdok@dok-net.net\u003e",
+      "maintainer": "Dirk Kaar \u003cdok@dok-net.net\u003e",
+      "sentence": "Lightweight lock-free C++ template utilities for ESP32.",
+      "paragraph": "Provides single-producer/single-consumer circular queues and lightweight synchronization primitives using standard C++17 atomics on ESP32 microcontrollers.",
+      "website": "https://github.com",
+      "category": "Data Processing",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/dok-net/ghostl.git",
+      "providesIncludes": [
+        "circular_queue.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/dok-net/ghostl-2.0.0.zip",
+      "archiveFileName": "ghostl-2.0.0.zip",
+      "size": 53896,
+      "checksum": "SHA-256:db5a3d09ef25e4843b94d422a38c0cc8ad6e92158bc8518c4169d8261b8efb0f"
+    },
+    {
       "name": "EZ_USB_MIDI_HOST",
       "version": "1.0.0",
       "author": "rppicomidi",
@@ -1127879,6 +1128735,30 @@
       "checksum": "SHA-256:a852847f46afc45bbea281ed0472401ee6d5bd45f92af64935e1c85977a7ca6f"
     },
     {
+      "name": "Terminal",
+      "version": "1.0.15",
+      "author": "John J. Gavel \u003cjohn.gavel@gmail.com\u003e",
+      "maintainer": "John J. Gavel \u003cjohn.gavel@gmail.com\u003e",
+      "sentence": "Terminal for Serial Ports, Telnet, and other Streams.",
+      "paragraph": "Processing, Parsing, Executing, and Output Control for Terminals. Provides the ability to easily add commands to Terminals, Execute commands, and Parse and Tokenize the Input. Handles backspace and up/down arrows from history.",
+      "website": "https://github.com/johngavel/Terminal",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/johngavel/Terminal.git",
+      "providesIncludes": [
+        "Terminal.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/johngavel/Terminal-1.0.15.zip",
+      "archiveFileName": "Terminal-1.0.15.zip",
+      "size": 46412,
+      "checksum": "SHA-256:aa183b230da729639c15fc95bbe092ae7ee4dce252a35def28df8994488a581e"
+    },
+    {
       "name": "MT-arduino-momentary-button",
       "version": "1.0.0",
       "author": "Morgritech",
@@ -1199030,6 +1199910,30 @@
       "checksum": "SHA-256:55a96bce080ef672dd8333e3f8c62010a2f91ea4860a359964697bf9a09b44c6"
     },
     {
+      "name": "MCP23008-I2C",
+      "version": "1.2.2",
+      "author": "Frank Häfele \u003cmail@frankhaefele.de\u003e",
+      "maintainer": "Frank Häfele \u003cmail@frankhaefele.de\u003e",
+      "sentence": "Arduino Library for MCP23008, a 8-port GPIO expander",
+      "paragraph": "The communication is realized via I2C-bus.",
+      "website": "https://github.com/hasenradball/MCP23008-I2C",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/hasenradball/MCP23008-I2C.git",
+      "providesIncludes": [
+        "MCP23008-I2C.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/hasenradball/MCP23008_I2C-1.2.2.zip",
+      "archiveFileName": "MCP23008_I2C-1.2.2.zip",
+      "size": 967862,
+      "checksum": "SHA-256:9397a1b9779a7700e14814a81bf5ceb84057e418934918e69f2fe7403f4f1bea"
+    },
+    {
       "name": "ModbusSlaveLogic",
       "version": "1.0.0",
       "author": "C. M. Bulliner",
@@ -1202108,6 +1203012,27 @@
       "checksum": "SHA-256:5e634b597dbf9513e80e254d45d1e5b2f674b4820c2475f5dae3d9414f9fc70b"
     },
     {
+      "name": "PDLS_Common",
+      "version": "10.1.3",
+      "author": "Rei Vilo",
+      "maintainer": "Rei Vilo",
+      "sentence": "Shared libraries including constants and utilities",
+      "paragraph": "Required by drivers and PDLS_Basic libraries",
+      "website": "https://docs.pervasivedisplays.com/knowledge/",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/rei-vilo/PDLS_Common.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/rei-vilo/PDLS_Common-10.1.3.zip",
+      "archiveFileName": "PDLS_Common-10.1.3.zip",
+      "size": 57180,
+      "checksum": "SHA-256:19f81c20e8e58b5f767ac5886ef873d9accdbe0c6cc3303824b95bd654aee858"
+    },
+    {
       "name": "PDLS_Basic",
       "version": "9.0.2",
       "author": "Rei Vilo for Pervasive Displays",
@@ -1203102,6 +1204027,54 @@
       "archiveFileName": "PDLS_Basic-10.1.2.zip",
       "size": 821343,
       "checksum": "SHA-256:d9b82af2647289aac54522898d0f45860c5290164920fe3d480ee66ea42ead8d"
+    },
+    {
+      "name": "PDLS_Basic",
+      "version": "10.1.3",
+      "author": "Rei Vilo",
+      "maintainer": "Rei Vilo",
+      "sentence": "Library for Pervasive Displays iTC screens, extension boards and development kits",
+      "paragraph": "Graphics and text primitives, normal and fast update",
+      "website": "https://docs.pervasivedisplays.com/knowledge/",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/rei-vilo/PDLS_Basic.git",
+      "dependencies": [
+        {
+          "name": "PDLS_Common",
+          "version": "\u003e=10.1.1"
+        },
+        {
+          "name": "Pervasive_Wide_Large"
+        },
+        {
+          "name": "Pervasive_Wide_Medium"
+        },
+        {
+          "name": "Pervasive_Wide_Small"
+        },
+        {
+          "name": "Pervasive_BWRY_Large"
+        },
+        {
+          "name": "Pervasive_BWRY_Medium"
+        },
+        {
+          "name": "Pervasive_BWRY_Small"
+        },
+        {
+          "name": "Pervasive_Touch_Small"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/rei-vilo/PDLS_Basic-10.1.3.zip",
+      "archiveFileName": "PDLS_Basic-10.1.3.zip",
+      "size": 821344,
+      "checksum": "SHA-256:69ab87d04b4efefc7b7025c8a1525f9140ed8d922e281a8096478b391ecd3ee4"
     },
     {
       "name": "Pervasive_Wide_Medium",
@@ -1219075,6 +1220048,47 @@
       "checksum": "SHA-256:d1e7812f31d752a80193e56c3df055834f99dd4fdd5989c051ff86b5ea6244cb"
     },
     {
+      "name": "KepecsWheel",
+      "version": "1.0.9",
+      "author": "Matt Gaidica \u003cgaidica@wustl.edu\u003e",
+      "maintainer": "Matt Gaidica \u003cgaidica@wustl.edu\u003e",
+      "sentence": "A library for monitoring mouse wheel rotations with data logging capabilities.",
+      "paragraph": "This ESP32-based library provides functions to interface with and monitor a behavioral wheel setup, logging rotation data to an SD card for neuroscience experiments.",
+      "website": "https://github.com/Neurotech-Hub/KepecsWheel",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Neurotech-Hub/KepecsWheel.git",
+      "providesIncludes": [
+        "KepecsWheel.h"
+      ],
+      "dependencies": [
+        {
+          "name": "SD"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "Adafruit MAX1704X Library"
+        },
+        {
+          "name": "Adafruit NeoPixel"
+        },
+        {
+          "name": "Preferences"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Neurotech-Hub/KepecsWheel-1.0.9.zip",
+      "archiveFileName": "KepecsWheel-1.0.9.zip",
+      "size": 18304,
+      "checksum": "SHA-256:6e0c588c704f25dfe228983841bcbf5956ef552d39416c5d4c65a20265d6654d"
+    },
+    {
       "name": "AD5259",
       "version": "1.0.0",
       "author": "thebestia90",
@@ -1232379,6 +1233393,46 @@
       "archiveFileName": "MiniIot-3.0.0.zip",
       "size": 51956,
       "checksum": "SHA-256:88d6b83370b019e36e836d3495191be90501d206a53db0de5f6d220a3a851f8d"
+    },
+    {
+      "name": "MiniIot",
+      "version": "3.0.1",
+      "author": "天才小坑Bee",
+      "maintainer": "admin@dgwht.com",
+      "sentence": "将 ESP8266、ESP32、STM32 设备连接到 www.miniiot.top 物联网平台。",
+      "paragraph": "网络(WiFi/W5500)与传输(MQTT/AT)均可插拔替换，统一配置，兼容裸机与 FreeRTOS。依赖 ArduinoJson 7 与 PubSubClient。",
+      "website": "https://github.com/miniiot/miniiot-arduino.git",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/miniiot/miniiot-arduino.git",
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "PubSubClient"
+        },
+        {
+          "name": "Ethernet"
+        },
+        {
+          "name": "EthernetWebServer"
+        },
+        {
+          "name": "STM32duino FreeRTOS"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/miniiot/MiniIot-3.0.1.zip",
+      "archiveFileName": "MiniIot-3.0.1.zip",
+      "size": 52994,
+      "checksum": "SHA-256:12a906953afadbdca722538eb8e18537e303da26ce4d4287e27b1b1c1b071a6e"
     },
     {
       "name": "ESP32_ppm",
@@ -1299776,6 +1300830,54 @@
       "checksum": "SHA-256:4962441b3db9d50ae091452b86b577a581aeeee2c15a372df61a97450d526fa4"
     },
     {
+      "name": "HLK-LD245X",
+      "version": "1.0.0",
+      "author": "Miłosz Linkiewicz \u003cmilosz.lin@gmail.com\u003e",
+      "maintainer": "Miłosz Linkiewicz \u003cmilosz.lin@gmail.com\u003e",
+      "sentence": "Track motion, vehicle speed and presence with Hi-Link HLK-LD2450, HLK-LD2451 and HLK-LD2420 UART radars.",
+      "paragraph": "Read LD2450 positions and configure detection zones, monitor LD2451 vehicle speed and direction, or read LD2420 presence, range and 16 gate energies (experimental). Includes examples for Arduino Mega, ESP32, ESP8266 and Raspberry Pi Pico boards.",
+      "website": "https://github.com/Fiooodooor/HLK-LD245X",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Fiooodooor/HLK-LD245X.git",
+      "providesIncludes": [
+        "HLK-LD245X.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Fiooodooor/HLK_LD245X-1.0.0.zip",
+      "archiveFileName": "HLK_LD245X-1.0.0.zip",
+      "size": 414427,
+      "checksum": "SHA-256:b7153de6fdd17157bb931bee1c6023f30fa08c746b7e85636349ba43ce86cfb0"
+    },
+    {
+      "name": "HLK-LD245X",
+      "version": "1.0.1",
+      "author": "Miłosz Linkiewicz \u003cmilosz.lin@gmail.com\u003e",
+      "maintainer": "Miłosz Linkiewicz \u003cmilosz.lin@gmail.com\u003e",
+      "sentence": "Track motion, vehicle speed and presence with Hi-Link HLK-LD2450, HLK-LD2451 and HLK-LD2420 UART radars.",
+      "paragraph": "Read LD2450 positions and configure detection zones, monitor LD2451 vehicle speed and direction, or read LD2420 presence, range and 16 gate energies (experimental). Includes examples for Arduino Mega, ESP32, ESP8266 and Raspberry Pi Pico boards.",
+      "website": "https://github.com/Fiooodooor/HLK-LD245X",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Fiooodooor/HLK-LD245X.git",
+      "providesIncludes": [
+        "HLK-LD245X.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Fiooodooor/HLK_LD245X-1.0.1.zip",
+      "archiveFileName": "HLK_LD245X-1.0.1.zip",
+      "size": 422979,
+      "checksum": "SHA-256:e9537afa1cfd2bb1ab01432e08c0e685ad74065c36a141d7566e094fa3b56d2c"
+    },
+    {
       "name": "SIM7600Module",
       "version": "1.0.0",
       "author": "Maximiliano Ramirez \u003cmaximiliano.ramirezbravo@gmail.com\u003e",
@@ -1354446,6 +1355548,69 @@
       "checksum": "SHA-256:7b1964dcedf52c43196af4c95e7eb93dcae4fcee2897165669764f20dc7a04a7"
     },
     {
+      "name": "ESPNowProtocol",
+      "version": "1.3.0",
+      "author": "Fabio Souza",
+      "maintainer": "Fabio Souza",
+      "sentence": "Reliable ESP-NOW communication protocol with ACK and retry",
+      "paragraph": "Library to simplify ESP-NOW communication with reliability features like ACK, retry and telemetry.",
+      "website": "https://github.com/FBSeletronica/ESPNowProtocol",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/FBSeletronica/ESPNowProtocol.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/FBSeletronica/ESPNowProtocol-1.3.0.zip",
+      "archiveFileName": "ESPNowProtocol-1.3.0.zip",
+      "size": 25500,
+      "checksum": "SHA-256:4d5952d224e52e05aa3a088fcd63babc2cb9cd7f1832e9cd24833129241d841f"
+    },
+    {
+      "name": "ESPNowProtocol",
+      "version": "1.4.0",
+      "author": "Fabio Souza",
+      "maintainer": "Fabio Souza",
+      "sentence": "Reliable ESP-NOW communication protocol with ACK and retry",
+      "paragraph": "Library to simplify ESP-NOW communication with reliability features like ACK, retry and telemetry.",
+      "website": "https://github.com/FBSeletronica/ESPNowProtocol",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/FBSeletronica/ESPNowProtocol.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/FBSeletronica/ESPNowProtocol-1.4.0.zip",
+      "archiveFileName": "ESPNowProtocol-1.4.0.zip",
+      "size": 39689,
+      "checksum": "SHA-256:95c7256b955e86b80101d257ab8adfc1dd0d8b3eb978536b4dfb23c3a6e228b3"
+    },
+    {
+      "name": "ESPNowProtocol",
+      "version": "1.5.0",
+      "author": "Fabio Souza",
+      "maintainer": "Fabio Souza",
+      "sentence": "Reliable ESP-NOW communication protocol with ACK and retry",
+      "paragraph": "Library to simplify ESP-NOW communication with reliability features like ACK, retry and telemetry.",
+      "website": "https://github.com/FBSeletronica/ESPNowProtocol",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/FBSeletronica/ESPNowProtocol.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/FBSeletronica/ESPNowProtocol-1.5.0.zip",
+      "archiveFileName": "ESPNowProtocol-1.5.0.zip",
+      "size": 44623,
+      "checksum": "SHA-256:e02b64bcec16a137f7be45315bf5e4bc1acb634f97863dd5b94819bc99f5477b"
+    },
+    {
       "name": "NeuNVS",
       "version": "1.0.0",
       "author": "UlyWae @neu",
@@ -1358715,6 +1359880,56 @@
       "archiveFileName": "GPStar_Audio_Serial-1.0.6.zip",
       "size": 7267163,
       "checksum": "SHA-256:5ee6bbc82145e3899cb0081b0ed42e2d0ddc6cd91ba932ce642c6b2f1366aabf"
+    },
+    {
+      "name": "GPStar Audio Serial",
+      "version": "1.0.7",
+      "author": "GPStar Technologies",
+      "maintainer": "GPStar Technologies \u003ccontact@gpstartechnologies.com\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "Control your GPStar Audio boards with serial communication commands.",
+      "paragraph": "A serial communication control library for the GPStar Audio, GPStar Audio II and GPStar Audio XL series of audio boards from GPStar Technologies.",
+      "website": "https://github.com/GPStarTechnologies/GPStarAudio-Serial",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/GPStarTechnologies/GPStar-Audio-Serial.git",
+      "providesIncludes": [
+        "GPStarAudio.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/GPStarTechnologies/GPStar_Audio_Serial-1.0.7.zip",
+      "archiveFileName": "GPStar_Audio_Serial-1.0.7.zip",
+      "size": 7267654,
+      "checksum": "SHA-256:e0961485e554c9f910e7a55b81187a0ce7fe87be639423bb272764dbececd96c"
+    },
+    {
+      "name": "GPStar Audio Serial",
+      "version": "1.0.8",
+      "author": "GPStar Technologies",
+      "maintainer": "GPStar Technologies \u003ccontact@gpstartechnologies.com\u003e",
+      "license": "GPL-3.0-or-later",
+      "sentence": "Control your GPStar Audio boards with serial communication commands.",
+      "paragraph": "A serial communication control library for the GPStar Audio, GPStar Audio II and GPStar Audio XL series of audio boards from GPStar Technologies.",
+      "website": "https://github.com/GPStarTechnologies/GPStarAudio-Serial",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/GPStarTechnologies/GPStar-Audio-Serial.git",
+      "providesIncludes": [
+        "GPStarAudio.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/GPStarTechnologies/GPStar_Audio_Serial-1.0.8.zip",
+      "archiveFileName": "GPStar_Audio_Serial-1.0.8.zip",
+      "size": 7267767,
+      "checksum": "SHA-256:d131bfc37af04142e571cd88d92c224accff432d703e97c66e0473c356d3426a"
     },
     {
       "name": "Mete Hoca Qwilino",
@@ -1370075,6 +1371290,37 @@
       "archiveFileName": "AutoconnectoSDK-1.8.13.zip",
       "size": 281831,
       "checksum": "SHA-256:1a15e1f30d8a85bc918cd183250ea9d7a1fc101bf7a434b39d583db96a71b5b1"
+    },
+    {
+      "name": "AutoconnectoSDK",
+      "version": "1.8.14",
+      "author": "Autoconnecto",
+      "maintainer": "Autoconnecto \u003chttps://github.com/autoconnecto/autoconnecto-sdk/issues\u003e",
+      "license": "MIT",
+      "sentence": "ESP32 MQTT and HTTPS IoT client for Autoconnecto - telemetry, attributes, RPC, OTA.",
+      "paragraph": "Connect an ESP32 to the Autoconnecto IoT platform (India) over MQTTS and MQTT-over-WSS: telemetry, shared and client attributes, RPC, and OTA. Tested on ESP32. Requires ArduinoJson.",
+      "website": "https://github.com/autoconnecto/autoconnecto-sdk",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/autoconnecto/autoconnecto-sdk.git",
+      "providesIncludes": [
+        "AutoconnectoSDK.h",
+        "OtaUpdate.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/autoconnecto/AutoconnectoSDK-1.8.14.zip",
+      "archiveFileName": "AutoconnectoSDK-1.8.14.zip",
+      "size": 282540,
+      "checksum": "SHA-256:9f74b184f0171f991d7a4e3ccb8f32d2de448bfac096bb0aaf2fda34fee08e3b"
     },
     {
       "name": "SPIKeyPad",
@@ -1421316,6 +1422562,244 @@
       "checksum": "SHA-256:91a43aa96815b28a087ccc3424d26da4067b9dbc3b6c9f2aa890746924ab6c46"
     },
     {
+      "name": "Simple-AstroTracker-Arduino",
+      "version": "0.7.3",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Astruino: Simple automation controller for DIY astronomical tracking systems.",
+      "paragraph": "Controls hobbyist telescope mounts, covers, cameras, heaters, coolers, fans, sensors, logging, publishing, and night scheduling with offline-first celestial tracking and a built-in target catalog.",
+      "website": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino.git",
+      "providesIncludes": [
+        "Astruino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_AstroTracker_Arduino-0.7.3.zip",
+      "archiveFileName": "Simple_AstroTracker_Arduino-0.7.3.zip",
+      "size": 399757,
+      "checksum": "SHA-256:fddd704077aa8e28a8618c6e9e8221e162f5739a77a0e348d5814f60e0792663"
+    },
+    {
+      "name": "Simple-AstroTracker-Arduino",
+      "version": "0.7.4",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Astruino: Simple automation controller for DIY astronomical tracking systems.",
+      "paragraph": "Controls hobbyist telescope mounts, covers, cameras, heaters, coolers, fans, sensors, logging, publishing, and night scheduling with offline-first celestial tracking and a built-in target catalog.",
+      "website": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-AstroTracker-Arduino.git",
+      "providesIncludes": [
+        "Astruino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_AstroTracker_Arduino-0.7.4.zip",
+      "archiveFileName": "Simple_AstroTracker_Arduino-0.7.4.zip",
+      "size": 406465,
+      "checksum": "SHA-256:1cffa26a052e24a283e877e2a5bc7eeb694f0111c67cf799ecc54f8462d2c595"
+    },
+    {
       "name": "Simple-Homestead-Arduino",
       "version": "0.7.1",
       "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
@@ -1421468,6 +1422952,244 @@
       "archiveFileName": "Simple_Homestead_Arduino-0.7.2.zip",
       "size": 357236,
       "checksum": "SHA-256:b966ea680ec9de39371b0654f7c748974a31b1119928dd329790fca2fbdd8b16"
+    },
+    {
+      "name": "Simple-Homestead-Arduino",
+      "version": "0.7.3",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Terraduino: Simple automation controller for homestead resource and environmental systems using Arduino-compatible microcontrollers.",
+      "paragraph": "Provides reusable objects and control logic for rainwater harvesting, cisterns, wells, pumps, valves, water routing, thermal storage, circulation, weather and environmental sensing, scheduling, logging, data publishing, persistence, and optional remote sensor integration. Terraduino is designed to operate locally without an internet connection or cloud service. Networking and external transports can be added when required.",
+      "website": "https://github.com/NachtRaveVL/Simple-Homestead-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-Homestead-Arduino.git",
+      "providesIncludes": [
+        "Terraduino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_Homestead_Arduino-0.7.3.zip",
+      "archiveFileName": "Simple_Homestead_Arduino-0.7.3.zip",
+      "size": 358396,
+      "checksum": "SHA-256:b758291675c7b348940c2fd5efaceba437c29a3061fd9e970d52db86e9372ce6"
+    },
+    {
+      "name": "Simple-Homestead-Arduino",
+      "version": "0.7.4",
+      "author": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "maintainer": "NachtRaveVL \u003cnachtravevl@gmail.com\u003e",
+      "sentence": "Terraduino: Simple automation controller for homestead resource and environmental systems using Arduino-compatible microcontrollers.",
+      "paragraph": "Provides reusable objects and control logic for rainwater harvesting, cisterns, wells, pumps, valves, water routing, thermal storage, circulation, weather and environmental sensing, scheduling, logging, data publishing, persistence, and optional remote sensor integration. Terraduino is designed to operate locally without an internet connection or cloud service. Networking and external transports can be added when required.",
+      "website": "https://github.com/NachtRaveVL/Simple-Homestead-Arduino",
+      "category": "Other",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/NachtRaveVL/Simple-Homestead-Arduino.git",
+      "providesIncludes": [
+        "Terraduino.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BusIO"
+        },
+        {
+          "name": "Adafruit FT6206 Library"
+        },
+        {
+          "name": "Adafruit GFX Library"
+        },
+        {
+          "name": "Adafruit GPS Library"
+        },
+        {
+          "name": "Adafruit ILI9341"
+        },
+        {
+          "name": "Adafruit ST7735 and ST7789 Library"
+        },
+        {
+          "name": "Adafruit TouchScreen"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        },
+        {
+          "name": "ArduinoJson"
+        },
+        {
+          "name": "ArxContainer"
+        },
+        {
+          "name": "ArxSmartPtr"
+        },
+        {
+          "name": "DHT sensor library"
+        },
+        {
+          "name": "I2C_EEPROM"
+        },
+        {
+          "name": "IoAbstraction"
+        },
+        {
+          "name": "LiquidCrystalIO"
+        },
+        {
+          "name": "MQTT"
+        },
+        {
+          "name": "OneWire"
+        },
+        {
+          "name": "RTClib"
+        },
+        {
+          "name": "SimpleCollections"
+        },
+        {
+          "name": "SD"
+        },
+        {
+          "name": "SolarCalculator"
+        },
+        {
+          "name": "TaskManagerIO"
+        },
+        {
+          "name": "tcUnicodeHelper"
+        },
+        {
+          "name": "tcMenu"
+        },
+        {
+          "name": "TFT_eSPI"
+        },
+        {
+          "name": "Time"
+        },
+        {
+          "name": "U8g2"
+        },
+        {
+          "name": "WiFiEspAT"
+        },
+        {
+          "name": "WiFiNINA_Generic"
+        },
+        {
+          "name": "WiFi101"
+        },
+        {
+          "name": "XPT2046_Touchscreen"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/NachtRaveVL/Simple_Homestead_Arduino-0.7.4.zip",
+      "archiveFileName": "Simple_Homestead_Arduino-0.7.4.zip",
+      "size": 362677,
+      "checksum": "SHA-256:b614ed5caeae3ac989b907ec66f6a6f4e58c5c91dffe7c943b1484becbdc8c8a"
     },
     {
       "name": "eva-boxy",
@@ -1442984,6 +1444706,35 @@
       "checksum": "SHA-256:ecd0a4cbf09d35b4a65ced9b65152a30eec4a3b3994fec1242d06ca5c51408a2"
     },
     {
+      "name": "ESP32-ICND2153-Panel",
+      "version": "0.3.2",
+      "author": "n0cturnality",
+      "maintainer": "n0cturnality",
+      "sentence": "ESP32 DMA driver for HUB75-style LED panels with ChipOne ICND2153 PWM driver chips.",
+      "paragraph": "Flicker-free, tear-free refresh in hardware (I2S DMA), chaining, steady dim colours with brightness by LED current, Adafruit GFX drawing, colour mapping that matches ESP32-HUB75-MatrixPanel-DMA, and an API close to that library's so existing sketches port with few changes. Tested on 96x48 1/24-scan P2.5 panels (one, and three chained) with a classic ESP32.",
+      "website": "https://github.com/n0cturnality/ESP32-ICND2153-Panel",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/n0cturnality/ESP32-ICND2153-Panel.git",
+      "providesIncludes": [
+        "ICND2153PanelDMA.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit GFX Library"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/n0cturnality/ESP32_ICND2153_Panel-0.3.2.zip",
+      "archiveFileName": "ESP32_ICND2153_Panel-0.3.2.zip",
+      "size": 46159,
+      "checksum": "SHA-256:dfe22cbac67c926198a27020d09e4a25044417e3ad045d27ab2a9c17e075a488"
+    },
+    {
       "name": "MoleGraphManual",
       "version": "4.4.0",
       "author": "e-Mole",
@@ -1448249,6 +1450000,60 @@
       "archiveFileName": "CodonTraceSwarm-0.12.11.zip",
       "size": 381762,
       "checksum": "SHA-256:7edcc9e01084c1993e850e6452a5466093cdca39f236dc94065e3a8553faec1e"
+    },
+    {
+      "name": "CodonTraceSwarm",
+      "version": "0.13.0",
+      "author": "Parvaz Jamei",
+      "maintainer": "Parvaz Jamei",
+      "sentence": "Local typed message core with optional sensor, framing, and loopback-guard headers.",
+      "paragraph": "C++11 codec for boards with at least 128 KB SRAM. Optional sensor headers call each sensor's own library and do not invent a reading. Core codec, LineFrame, LoopbackGuard, CommandDecoder, ReconnectOrchestrator, and BME280 compensation math were bench-tested on one ESP32-S3 with bare-wire digital loopback only (core 2.0.17); physical sensors, Wi-Fi, TLS, MQTT brokers, and other boards were not bench-tested or flashed. AVR, megaAVR, SAMD21, UNO R4, ESP8266 and Due are excluded. No Wi-Fi or MQTT stack is bundled: cts/ArduinoMqttAdapter.h adapts a caller-supplied ArduinoMqttClient (MQTT 3.1.1), and TLS and broker authentication stay the caller's job.",
+      "website": "https://github.com/Parvaz-Jamei/CodonTraceSwarm",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "rp2040",
+        "mbed_nano",
+        "mbed_rp2040",
+        "mbed_portenta",
+        "mbed_giga",
+        "mbed_opta",
+        "renesas_portenta"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Parvaz-Jamei/CodonTraceSwarm.git",
+      "providesIncludes": [
+        "CodonTraceSwarm.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit BME280 Library"
+        },
+        {
+          "name": "Adafruit SHT4x Library"
+        },
+        {
+          "name": "Adafruit INA219"
+        },
+        {
+          "name": "Adafruit_VL53L0X"
+        },
+        {
+          "name": "HX711 Arduino Library"
+        },
+        {
+          "name": "ProtoCentral FDC1004 Capacitive Sensor Library"
+        },
+        {
+          "name": "FDCxCapSense"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Parvaz-Jamei/CodonTraceSwarm-0.13.0.zip",
+      "archiveFileName": "CodonTraceSwarm-0.13.0.zip",
+      "size": 466708,
+      "checksum": "SHA-256:b8315edea807331066acb1e6c16423eeecb7b5adc41967f3b083baf2cf4f908c"
     },
     {
       "name": "OK Clock64",
@@ -1453782,6 +1455587,31 @@
       "archiveFileName": "Voltino_TriSense-1.6.0.zip",
       "size": 156100,
       "checksum": "SHA-256:70177232bbb4f4e641074bc506c94878e67617fb96ff70231d99c64c116e5665"
+    },
+    {
+      "name": "Voltino_TriSense",
+      "version": "1.7.1",
+      "author": "VoltinoLabs (Tomas Michal)",
+      "maintainer": "Tomas Michal",
+      "license": "MIT",
+      "sentence": "Advanced Sensor Fusion library for Voltino TriSense modules (ICM42688P, AK09918C, BMP580).",
+      "paragraph": "Provides high-performance driver and fusion algorithms for the TriSense board. Features include: Advanced FIFO draining for lag-free integration, Gimbal-lock immune Quaternion Math, 10MHz SPI Turbo mode, 6-point Accelerometer calibration (Sphere Fit), and Hard/Soft Iron Mag calibration. Dynamic hardware FPU optimization automatically scales precision (float/double) for platforms like Raspberry Pi Pico 2 (RP2350) and ESP32.",
+      "website": "https://github.com/Tomasraketak/Voltino_TriSense_Library",
+      "category": "Sensors",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/VoltinoLabs/Voltino-TriSense-Library.git",
+      "providesIncludes": [
+        "TriSense.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/VoltinoLabs/Voltino_TriSense-1.7.1.zip",
+      "archiveFileName": "Voltino_TriSense-1.7.1.zip",
+      "size": 184494,
+      "checksum": "SHA-256:ee9c3b376ef08e3c31eff64856104ee75064588889d72105795866971bd02c6e"
     },
     {
       "name": "MotorDrive",
@@ -1468596,6 +1470426,27 @@
       "checksum": "SHA-256:971bcf0a62ba1c3a167b702f760a195df3082f3a4c65e962a52a0b4bf441af4a"
     },
     {
+      "name": "I2C_microSD_Expansion",
+      "version": "0.1.76",
+      "author": "syntax1269",
+      "maintainer": "syntax1269",
+      "sentence": "Arduino host library for the I²C microSD Expansion — SD-card storage over just 2 wires (I2C).",
+      "paragraph": "Host-side file API over the I²C microSD Expansion module. Zero heap, fixed buffers, no String. Open files, write/read, list directories and query card info — the module handles the FAT16/FAT32/exFAT filesystem; your sketch does not.",
+      "website": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino",
+      "category": "Data Storage",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/syntax1269/I2C-microSD-Expansion_Arduino.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/syntax1269/I2C_microSD_Expansion-0.1.76.zip",
+      "archiveFileName": "I2C_microSD_Expansion-0.1.76.zip",
+      "size": 285935,
+      "checksum": "SHA-256:9d9d1d3ec0ac655658718e40d3d9d4f1a754c5e4780559f597d5399b510ef6b3"
+    },
+    {
       "name": "WebSerialSim",
       "version": "1.0.1",
       "author": "Davide Lupi \u003ccopida.soft@gmail.com\u003e",
@@ -1468786,6 +1470637,30 @@
       "archiveFileName": "BoxIO-1.4.0.zip",
       "size": 51735,
       "checksum": "SHA-256:1038dccd397e909f83d6bc4a9c928756e0934d59cd72725ed7978fb40255dc3b"
+    },
+    {
+      "name": "BoxIO",
+      "version": "1.4.1",
+      "author": "Box IO",
+      "maintainer": "Box IO \u003ckasey@krmsproducts.net\u003e",
+      "sentence": "Talk to a self-hosted Box IO server over virtual pins.",
+      "paragraph": "ESP32, ESP8266, Teensy 4.1, SAM, SAMD, MegaAVR, and AVR talk to a Box IO server. Read and write virtual pins, set widget colors, cap the send rate, run timers, pulse a pin when the link drops, and send email or SMS. Every sketch reports its board. Optional OTA for ESP32, ESP8266, and Teensy 4.1 is off unless the sketch sets BOXIO_OTA. Teensy 4.1 uses QNEthernet.",
+      "website": "https://www.box-io.com",
+      "category": "Communication",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Someone275/Box-io.git",
+      "providesIncludes": [
+        "BoxIO.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Someone275/BoxIO-1.4.1.zip",
+      "archiveFileName": "BoxIO-1.4.1.zip",
+      "size": 51980,
+      "checksum": "SHA-256:e7b6a48d7dd35662ace3db17e8d145f385847816eef6b39ba84112b5c4f38186"
     },
     {
       "name": "SBUS2-Telemetry-ESP32",
@@ -1480756,6 +1482631,106 @@
       "checksum": "SHA-256:2323e237a6320b226d4f8fdc22148e33ad4bcd4ccdfa07cf7ee3ff6c40c89004"
     },
     {
+      "name": "BespLib",
+      "version": "2.0.0",
+      "author": "Beszuuu",
+      "maintainer": "Beszuuu \u003cjakub.besz@gmail.com\u003e",
+      "sentence": "Lightweight modular Layer-1 HAL core library for ESP8266 and ESP32.",
+      "paragraph": "Provides Platform, Log (Log::info/warn/error/debug + optional Web log ring buffer), Watchdog, Eeprom (EEPROM+CRC16 on ESP8266 / NVS on ESP32), Crc16, NonBlockingTimer, plus opt-in RingStorage (LittleFS) and TimeSync (NTP) without heap allocations or blocking calls.",
+      "website": "https://github.com/Beszuuu/BespLib",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Beszuuu/BespLib.git",
+      "providesIncludes": [
+        "BespLib.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Beszuuu/BespLib-2.0.0.zip",
+      "archiveFileName": "BespLib-2.0.0.zip",
+      "size": 17071,
+      "checksum": "SHA-256:926703851dff09d72097bcfd2e031ac4d1c525a9cdddf18f0c47d284f1e44197"
+    },
+    {
+      "name": "BespLib",
+      "version": "2.1.0",
+      "author": "Beszuuu",
+      "maintainer": "Beszuuu \u003cjakub.besz@gmail.com\u003e",
+      "sentence": "Lightweight modular HAL, network, and sensor library for ESP8266 and ESP32.",
+      "paragraph": "Provides Layer-1 core (Platform, Log with optional Web buffer, Watchdog, Eeprom with CRC16/NVS, Crc16, NonBlockingTimer), opt-in storage (RingStorage, TimeSync), opt-in Layer-3 networking (WifiManager AP/STA/MIXED + async scan, OtaManager, InfluxClient HTTP/HTTPS/Flux), and opt-in Layer-2 drivers (Ds18b20Sensor, FlowmeterSensor, BatteryAdc, PirSensor).",
+      "website": "https://github.com/Beszuuu/BespLib",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Beszuuu/BespLib.git",
+      "providesIncludes": [
+        "BespLib.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Beszuuu/BespLib-2.1.0.zip",
+      "archiveFileName": "BespLib-2.1.0.zip",
+      "size": 38330,
+      "checksum": "SHA-256:7fac3991e14e50516e606980ef2ef554a4769f206883ea4a03a9da41f5456cb9"
+    },
+    {
+      "name": "BespLib",
+      "version": "2.1.1",
+      "author": "Beszuuu",
+      "maintainer": "Beszuuu \u003cjakub.besz@gmail.com\u003e",
+      "sentence": "Lightweight modular HAL, network, and sensor library for ESP8266 and ESP32.",
+      "paragraph": "Provides Layer-1 core (Platform, Log with optional Web buffer, Watchdog, Eeprom with CRC16/NVS, Crc16, NonBlockingTimer), opt-in storage (RingStorage, TimeSync), opt-in Layer-3 networking (WifiManager AP/STA/MIXED + async scan, OtaManager, InfluxClient HTTP/HTTPS/Flux), and opt-in Layer-2 drivers (Ds18b20Sensor, FlowmeterSensor, BatteryAdc, PirSensor).",
+      "website": "https://github.com/Beszuuu/BespLib",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Beszuuu/BespLib.git",
+      "providesIncludes": [
+        "BespLib.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Beszuuu/BespLib-2.1.1.zip",
+      "archiveFileName": "BespLib-2.1.1.zip",
+      "size": 38340,
+      "checksum": "SHA-256:71a5e2137375b57942b5aa7ef16ce4ee95c53f5b0eae928241475436fb7af7fb"
+    },
+    {
+      "name": "BespLib",
+      "version": "2.1.2",
+      "author": "Beszuuu",
+      "maintainer": "Beszuuu \u003cjakub.besz@gmail.com\u003e",
+      "sentence": "Lightweight modular HAL, network, and sensor library for ESP8266 and ESP32.",
+      "paragraph": "Provides Layer-1 core (Platform, Log with optional Web buffer, Watchdog, Eeprom with CRC16/NVS, Crc16, NonBlockingTimer), opt-in storage (RingStorage, TimeSync), opt-in Layer-3 networking (WifiManager AP/STA/MIXED + async scan, OtaManager, InfluxClient HTTP/HTTPS/Flux), and opt-in Layer-2 drivers (Ds18b20Sensor, FlowmeterSensor, BatteryAdc, PirSensor).",
+      "website": "https://github.com/Beszuuu/BespLib",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Beszuuu/BespLib.git",
+      "providesIncludes": [
+        "BespLib.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Beszuuu/BespLib-2.1.2.zip",
+      "archiveFileName": "BespLib-2.1.2.zip",
+      "size": 39140,
+      "checksum": "SHA-256:fe64d0bd06ce95d0e58dade3085b71b7104d26e88d8f837da446f40ded0879e3"
+    },
+    {
       "name": "MakeYourSchool",
       "version": "1.1.0",
       "author": "Stefan Krüger (s-light) \u003cgit@s-light.eu\u003e",
@@ -1482411,6 +1484386,31 @@
       "archiveFileName": "KeyReader-1.0.0.zip",
       "size": 10781,
       "checksum": "SHA-256:14b89e4eb88a5e3df12dceb6aaab55c7d206a534dc83a2179454bcb009ffb820"
+    },
+    {
+      "name": "KeyReader",
+      "version": "1.1.0",
+      "author": "EITAKU-2026",
+      "maintainer": "EITAKU-2026",
+      "license": "Custom Non-Commercial",
+      "sentence": "An easy-to-use password input and buzzer control library for key matrices.",
+      "paragraph": "This library handles key scanning, debouncing, text accumulation, and custom buzzer sound feedback with independent enter/clear buttons. Developed in collaboration with AI. Licensed under the KeyReader Non-Commercial License.",
+      "website": "https://github.com/EITAKU-2026/KeyReader.git",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/EITAKU-2026/KeyReader.git",
+      "providesIncludes": [
+        "KeyReader.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-1.1.0.zip",
+      "archiveFileName": "KeyReader-1.1.0.zip",
+      "size": 11486,
+      "checksum": "SHA-256:eb31f0d5c304b9c172552467a43e1d4686a85f66eb84063e5bb397064ac91dc7"
     },
     {
       "name": "HLK_LD2410",
@@ -1484219,6 +1486219,34 @@
       "checksum": "SHA-256:84269a3c8b59e19b61b36bd48ad46b53f392d9f706c2ef1dba163a52f68fc67b"
     },
     {
+      "name": "Pinstream",
+      "version": "1.2.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "C++11 header-only iostream-style pin I/O, multi-servo, and logging library for Arduino.",
+      "paragraph": "Provides stream-like operators (\u003c\u003c / \u003e\u003e) for digital/analog pins, PWM, servos (Servo / VarSpeedServo / ServoEasing / ServoEaser through one servo:: syntax), Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ATmega4809 (Nano Every), ESP32, XIAO ESP32-S3 (Sense), M5Stack / M5Stack Core2, RP2040, RP2350 (Pico 2 / 2 W), Arduino Nano R4, and Arduino UNO R4 Minima / WiFi.",
+      "website": "https://github.com/kururin-ittyan/Pinstream",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "esp32",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Pinstream.git",
+      "providesIncludes": [
+        "Pinstream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.2.0.zip",
+      "archiveFileName": "Pinstream-1.2.0.zip",
+      "size": 104247,
+      "checksum": "SHA-256:a506c3b438e2334ecb8645d3ba2c284cd3fe6c49ce351aa8ddedbb442beba4f5"
+    },
+    {
       "name": "DU_UI",
       "version": "1.0.0",
       "author": "dkworks108 \u003cdkworks108@gmail.com\u003e",
@@ -1485980,6 +1488008,34 @@
       "checksum": "SHA-256:fb006436429159b1eeed36dc0e5a3427382daa6b8c9ddabe0b47b359e98021dd"
     },
     {
+      "name": "Wirestream",
+      "version": "1.9.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Header-only I2C master library for Arduino with compile-time configuration.",
+      "paragraph": "Provides classic AVR, megaAVR, RP2040/RP2350, ESP32, and Renesas RA backends, typed and runtime-address APIs, and an opt-in TwoWire-style compatibility shim. The core is unbuffered; the compatibility shim uses configurable fixed-size buffers. Slave mode is not supported.",
+      "website": "https://github.com/kururin-ittyan/Wirestream",
+      "category": "Communication",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "rp2040",
+        "esp32",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Wirestream.git",
+      "providesIncludes": [
+        "Wirestream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Wirestream-1.9.0.zip",
+      "archiveFileName": "Wirestream-1.9.0.zip",
+      "size": 88243,
+      "checksum": "SHA-256:1c3acc304840afbe3b9ee9ab9fcab1b942e9960895ad2b63d91a6bd74f4adff2"
+    },
+    {
       "name": "switchPad32",
       "version": "0.1.0",
       "author": "yuuki1998",
@@ -1486108,6 +1488164,458 @@
       "archiveFileName": "RoboKit-1.4.0.zip",
       "size": 21847,
       "checksum": "SHA-256:e64db95b39ddaaa52635530b076a9fffd1884c03bd5aafd1320cbbdee67c906d"
+    },
+    {
+      "name": "MMJ_Modbus",
+      "version": "0.1.0",
+      "author": "MMJ Smart Electronics \u003cproyectos.smartelec@gmail.com\u003e",
+      "maintainer": "MMJ Smart Electronics \u003cproyectos.smartelec@gmail.com\u003e",
+      "sentence": "Modbus RTU/TCP master and slave for ESP32, Arduino style, based on esp-modbus.",
+      "paragraph": "C++ wrapper over Espressif esp-modbus with a simple Arduino API: MbServer (TCP slave), MbSlave (RTU slave), MbClient (TCP master) and MbMaster (RTU master). Float helpers, area validation and RS-485 direction control.",
+      "website": "https://github.com/MMJSmartElectronics/MMJ_Modbus",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/MMJSmartElectronics/MMJ_Modbus.git",
+      "providesIncludes": [
+        "MMJ_Modbus.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/MMJSmartElectronics/MMJ_Modbus-0.1.0.zip",
+      "archiveFileName": "MMJ_Modbus-0.1.0.zip",
+      "size": 26562,
+      "checksum": "SHA-256:a5acd38b71e7e157bd737b0bc98889cbefa296d9cdbe5a1e6a55c75dbbcb50ad"
+    },
+    {
+      "name": "MMJ_DAC161S997",
+      "version": "0.1.0",
+      "author": "MMJ Smart Electronics \u003cproyectos.smartelec@gmail.com\u003e",
+      "maintainer": "MMJ Smart Electronics \u003cproyectos.smartelec@gmail.com\u003e",
+      "sentence": "Driver for the TI DAC161S997 4-20 mA loop transmitter (InkaBUS 4-20MA board).",
+      "paragraph": "Arduino-style API: DAC161.write(mA). SPI watchdog, NAMUR NE43 error levels, loop-error diagnostics and reset with configuration restore. Portable: AVR, STM32 and ESP32.",
+      "website": "https://github.com/MMJSmartElectronics/MMJ_DAC161S997",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/MMJSmartElectronics/MMJ_DAC161S997.git",
+      "providesIncludes": [
+        "MMJ_DAC161S997.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/MMJSmartElectronics/MMJ_DAC161S997-0.1.0.zip",
+      "archiveFileName": "MMJ_DAC161S997-0.1.0.zip",
+      "size": 165874,
+      "checksum": "SHA-256:5bfc75dc7dcd33666bfd716fedb749d2b7fe3ea8de8a3c5fe4f0183160f483c9"
+    },
+    {
+      "name": "SmartIoT-WiFiManager",
+      "version": "1.1.0",
+      "author": "The Best Developer",
+      "maintainer": "The Best Developer",
+      "sentence": "Professional non-blocking WiFi Manager for ESP8266 and ESP32.",
+      "paragraph": "Provides a non-blocking 9-state WiFi state machine, dual WiFi credentials with LittleFS persistence, captive portal with wildcard DNS, async network scanning, live IP address display on connect, diagnostics API, and lifecycle callbacks.",
+      "website": "https://github.com/malikit786/SmartIoT-WiFiManager",
+      "category": "Communication",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/malikit786/SmartIoT-WiFiManager.git",
+      "providesIncludes": [
+        "SmartWiFiManager.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/malikit786/SmartIoT_WiFiManager-1.1.0.zip",
+      "archiveFileName": "SmartIoT_WiFiManager-1.1.0.zip",
+      "size": 38361,
+      "checksum": "SHA-256:0b91062ba4d9e20ddf0f1b079e473e850969ebc4bc533f5e4295bb9d3ca94873"
+    },
+    {
+      "name": "SmartIoT-WiFiManager",
+      "version": "1.2.0",
+      "author": "The Best Developer",
+      "maintainer": "The Best Developer \u003cmalikmj006@gmail.com\u003e",
+      "sentence": "Non-blocking WiFi Manager for ESP8266 and ESP32 with captive portal, custom parameters, Static IP, and mDNS.",
+      "paragraph": "Features a 9-state non-blocking state machine, dual WiFi credentials with LittleFS persistence, wildcard DNS captive portal, async network scanner, live IP and mDNS display on connect, custom portal parameters, optional Static IP, diagnostics API, and Port 80 lifecycle callbacks.",
+      "website": "https://github.com/malikit786/SmartIoT-WiFiManager",
+      "category": "Communication",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/malikit786/SmartIoT-WiFiManager.git",
+      "providesIncludes": [
+        "SmartWiFiManager.h"
+      ],
+      "dependencies": [
+        {
+          "name": "ArduinoJson"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/malikit786/SmartIoT_WiFiManager-1.2.0.zip",
+      "archiveFileName": "SmartIoT_WiFiManager-1.2.0.zip",
+      "size": 48626,
+      "checksum": "SHA-256:075aea81c50a079522a106f87c5b6a114977e4d6935b71cef3d1d3b585a56e44"
+    },
+    {
+      "name": "IMUstream",
+      "version": "0.1.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Ultra-lightweight header-only IMU library for BMI270, BNO055, MPU9xxx and MPU6xxx.",
+      "paragraph": "C++11 header-only, no dynamic allocation, no virtual functions. Compile-time range/mode selection, opt-in physical conversion and backend-specific extension samples (magnetometer, fusion). Transport is abstracted; Wirestream adapter included as opt-in.",
+      "website": "https://github.com/kururin-ittyan/IMUstream",
+      "category": "Sensors",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/IMUstream.git",
+      "providesIncludes": [
+        "IMUstream.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Wirestream"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/IMUstream-0.1.0.zip",
+      "archiveFileName": "IMUstream-0.1.0.zip",
+      "size": 69855,
+      "checksum": "SHA-256:a10f6a13ef01c8e08914302b81155ea60e679405bccf37ff49648cf933603908"
+    },
+    {
+      "name": "IMUstream",
+      "version": "0.2.0",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "Ultra-lightweight header-only IMU library for BMI270, BNO055, MPU9xxx and MPU6xxx.",
+      "paragraph": "C++11 header-only, no dynamic allocation, no virtual functions. Compile-time range/mode selection, opt-in physical conversion and backend-specific extensions (BMI270 CAS correction, FIFO/interrupts, feature engine, AUX, calibration/self-test and SPI; magnetometer and fusion samples). Transport is abstracted; Wirestream adapter included as opt-in.",
+      "website": "https://github.com/kururin-ittyan/IMUstream",
+      "category": "Sensors",
+      "architectures": [
+        "avr",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/IMUstream.git",
+      "providesIncludes": [
+        "IMUstream.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Wirestream"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/IMUstream-0.2.0.zip",
+      "archiveFileName": "IMUstream-0.2.0.zip",
+      "size": 179295,
+      "checksum": "SHA-256:d329ad470bc8a5f5f9869d897201397911cb15af5f8154365f0e4c5be4d20c81"
+    },
+    {
+      "name": "MGRS",
+      "version": "1.2.0",
+      "author": "Cold Bore Research \u0026 Development",
+      "maintainer": "Cold Bore Research \u0026 Development \u003ccoldborerd@proton.me\u003e",
+      "sentence": "Converts WGS84 latitude and longitude to MGRS grid references and UTM coordinates.",
+      "paragraph": "No dependencies. Gives a 10-digit (1 m) MGRS string plus raw UTM easting and northing, with the Norway and Svalbard zone exceptions. Works with positions from any GPS parser, such as TinyGPSPlus. Needs a board with a 64-bit double, so classic AVR boards (Uno R3, Nano, Mega) are not supported.",
+      "website": "https://github.com/ColdBore-RD/mgrs-arduino",
+      "category": "Data Processing",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "samd",
+        "sam",
+        "rp2040",
+        "mbed_rp2040",
+        "mbed_nano",
+        "mbed_portenta",
+        "mbed_giga",
+        "renesas_uno",
+        "renesas_portenta",
+        "stm32",
+        "nrf52"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ColdBore-RD/mgrs-arduino.git",
+      "providesIncludes": [
+        "MGRS.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ColdBore-RD/MGRS-1.2.0.zip",
+      "archiveFileName": "MGRS-1.2.0.zip",
+      "size": 24163,
+      "checksum": "SHA-256:cf50221bcdd0cc85b2bdae9f676dfca7af3887f0f9901e459c53e66de3e1a2cb"
+    },
+    {
+      "name": "STM32duino VL53L9CX",
+      "version": "1.0.0",
+      "author": "STMicroelectronics",
+      "maintainer": "stm32duino",
+      "sentence": "Arduino library for the VL53L9CX Time-of-Flight 3D LiDAR sensor over I3C or I2C.",
+      "paragraph": "This library provides simple measure distance in mm",
+      "website": "https://github.com/stm32duino/VL53L9CX",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/stm32duino/VL53L9CX.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/stm32duino/STM32duino_VL53L9CX-1.0.0.zip",
+      "archiveFileName": "STM32duino_VL53L9CX-1.0.0.zip",
+      "size": 54446,
+      "checksum": "SHA-256:fd3299ae92daf6d9090c84963f7ff568b41d05b3dc9ec2ae722fe8093e789c9e"
+    },
+    {
+      "name": "STM32duino X-NUCLEO-53L9A1",
+      "version": "1.0.0",
+      "author": "STMicroelectronics",
+      "maintainer": "stm32duino",
+      "sentence": "Allows controlling the VL53L9CX sensor on board of X-NUCLEO-53L9A1",
+      "paragraph": "This library provides simple measure distance in mm",
+      "website": "https://github.com/stm32duino/X-NUCLEO-53L9A1",
+      "category": "Device Control",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/stm32duino/X-NUCLEO-53L9A1.git",
+      "dependencies": [
+        {
+          "name": "STM32duino VL53L9CX"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/stm32duino/STM32duino_X_NUCLEO_53L9A1-1.0.0.zip",
+      "archiveFileName": "STM32duino_X_NUCLEO_53L9A1-1.0.0.zip",
+      "size": 12761,
+      "checksum": "SHA-256:405b0d30d547d48f4b3b5fe6a3c09f9dcbd1c41d80ada83b52baa86babd74304"
+    },
+    {
+      "name": "EmberSync",
+      "version": "0.2.0",
+      "author": "Murtaza",
+      "maintainer": "Murtaza",
+      "sentence": "Connect ESP32 devices to EmberSync Cloud for telemetry, events and alerts.",
+      "paragraph": "EmberSync Arduino library MVP for ESP32. Send telemetry and events, receive commands and config, and get Telegram/WhatsApp alerts through EmberSync Cloud.",
+      "website": "https://embersync.in",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/embersync/embersync-arduino.git",
+      "providesIncludes": [
+        "EmberSync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/embersync/EmberSync-0.2.0.zip",
+      "archiveFileName": "EmberSync-0.2.0.zip",
+      "size": 8293,
+      "checksum": "SHA-256:1568b0bc1edc1ce6f08222463cf19f2bd595d87538b2f43b01e27acaeb661e96"
+    },
+    {
+      "name": "EmberSync",
+      "version": "0.2.1",
+      "author": "Murtaza",
+      "maintainer": "Murtaza",
+      "sentence": "Connect ESP32 devices to EmberSync Cloud for telemetry, events and alerts.",
+      "paragraph": "EmberSync Arduino library MVP for ESP32. Send telemetry and events, receive commands and config, and get Telegram/WhatsApp alerts through EmberSync Cloud.",
+      "website": "https://embersync.in",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/embersync/embersync-arduino.git",
+      "providesIncludes": [
+        "EmberSync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/embersync/EmberSync-0.2.1.zip",
+      "archiveFileName": "EmberSync-0.2.1.zip",
+      "size": 8688,
+      "checksum": "SHA-256:986de0bc4764a78dca7db985f238f6456022cdb0a3c0db5b253e2fe5857eb6fc"
+    },
+    {
+      "name": "EmberSync",
+      "version": "0.3.0",
+      "author": "Murtaza",
+      "maintainer": "Murtaza",
+      "sentence": "Connect ESP32/ESP8266 and other boards to EmberSync Cloud for telemetry, events and alerts.",
+      "paragraph": "EmberSync Arduino library MVP for ESP32. Send telemetry and events, receive commands and config, and get Telegram/WhatsApp alerts through EmberSync Cloud.",
+      "website": "https://github.com/embersync/embersync-arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/embersync/embersync-arduino.git",
+      "providesIncludes": [
+        "EmberSync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/embersync/EmberSync-0.3.0.zip",
+      "archiveFileName": "EmberSync-0.3.0.zip",
+      "size": 10091,
+      "checksum": "SHA-256:b5994ecf032f2a85e84c158db73d7049150139021b1fa3093c5f62c64ad25824"
+    },
+    {
+      "name": "EmberSync",
+      "version": "0.3.1",
+      "author": "Murtaza",
+      "maintainer": "Murtaza",
+      "sentence": "Connect ESP32/ESP8266 and other boards to EmberSync Cloud for telemetry, events and alerts.",
+      "paragraph": "EmberSync Arduino library MVP for ESP32. Send telemetry and events, receive commands and config, and get Telegram/WhatsApp alerts through EmberSync Cloud.",
+      "website": "https://github.com/embersync/embersync-arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/embersync/embersync-arduino.git",
+      "providesIncludes": [
+        "EmberSync.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/embersync/EmberSync-0.3.1.zip",
+      "archiveFileName": "EmberSync-0.3.1.zip",
+      "size": 10165,
+      "checksum": "SHA-256:9c94641626aeba1e848b1ba1e7de2ec8aec06d0c3f0c6502760dca95bcdf9d07"
+    },
+    {
+      "name": "107-Arduino-MCP2518FD",
+      "version": "1.0.0",
+      "author": "Alexander Entinger \u003cconsulting@lxrobotics.com\u003e",
+      "maintainer": "Alexander Entinger \u003cconsulting@lxrobotics.com\u003e",
+      "sentence": "Arduino library for controlling the MCP2518FD in order to receive/transmit CAN and CAN FD frames.",
+      "website": "https://github.com/107-systems/107-Arduino-MCP2518FD",
+      "category": "Communication",
+      "architectures": [
+        "samd",
+        "rp2040",
+        "renesas_portenta",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/107-systems/107-Arduino-MCP2518FD.git",
+      "providesIncludes": [
+        "107-Arduino-MCP2518FD.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/107-systems/107_Arduino_MCP2518FD-1.0.0.zip",
+      "archiveFileName": "107_Arduino_MCP2518FD-1.0.0.zip",
+      "size": 32016,
+      "checksum": "SHA-256:0cbb6945a1b8ddbbb7e6bcfe034a88eb599bc2e0ccbc65db970411ccca2fb439"
+    },
+    {
+      "name": "PethostStatus",
+      "version": "1.0.0",
+      "author": "Pethost",
+      "maintainer": "Pethost \u003csupport@pethost.dev\u003e",
+      "sentence": "Show Pethost project health, active deployments, CPU and memory on a desk display.",
+      "paragraph": "Read compact status updates from the Pethost CLI over USB serial. Includes a Python companion and ESP32 examples for a problem LED and a 128x64 I2C OLED. Credentials stay on the computer.",
+      "website": "https://pethost.dev/docs/arduino/",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/pethost-dev/arduino-pethost-status.git",
+      "providesIncludes": [
+        "PethostStatus.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/pethost-dev/PethostStatus-1.0.0.zip",
+      "archiveFileName": "PethostStatus-1.0.0.zip",
+      "size": 11244,
+      "checksum": "SHA-256:3ad3b1ef0d5e6b8c0e0fb4957b3db721dda21b9ec02da0448c0c1cc979a30106"
+    },
+    {
+      "name": "SmartPixel",
+      "version": "0.1.0",
+      "author": "Saurav Sajeev",
+      "maintainer": "Saurav Sajeev",
+      "sentence": "Use a chain of addressable LEDs as an x/y graphics screen with shapes, text and animations.",
+      "paragraph": "Self-contained graphics core with configurable wiring layouts (zigzag, column-major, tiled panels), rotation, power limiting and non-blocking animations, 47 animation presets with speed and color controls, palettes and easing curves. Output goes through a small driver interface; a driver for WS2812 / SK6812 LEDs is included, no extra library needed.",
+      "website": "https://github.com/styropyr0/SmartPixel",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/styropyr0/SmartPixel.git",
+      "providesIncludes": [
+        "SmartPixel.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/styropyr0/SmartPixel-0.1.0.zip",
+      "archiveFileName": "SmartPixel-0.1.0.zip",
+      "size": 148519,
+      "checksum": "SHA-256:e22663826a6295770e0daad96c3b23a771f72298ae5222f05edf28c03b2f0cee"
+    },
+    {
+      "name": "ArabicLCD",
+      "version": "0.3.2",
+      "author": "Oday-q3",
+      "maintainer": "Oday-q3",
+      "sentence": "Arabic text on I2C character LCDs (16x2, 20x4) with an HD44780 controller.",
+      "paragraph": "Print Arabic with lcd.print(\"مرحبا\"), the same way as with LiquidCrystal_I2C. Supports the full Arabic alphabet with joined letters and lam-alef, right-to-left (RTL) lines with numbers and Latin words, and automatic right alignment. The 8 custom characters of the display are managed for you.",
+      "website": "https://github.com/Oday-q3/ArabicLCD",
+      "category": "Display",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Oday-q3/ArabicLCD.git",
+      "providesIncludes": [
+        "ArabicLCD.h"
+      ],
+      "dependencies": [
+        {
+          "name": "LiquidCrystal I2C"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Oday-q3/ArabicLCD-0.3.2.zip",
+      "archiveFileName": "ArabicLCD-0.3.2.zip",
+      "size": 44831,
+      "checksum": "SHA-256:59a255679e283c4c31c706c4bbec2c9ca20febdb20d9b3332eaf39930a2d2147"
     }
   ]
 }
