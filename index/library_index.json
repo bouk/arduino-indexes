@@ -394501,6 +394501,28 @@
       "checksum": "SHA-256:6c1b7da3651cc6bb1c96714510629edefc2698055d1507c5119f0d6eb2d80ed0"
     },
     {
+      "name": "WakeOnLan",
+      "version": "1.1.10",
+      "author": "a7md0 \u003cwakeapp@a7md0.dev\u003e",
+      "maintainer": "a7md0 \u003cwakeapp@a7md0.dev\u003e",
+      "sentence": "Generate and send Wake On Lan (WOL) packet over UDP protocol.",
+      "paragraph": "Prepare magic packet using string mac address. In addition, support SecureOn feature.",
+      "website": "https://github.com/a7md0/WakeOnLan",
+      "category": "Device Control",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/a7md0/WakeOnLan.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/a7md0/WakeOnLan-1.1.10.zip",
+      "archiveFileName": "WakeOnLan-1.1.10.zip",
+      "size": 8867,
+      "checksum": "SHA-256:8079b4efbc776f5aba0ec5b03e944cce1d8ac2af75ff89374b1f891bf98aa8cc"
+    },
+    {
       "name": "Freenove WS2812B RGBLED Controller",
       "version": "0.0.2",
       "author": "Freenove",
@@ -568960,6 +568982,30 @@
       "checksum": "SHA-256:db2ffeec3ce95f168c626e269e2d94b880a6347abec18be2f8a4fafe09aa064a"
     },
     {
+      "name": "AnimatedGIF",
+      "version": "2.2.3",
+      "author": "Larry Bank",
+      "maintainer": "Larry Bank",
+      "sentence": "Universal GIF player for MCUs with at least 32K of RAM.",
+      "paragraph": "Designed to provide an optimized GIF player that can run on any MCU and take advantage of file IO, LCD displays, DMA, etc by providing callback functions. You can play multi-frame GIFs stored in RAM, FLASH, SDCard or any other media you choose. Plenty of sample code is provided to demonstrate these options.",
+      "website": "https://github.com/bitbank2/AnimatedGIF",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/bitbank2/AnimatedGIF.git",
+      "providesIncludes": [
+        "AnimatedGIF.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/bitbank2/AnimatedGIF-2.2.3.zip",
+      "archiveFileName": "AnimatedGIF-2.2.3.zip",
+      "size": 14914476,
+      "checksum": "SHA-256:f1a0e4ee2046d0326210e25d81737259a93568750a0ac57232d2a1227c38064d"
+    },
+    {
       "name": "evo_bsp",
       "version": "1.0.0",
       "author": "Alorium Technology",
@@ -632176,6 +632222,30 @@
       "archiveFileName": "HomeSpan-2.1.8.zip",
       "size": 1401340,
       "checksum": "SHA-256:9dceef7f16c75a7435a455e476259c93556458acfb4612f63fbbf41870c3a03e"
+    },
+    {
+      "name": "HomeSpan",
+      "version": "2.1.9",
+      "author": "Gregg \u003chomespan@icloud.com\u003e",
+      "maintainer": "Gregg \u003chomespan@icloud.com\u003e",
+      "sentence": "A robust and extremely easy-to-use HomeKit implementation for the Espressif ESP32 running on the Arduino IDE.",
+      "paragraph": "This library provides a microcontroller-focused implementation of Apple's HomeKit Accessory Protocol (HAP - Release R2) designed specifically for the ESP32 running on the Arduino IDE.  HomeSpan pairs directly to iOS Home via WiFi or Ethernet without the need for any external bridges or components.  Supports the original ESP32 as well as the S2, S3, C3, C5 and C6.",
+      "website": "https://github.com/HomeSpan/HomeSpan",
+      "category": "Uncategorized",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/HomeSpan/HomeSpan.git",
+      "providesIncludes": [
+        "HomeSpan.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/HomeSpan/HomeSpan-2.1.9.zip",
+      "archiveFileName": "HomeSpan-2.1.9.zip",
+      "size": 1388136,
+      "checksum": "SHA-256:73a85fe29b059eaf7617e69f02bf438c5af18369d59ce93fc5bc8d2548abf278"
     },
     {
       "name": "Alpenglow FUnicorn",
@@ -957968,6 +958038,29 @@
       "checksum": "SHA-256:27777a84257e54e185727ca5c6d0efed6b54a6ed0fc04017424acb851c3f4263"
     },
     {
+      "name": "ESP8266SAM_ES",
+      "version": "1.1.5",
+      "author": "Juan Pablo Marquez \u003cpablo.marquez.dsc@gmail.com\u003e",
+      "maintainer": "Juan Pablo Marquez \u003cpablo.marquez.dsc@gmail.com\u003e",
+      "sentence": "Speech synthesis in spanish on the ESP8266, ESP32, and RP2040",
+      "paragraph": "Speech synthesis program SAM in spanish ported to ESP8266/ESP32/RP2040 and ESP8266Audio",
+      "website": "https://github.com/pablomarquez76/ESP8266SAM_ES",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "esp8266",
+        "esp32",
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/pablomarquez76/ESP8266SAM_ES.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/pablomarquez76/ESP8266SAM_ES-1.1.5.zip",
+      "archiveFileName": "ESP8266SAM_ES-1.1.5.zip",
+      "size": 57199,
+      "checksum": "SHA-256:86e9278745c6c455f226a88d9b85b2728a0cb1193113774c645070fb5fc60b0b"
+    },
+    {
       "name": "SparkFun Weather Meter Kit Arduino Library",
       "version": "1.0.0",
       "author": "SparkFun Electronics",
@@ -1117749,6 +1117842,27 @@
       "checksum": "SHA-256:c688911359c4127c326df83be8b5d3c25b3e7bff613ed4f676ad9844eacc48d9"
     },
     {
+      "name": "MTR_STUSB4500",
+      "version": "1.1.0",
+      "author": "ccln \u003cccln@morethanrobots.tech\u003e",
+      "maintainer": "ccln \u003cccln@morethanrobots.tech\u003e",
+      "sentence": "Arduino driver library for STUSB4500",
+      "paragraph": "Arduino library for STMicroelectronics USB PD sink controller chipset STUSB4500",
+      "website": "https://github.com/MoreThanRobotsFR/MTR_STUSB4500",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/MoreThanRobotsFR/MTR_STUSB4500.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/MoreThanRobotsFR/MTR_STUSB4500-1.1.0.zip",
+      "archiveFileName": "MTR_STUSB4500-1.1.0.zip",
+      "size": 1451734,
+      "checksum": "SHA-256:4c26f19bf493dfabf324dc4794b8b7c47c88627bbb1174e0cfe70b9071572060"
+    },
+    {
       "name": "LidarArray",
       "version": "1.0.0",
       "author": "João Augusto Carvalho Araújo",
@@ -1143266,6 +1143380,29 @@
       "archiveFileName": "HomeAssistantEntities-10.0.2.zip",
       "size": 249670,
       "checksum": "SHA-256:69c466e465e3fa82403b00bd13760f7742a4520623a6e477f120b0a39a93c264"
+    },
+    {
+      "name": "HomeAssistantEntities",
+      "version": "10.0.3",
+      "author": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "maintainer": "Johan Böhlin \u003cgithub@johboh.dev\u003e",
+      "license": "MIT",
+      "sentence": "Library for providing sensors and actuators to Home Assistant using MQTT.",
+      "paragraph": "Simplify and standardize the use of sensors and actuators in Home Assistant.",
+      "website": "https://github.com/Johboh/HomeAssistantEntities",
+      "category": "Communication",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Johboh/HomeAssistantEntities.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/Johboh/HomeAssistantEntities-10.0.3.zip",
+      "archiveFileName": "HomeAssistantEntities-10.0.3.zip",
+      "size": 252044,
+      "checksum": "SHA-256:84796541e3871c8a7ce20bf6a2b9dc20c8cb76c004a293fc68a5cf5b56764c91"
     },
     {
       "name": "nlohmann-json",
@@ -1325986,6 +1326123,35 @@
       "checksum": "SHA-256:e0e1ce3651d4e6d8de4afa9f4fec6d3a66f90a5eab941bceec33b934bace9ed8"
     },
     {
+      "name": "puara-module",
+      "version": "2.1.0",
+      "author": "Edu_Meneses",
+      "maintainer": "Edu \u003cemeneses@sat.qc.ca\u003e, SAT \u003cinnovation@sat.qc.ca\u003e",
+      "sentence": "esp32 DMI helpers",
+      "paragraph": "Puara Module facilitates embedded system development by providing a set of pre-defined modules that manage the configuration, the web server, and the network connections so users can focus on prototyping the rest of their system. This project is designed for artists and creators interested in developing distributed systems, creating interactive installations, and building network-based projects.",
+      "website": "https://github.com/Puara/puara-module",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Puara/puara-arduino.git",
+      "dependencies": [
+        {
+          "name": "OSC"
+        },
+        {
+          "name": "NimBLE-Arduino"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Puara/puara_module-2.1.0.zip",
+      "archiveFileName": "puara_module-2.1.0.zip",
+      "size": 102374,
+      "checksum": "SHA-256:052aa6abdfb481d90efb770957d0f4dd3934fb057be57d0fb447170d2514d499"
+    },
+    {
       "name": "RGBRibbon",
       "version": "0.1.0",
       "author": "Laurent Schall \u003cllschall@gmx.com\u003e",
@@ -1359432,6 +1359598,30 @@
       "archiveFileName": "at_client-1.0.3.zip",
       "size": 276258,
       "checksum": "SHA-256:c2a2af94ed96500ca3a29a36aa08497484ecbec09c0ab1eff4a32ba0219e51f5"
+    },
+    {
+      "name": "at_client",
+      "version": "1.0.4",
+      "author": "Atsign Foundation",
+      "maintainer": "Atsign Foundation \u003cinfo@atsign.com\u003e",
+      "sentence": "Atsign atSDK client library for Arduino/ESP32 - atProtocol, crypto, networking, and activation.",
+      "paragraph": "Provides atchops (cryptographic operations), atclient (atProtocol client, monitor, notifications), atauth (atsign activation/onboarding/enrollment), atlogger, and cJSON for building atProtocol applications on ESP32.",
+      "website": "https://github.com/atsign-foundation/at_client_arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/atsign-foundation/at_client_arduino.git",
+      "providesIncludes": [
+        "atsdk.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/atsign-foundation/at_client-1.0.4.zip",
+      "archiveFileName": "at_client-1.0.4.zip",
+      "size": 324899,
+      "checksum": "SHA-256:2c28fba81c23c4d2fd6a0242b914a33f81279fd4143043b3c8a0fb23b202cc95"
     },
     {
       "name": "FTPSclientOPTA",
@@ -1406359,6 +1406549,30 @@
       "archiveFileName": "firmngin-1.3.0.zip",
       "size": 214690,
       "checksum": "SHA-256:9098f4cb85e6e473bff9b3fb29d9410a1227cc8e2c3521404e51e2215672e0d1"
+    },
+    {
+      "name": "firmngin",
+      "version": "1.5.0",
+      "author": "Asya Syarif \u003casya.syarif94@gmail.com\u003e",
+      "maintainer": "Asya Syarif \u003casya.syarif94@gmail.com\u003e",
+      "sentence": "Connect any IoT device to Firmngin and start earning",
+      "paragraph": "All-in-one Firmngin AIoT integration for ESP32. Supports device onboarding, payments, state management, real-time monitoring, gateways, and sub devices.",
+      "website": "https://firmngin.dev",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/firmngin/Firmngin-Arduino.git",
+      "providesIncludes": [
+        "firmngin.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/firmngin/firmngin-1.5.0.zip",
+      "archiveFileName": "firmngin-1.5.0.zip",
+      "size": 334093,
+      "checksum": "SHA-256:38ed0f2e16c87954fabd7a583a771ddc3f877b06db4d89c3c7e02c54dcad5c4b"
     },
     {
       "name": "drvkit_library",
@@ -1460833,6 +1461047,31 @@
       "checksum": "SHA-256:bb74c26154238ecc06a8318393f3932f8fc6834a26a58a956777dee814957926"
     },
     {
+      "name": "INA229_SPI_Driver",
+      "version": "1.1.0",
+      "author": "Josh Jenkins",
+      "maintainer": "Josh Jenkins \u003c32035241+wonderful123@users.noreply.github.com\u003e",
+      "sentence": "TI INA229 SPI power monitor: voltage, current, power, energy and charge (coulomb counter) for battery monitoring.",
+      "paragraph": "85 V, 20-bit current sensor driver with signed current and charge, watt-hour and amp-hour accumulators, shunt temperature compensation, diagnostics, and automatic configuration recovery. Requires C++17: ESP32 Arduino core 3.x or newer, or the Raspberry Pi Pico (RP2040/RP2350) core.",
+      "website": "https://github.com/wonderful123/INA229-SPI-Driver",
+      "category": "Sensors",
+      "architectures": [
+        "esp32",
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/wonderful123/INA229-SPI-Driver.git",
+      "providesIncludes": [
+        "INA229_SPI_Driver.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/wonderful123/INA229_SPI_Driver-1.1.0.zip",
+      "archiveFileName": "INA229_SPI_Driver-1.1.0.zip",
+      "size": 86807,
+      "checksum": "SHA-256:002f8d23aa87b3c5671e3bb2b4f943eac210380da601dace749bdb4787d7e74a"
+    },
+    {
       "name": "pix_efi",
       "version": "1.0.0",
       "author": "Jean Carlos Mappelli \u003cjeanmappelli123@gmail.com\u003e",
@@ -1479036,6 +1479275,1026 @@
       "checksum": "SHA-256:9734a167315261e3902612bebe46d1e9c17fab1a88e922e00f873ed7b9b7b68a"
     },
     {
+      "name": "STeaMi",
+      "version": "0.86.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.86.1.zip",
+      "archiveFileName": "STeaMi-0.86.1.zip",
+      "size": 559509,
+      "checksum": "SHA-256:22ae75ca912296c368af21b6c3153cfbfaf43718f9aa37f785d4bd0e0423f930"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.86.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.86.2.zip",
+      "archiveFileName": "STeaMi-0.86.2.zip",
+      "size": 559956,
+      "checksum": "SHA-256:811f8fbd3f41678f62e8c9e51684044a6a6ea621f09d40e81d769b1bcfb47dae"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.86.3",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.86.3.zip",
+      "archiveFileName": "STeaMi-0.86.3.zip",
+      "size": 560850,
+      "checksum": "SHA-256:6e2b22abbd2561d47c16e9fe263321e9c4958bc1704dd431e28170ec3f2a06e9"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.87.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.87.0.zip",
+      "archiveFileName": "STeaMi-0.87.0.zip",
+      "size": 561851,
+      "checksum": "SHA-256:054cca3716941ec938fc4bfff7f8f3d556fd6e3bab2f4adbd8f52e1b6b301f29"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.87.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.87.1.zip",
+      "archiveFileName": "STeaMi-0.87.1.zip",
+      "size": 561986,
+      "checksum": "SHA-256:e84cb59bd254d9830ff09ed83493f5f2cf7bb5e0be37954a098ed8ec2fc3d8ff"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.87.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.87.2.zip",
+      "archiveFileName": "STeaMi-0.87.2.zip",
+      "size": 564859,
+      "checksum": "SHA-256:395cdc321088f185eb035700ee009db6645de13dffd950cfacadd81d3c2cfd8a"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.87.3",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.87.3.zip",
+      "archiveFileName": "STeaMi-0.87.3.zip",
+      "size": 568679,
+      "checksum": "SHA-256:2597ffd9959144054a1db912cb1d0692bb2ce067cb3cd09c610dcf9e6fcc2eba"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.88.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.88.0.zip",
+      "archiveFileName": "STeaMi-0.88.0.zip",
+      "size": 568678,
+      "checksum": "SHA-256:0cb1ee46a3be0cdde0be2b3ad3014d66eb18eeb324764bb1f838a73883ced230"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.89.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.89.0.zip",
+      "archiveFileName": "STeaMi-0.89.0.zip",
+      "size": 569476,
+      "checksum": "SHA-256:9498535eefc94129331f86cbe323ad73a487a3f659eef9286445a1f694414eee"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.90.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.90.0.zip",
+      "archiveFileName": "STeaMi-0.90.0.zip",
+      "size": 569794,
+      "checksum": "SHA-256:7a145ba28db1c926216405d8fbdeca49dea1ebf04c396d0f99ce0825e0eaceb9"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.91.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.91.0.zip",
+      "archiveFileName": "STeaMi-0.91.0.zip",
+      "size": 571910,
+      "checksum": "SHA-256:31810e7969e3d700304f9b8535938398aeb7bf4076d614c82b1e620faeae01cd"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.92.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.92.0.zip",
+      "archiveFileName": "STeaMi-0.92.0.zip",
+      "size": 572429,
+      "checksum": "SHA-256:7291178de3e5916e6ba8a4ae17a4ecd6c17ef912500b986741d483f3fc0976da"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.93.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.93.0.zip",
+      "archiveFileName": "STeaMi-0.93.0.zip",
+      "size": 572938,
+      "checksum": "SHA-256:1e9d60b08f3ecf64f7bd88188cded66a9120cad3e8785b1c76bc2a6281b881b6"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.94.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.94.0.zip",
+      "archiveFileName": "STeaMi-0.94.0.zip",
+      "size": 573531,
+      "checksum": "SHA-256:a1a6b82382e52726a8881b9909da1da67c7d5111043664607a8e3efb2a481214"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.95.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.95.0.zip",
+      "archiveFileName": "STeaMi-0.95.0.zip",
+      "size": 573975,
+      "checksum": "SHA-256:889a3380391939a682aa30e68251d90296c20feb7f1ad92749340afeecc68513"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.95.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.95.1.zip",
+      "archiveFileName": "STeaMi-0.95.1.zip",
+      "size": 574321,
+      "checksum": "SHA-256:91fdad2285cda5a2b9703deb20e105c95880e578ab49e937ef5d6587ce3eedad"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.100.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.100.0.zip",
+      "archiveFileName": "STeaMi-0.100.0.zip",
+      "size": 584297,
+      "checksum": "SHA-256:709d6dc198c5737dcb0f0c91f2ef1235283ef676182f4b02e0a2e7c89058347c"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.100.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.100.1.zip",
+      "archiveFileName": "STeaMi-0.100.1.zip",
+      "size": 584606,
+      "checksum": "SHA-256:8c5b4a2b857d9a6bd21393145bba6a93c0beeb5f9c09f2cdcb2b691a878645f9"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.96.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.96.0.zip",
+      "archiveFileName": "STeaMi-0.96.0.zip",
+      "size": 575708,
+      "checksum": "SHA-256:5cf346dd9e2f544484945740e0412f7abf67f869355e169f0fa24329f7d26afa"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.97.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.97.0.zip",
+      "archiveFileName": "STeaMi-0.97.0.zip",
+      "size": 577251,
+      "checksum": "SHA-256:803623d8753050cca21c8fe5fe12ceee6ad80590137435f116b67d2a980cf8ef"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.98.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.98.0.zip",
+      "archiveFileName": "STeaMi-0.98.0.zip",
+      "size": 578468,
+      "checksum": "SHA-256:c6c014e96648af1aa0118d181bc67d40e7f9376e709ee7eddd35b9a1a9ca752d"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.99.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.99.0.zip",
+      "archiveFileName": "STeaMi-0.99.0.zip",
+      "size": 581541,
+      "checksum": "SHA-256:590cacb36983b4e09f92a4e45e55afaf30c66f88d6df4c8cb02a5721ff19eca1"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.101.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.101.0.zip",
+      "archiveFileName": "STeaMi-0.101.0.zip",
+      "size": 586467,
+      "checksum": "SHA-256:0f13cc772ea6ab2a082f64b4e00ede79ce74754a1363b3329e28f00c426fe961"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.102.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.102.0.zip",
+      "archiveFileName": "STeaMi-0.102.0.zip",
+      "size": 587897,
+      "checksum": "SHA-256:7b6201e3856eba510f4a8392254b765bfdd715012e752419edb8415fb2cf0768"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.103.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.103.0.zip",
+      "archiveFileName": "STeaMi-0.103.0.zip",
+      "size": 587980,
+      "checksum": "SHA-256:f8f2abcb0efc8908064c039a8085a4a9fa0cd1416469f02493fb67359fc987bf"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.103.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.103.1.zip",
+      "archiveFileName": "STeaMi-0.103.1.zip",
+      "size": 588122,
+      "checksum": "SHA-256:e156de40ed4d58c5ef8939ff03997c9cbfb42ab2f26a343898a971ed9544df6b"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.104.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.104.0.zip",
+      "archiveFileName": "STeaMi-0.104.0.zip",
+      "size": 588180,
+      "checksum": "SHA-256:64af81c6acc593ea102368c9108ee19cd463d1df3ed43915bc80331ff12aa840"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.104.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.104.1.zip",
+      "archiveFileName": "STeaMi-0.104.1.zip",
+      "size": 588828,
+      "checksum": "SHA-256:591186d4d1028aa4ccdae0da41f309186bd50221a61df4d56f185023289fbb17"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.104.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.104.2.zip",
+      "archiveFileName": "STeaMi-0.104.2.zip",
+      "size": 588941,
+      "checksum": "SHA-256:902a9e70f9250d5d6500ce95fcea30b4261c3d91d6649222d5729a3ff8c5a02f"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.104.3",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.104.3.zip",
+      "archiveFileName": "STeaMi-0.104.3.zip",
+      "size": 589024,
+      "checksum": "SHA-256:a0045c4ecfc489e6a499e65f557a5d9ae7b6b1aa8522d22da1ec12236d6a4305"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.104.4",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.104.4.zip",
+      "archiveFileName": "STeaMi-0.104.4.zip",
+      "size": 589274,
+      "checksum": "SHA-256:cea612eeec93c2710d7b03fff2cb938f3e7150f0bd2d1b3d6fd00e084a2b4c7a"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.105.0",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.105.0.zip",
+      "archiveFileName": "STeaMi-0.105.0.zip",
+      "size": 589935,
+      "checksum": "SHA-256:00bda008a39da90fc815ba09a5850dad07a0f0de1d95472566fce99e29d69256"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.105.1",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.105.1.zip",
+      "archiveFileName": "STeaMi-0.105.1.zip",
+      "size": 590141,
+      "checksum": "SHA-256:b2ca3e2b9bd40efd0f75f074ebe53f823e31144cd2c2f783fee162781a9a6004"
+    },
+    {
+      "name": "STeaMi",
+      "version": "0.105.2",
+      "author": "STeaMi contributors",
+      "maintainer": "STeaMi contributors",
+      "sentence": "Drivers for the sensors, buttons, battery gauge and display of the STeaMi board.",
+      "paragraph": "Accelerometer and gyroscope (ISM330DL), magnetometer (LIS2MDL), distance (VL53L1X), D-PAD (MCP23009E), battery gauge (BQ27441), pressure, humidity and light sensors and OLED display of the V1a/V1b boards, the PDM microphone (IMP34DT05) of every board, and the BME280 pressure, humidity and temperature sensor and round colour display (GC9A01) of the V1c board. Detects the board release (V1a, V1b or V1c) and shares the sensor drivers (STeaMi Board). Select the \"STeaMi Board\" in the STM32 MCU based boards package.",
+      "website": "https://github.com/steamicc/arduino-steami-lib",
+      "category": "Sensors",
+      "architectures": [
+        "stm32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/steamicc/arduino-steami.git",
+      "providesIncludes": [
+        "STeaMi.h"
+      ],
+      "dependencies": [
+        {
+          "name": "STM32duinoBLE",
+          "version": "\u003e=1.5.0"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/steamicc/STeaMi-0.105.2.zip",
+      "archiveFileName": "STeaMi-0.105.2.zip",
+      "size": 590492,
+      "checksum": "SHA-256:31e75bfcc739ad8c5b11302f38b48e40852a4bf99a3e30bb1efb80877525e1da"
+    },
+    {
       "name": "WiFiClientSecureUdp",
       "version": "1.0.0",
       "author": "Andre Lorbach",
@@ -1479466,6 +1480725,30 @@
       "archiveFileName": "AirNginESP32SDK-1.6.2.zip",
       "size": 188597,
       "checksum": "SHA-256:33bf0cb5515294c7c8b1c4288d77d076623b23b377522450f240c29c3d9f9a60"
+    },
+    {
+      "name": "AirNginESP32SDK",
+      "version": "1.7.0",
+      "author": "AirNgin Team",
+      "maintainer": "AirNgin Team \u003cdev@airngin.com\u003e",
+      "sentence": "Connect ESP32 devices to AirNgin over MQTT with TLS.",
+      "paragraph": "Provision Wi-Fi, publish telemetry, handle device commands and optionally enable application-layer AES, notifications and cloud storage. Includes managed and application-owned network examples.",
+      "website": "https://docs.airngin.com/",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/DevNgin-org/AirNgin-Arduino.git",
+      "providesIncludes": [
+        "AirNginESP32SDK.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/DevNgin-org/AirNginESP32SDK-1.7.0.zip",
+      "archiveFileName": "AirNginESP32SDK-1.7.0.zip",
+      "size": 192098,
+      "checksum": "SHA-256:45b11a8ece11c079444f034a5a1518bf2356a23ab8ee398d3c86594ab6ec51a1"
     },
     {
       "name": "Soga",
@@ -1485758,6 +1487041,31 @@
       "checksum": "SHA-256:fe64d0bd06ce95d0e58dade3085b71b7104d26e88d8f837da446f40ded0879e3"
     },
     {
+      "name": "BespLib",
+      "version": "2.1.3",
+      "author": "Beszuuu",
+      "maintainer": "Beszuuu \u003cjakub.besz@gmail.com\u003e",
+      "sentence": "Lightweight modular HAL, network, and sensor library for ESP8266 and ESP32.",
+      "paragraph": "Provides Layer-1 core (Platform, Log with optional Web buffer, Watchdog, Eeprom with CRC16/NVS, Crc16, NonBlockingTimer), opt-in storage (RingStorage, TimeSync), opt-in Layer-3 networking (WifiManager AP/STA/MIXED + async scan, OtaManager, InfluxClient HTTP/HTTPS/Flux), and opt-in Layer-2 drivers (Ds18b20Sensor, FlowmeterSensor, BatteryAdc, PirSensor).",
+      "website": "https://github.com/Beszuuu/BespLib",
+      "category": "Other",
+      "architectures": [
+        "esp8266",
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Beszuuu/BespLib.git",
+      "providesIncludes": [
+        "BespLib.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Beszuuu/BespLib-2.1.3.zip",
+      "archiveFileName": "BespLib-2.1.3.zip",
+      "size": 40814,
+      "checksum": "SHA-256:69a65743634e2fde255ea3d711c9babd5adee12e873d290ed4ed220f436ce192"
+    },
+    {
       "name": "MakeYourSchool",
       "version": "1.1.0",
       "author": "Stefan Krüger (s-light) \u003cgit@s-light.eu\u003e",
@@ -1487438,6 +1488746,56 @@
       "archiveFileName": "KeyReader-1.1.0.zip",
       "size": 11486,
       "checksum": "SHA-256:eb31f0d5c304b9c172552467a43e1d4686a85f66eb84063e5bb397064ac91dc7"
+    },
+    {
+      "name": "KeyReader",
+      "version": "2.0.0",
+      "author": "EITAKU-2026",
+      "maintainer": "EITAKU-2026",
+      "license": "MIT",
+      "sentence": "An easy-to-use, display-independent password input and buzzer control library for key matrices.",
+      "paragraph": "This library handles key scanning, debouncing, text accumulation, display-ready text, mask mode, and custom buzzer sound feedback with independent enter/clear buttons. It does not depend on any display library. Developed in collaboration with AI. Licensed under the MIT License.",
+      "website": "https://github.com/EITAKU-2026/KeyReader.git",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/EITAKU-2026/KeyReader.git",
+      "providesIncludes": [
+        "KeyReader.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-2.0.0.zip",
+      "archiveFileName": "KeyReader-2.0.0.zip",
+      "size": 14696,
+      "checksum": "SHA-256:cecf210f8ead3aef3ecd2d71e4fa8f7a1d7b24135297bcd3bfd3c00fc75e02c3"
+    },
+    {
+      "name": "KeyReader",
+      "version": "2.0.2",
+      "author": "EITAKU-2026",
+      "maintainer": "EITAKU-2026",
+      "license": "MIT",
+      "sentence": "An easy-to-use, display-independent password input and buzzer control library for key matrices.",
+      "paragraph": "This library handles key scanning, debouncing, text accumulation, display-ready text, mask mode, and custom buzzer sound feedback with independent enter/clear buttons. It does not depend on any display library. Developed in collaboration with AI. Licensed under the MIT License.",
+      "website": "https://github.com/EITAKU-2026/KeyReader.git",
+      "category": "Signal Input/Output",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/EITAKU-2026/KeyReader.git",
+      "providesIncludes": [
+        "KeyReader.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/EITAKU-2026/KeyReader-2.0.2.zip",
+      "archiveFileName": "KeyReader-2.0.2.zip",
+      "size": 17311,
+      "checksum": "SHA-256:a04cb496420df8ebc0dde985617f14b9f24060661dda8afaff08605ab1da7ce2"
     },
     {
       "name": "HLK_LD2410",
@@ -1489326,6 +1490684,34 @@
       "archiveFileName": "Pinstream-1.3.0.zip",
       "size": 111702,
       "checksum": "SHA-256:4642d6e51eadd0b25848addbebd800b0d435a9ce8e3d2e2f8ef4298fc8d260a7"
+    },
+    {
+      "name": "Pinstream",
+      "version": "1.3.1",
+      "author": "kururin-ittyan",
+      "maintainer": "kururin-ittyan",
+      "sentence": "C++11 header-only iostream-style pin I/O, multi-servo, and logging library for Arduino, with compile-time pin reservation for use alongside Wirestream/IMUstream/Servostream/Camerastream.",
+      "paragraph": "Provides stream-like operators (\u003c\u003c / \u003e\u003e) for digital/analog pins, PWM, servos (Servo / VarSpeedServo / ServoEasing / ServoEaser through one servo:: syntax), Kondo Kagaku ICS serial servos, transform pipes, toggle/pulse_in/tie helpers, multilingual compile-time diagnostics (EN/JA/FR/TL/DE), runtime any(pin) with sticky fail state, compile-time I2C/SPI/CS pin reservation (zero cost when unused, no dependency on the other Stream libraries), and zero-overhead optional logging across ATmega328P, ATmega32U4, ATmega2560, ATmega4809 (Nano Every), ESP32, ESP32-P4, XIAO ESP32-S3 (Sense), M5Stack / M5Stack Core2, RP2040, RP2350 (Pico 2 / 2 W), Arduino Nano R4, and Arduino UNO R4 Minima / WiFi.",
+      "website": "https://github.com/kururin-ittyan/Pinstream",
+      "category": "Device Control",
+      "architectures": [
+        "avr",
+        "megaavr",
+        "esp32",
+        "rp2040",
+        "renesas_uno"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/kururin-ittyan/Pinstream.git",
+      "providesIncludes": [
+        "Pinstream.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/kururin-ittyan/Pinstream-1.3.1.zip",
+      "archiveFileName": "Pinstream-1.3.1.zip",
+      "size": 113287,
+      "checksum": "SHA-256:5471590703a91452bad58ec1fe8b084ae184090316f714e7528e39ce406ebd59"
     },
     {
       "name": "DU_UI",
@@ -1492719,6 +1494105,30 @@
       "checksum": "SHA-256:765f7114bfda0453bccf8d01b138f7b4fcd533a45e193cb9e2c5e7cb3f50de54"
     },
     {
+      "name": "AutoLcdI2C",
+      "version": "0.1.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Drive 16x2 and 20x4 HD44780 character LCDs through a PCF8574 I2C backpack, with automatic address selection.",
+      "paragraph": "Finds the usual 0x27 or 0x3F address, reports I2C failures, supports custom characters, any TwoWire bus and print(). No other library is needed.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/AutoLCD-I2C",
+      "category": "Display",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/AutoLCD-I2C.git",
+      "providesIncludes": [
+        "AutoLcdI2C.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/AutoLcdI2C-0.1.1.zip",
+      "archiveFileName": "AutoLcdI2C-0.1.1.zip",
+      "size": 11837,
+      "checksum": "SHA-256:a966648727ac812befa4d7972afb5b4c4f1b97c149ed0209fb27b66634edcc61"
+    },
+    {
       "name": "DhtEdge",
       "version": "0.1.0",
       "author": "omerfatihozdemir3866-cyber",
@@ -1492741,6 +1494151,30 @@
       "archiveFileName": "DhtEdge-0.1.0.zip",
       "size": 9769,
       "checksum": "SHA-256:53007d014fdb08af4748523bb3b50ddb57d92b7000c2042fb84d65d77b7f2bbb"
+    },
+    {
+      "name": "DhtEdge",
+      "version": "0.1.1",
+      "author": "omerfatihozdemir3866-cyber",
+      "maintainer": "omerfatihozdemir3866-cyber",
+      "sentence": "Read DHT22 (AM2302) and DHT11 temperature and humidity sensors on ESP32 without disabling interrupts.",
+      "paragraph": "Bits are timed with falling edge interrupts, so Wi-Fi and other interrupts keep running. Every read returns a clear status such as no response or bad checksum. No other library is needed.",
+      "website": "https://github.com/omerfatihozdemir3866-cyber/DHT-Edge",
+      "category": "Sensors",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/omerfatihozdemir3866-cyber/DHT-Edge.git",
+      "providesIncludes": [
+        "DhtEdge.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/omerfatihozdemir3866-cyber/DhtEdge-0.1.1.zip",
+      "archiveFileName": "DhtEdge-0.1.1.zip",
+      "size": 9787,
+      "checksum": "SHA-256:6b6401f04c96354aa7d8bff43dc5b2fb513fba34264fe0b2f54774b4f38007a0"
     },
     {
       "name": "Zapnode",
@@ -1492772,6 +1494206,37 @@
       "archiveFileName": "Zapnode-1.1.2.zip",
       "size": 64569,
       "checksum": "SHA-256:0b6a409250e473c7ed612b09a1092bed355338bec3cde700fcd5dd5ffaab901c"
+    },
+    {
+      "name": "Zapnode",
+      "version": "1.2.0",
+      "author": "Zapnode",
+      "maintainer": "Zapnode \u003csupport@zapnode.app\u003e",
+      "sentence": "Control IoT boards (ESP32, ESP8266, Raspberry Pi Pico W) from the Zapnode app: switches, sliders, sensor graphs, alerts, timers, GPS tracking.",
+      "paragraph": "Internet over WiFi, a SIM modem (TinyGSM) or Ethernet. Encrypted connection, rolling login code, code updates from the app (OTA), WiFi setup hotspot, GPIO commands and rules on the board, app timers that run on the board with no internet, local control with no internet (local page on the same WiFi, Bluetooth LE on ESP32). Uses the Zapnode server protocol.",
+      "website": "https://zapnode.app",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266",
+        "rp2040"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Zapnode-app/zapnode-arduino.git",
+      "providesIncludes": [
+        "Zapnode.h"
+      ],
+      "dependencies": [
+        {
+          "name": "PubSubClient"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Zapnode-app/Zapnode-1.2.0.zip",
+      "archiveFileName": "Zapnode-1.2.0.zip",
+      "size": 76993,
+      "checksum": "SHA-256:a8ec124d2ad502b61e5340427ea93450fad5b9da317a1253fc17188cb2d6a822"
     },
     {
       "name": "ThingsLinker",
@@ -1493230,6 +1494695,30 @@
       "checksum": "SHA-256:9943f5dbee9ee356046a82ecca7f46a61aba794b20b2b6d97032cba7026dc4ce"
     },
     {
+      "name": "GadgetPush",
+      "version": "0.1.1",
+      "author": "TniveLab \u003csupport@gadgetpush.app\u003e",
+      "maintainer": "TniveLab \u003csupport@gadgetpush.app\u003e",
+      "sentence": "Updates ESP32 boards over Wi-Fi from anywhere, and undoes an update that does not work.",
+      "paragraph": "Upload one file on gadgetpush.app and every board fetches it by itself, also behind routers you do not control. New firmware runs on trial: when it cannot reach the server, the board goes back to the firmware before (OTA with rollback). Free for 5 boards.",
+      "website": "https://github.com/ldjin1114-stack/gadgetpush-arduino",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ldjin1114-stack/gadgetpush-arduino.git",
+      "providesIncludes": [
+        "GadgetPush.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ldjin1114-stack/GadgetPush-0.1.1.zip",
+      "archiveFileName": "GadgetPush-0.1.1.zip",
+      "size": 112625,
+      "checksum": "SHA-256:b9d7b9d3c4a423efef052273f459bc4844305af7f23599b28d640b1b5c625aeb"
+    },
+    {
       "name": "M5Unit-StepMotor",
       "version": "1.0.2",
       "author": "M5Stack",
@@ -1493550,6 +1495039,66 @@
       "checksum": "SHA-256:6a2e153097249d99c9705324238d3ac3d99b7925d22768cbbb9d185d8c5c2bfa"
     },
     {
+      "name": "EneonIoT",
+      "version": "1.1.0",
+      "author": "Eneon Technologies",
+      "maintainer": "Eneon Technologies \u003chttps://github.com/Eneon-Technologies\u003e",
+      "sentence": "Your ESP32 or ESP8266 on the Eneon Tunnels dashboard: values, charts, buttons, switches, sliders and a camera, from anywhere.",
+      "paragraph": "Say in your sketch what the board measures and what can be pressed; the page on the dashboard builds itself. One encrypted outgoing connection, no port forwarding. Joins the Wi-Fi again by itself, takes several networks, or uses the connection your program already has. Also for boards that sleep.",
+      "website": "https://github.com/Eneon-Technologies/eneon-iot",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Eneon-Technologies/eneon-iot.git",
+      "providesIncludes": [
+        "EneonIoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "WebSockets"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Eneon-Technologies/EneonIoT-1.1.0.zip",
+      "archiveFileName": "EneonIoT-1.1.0.zip",
+      "size": 43535,
+      "checksum": "SHA-256:041241f6213508578135e30436e0aea0daff238b751cfb80b287675d0d508bfb"
+    },
+    {
+      "name": "EneonIoT",
+      "version": "1.1.1",
+      "author": "Eneon Technologies",
+      "maintainer": "Eneon Technologies \u003chttps://github.com/Eneon-Technologies\u003e",
+      "sentence": "Your ESP32 or ESP8266 on the Eneon Tunnels dashboard: values, charts, buttons, switches, sliders and a camera, from anywhere.",
+      "paragraph": "Say in your sketch what the board measures and what can be pressed; the page on the dashboard builds itself. One encrypted outgoing connection, no port forwarding. Joins the Wi-Fi again by itself, takes several networks, or uses the connection your program already has. Also for boards that sleep.",
+      "website": "https://github.com/Eneon-Technologies/eneon-iot",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Eneon-Technologies/eneon-iot.git",
+      "providesIncludes": [
+        "EneonIoT.h"
+      ],
+      "dependencies": [
+        {
+          "name": "WebSockets"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Eneon-Technologies/EneonIoT-1.1.1.zip",
+      "archiveFileName": "EneonIoT-1.1.1.zip",
+      "size": 43894,
+      "checksum": "SHA-256:e7f1442f61cdde15b0fe6ab9efae98e7027967a86281778fbdb030559b6cfdee"
+    },
+    {
       "name": "HILcom",
       "version": "1.0.0",
       "author": "Guilherme Keiel",
@@ -1493569,6 +1495118,300 @@
       "archiveFileName": "HILcom-1.0.0.zip",
       "size": 5595,
       "checksum": "SHA-256:9942a7366a3e8f48ca2e235de126019b020dd151c8dad6f97d6f6389a6c9c596"
+    },
+    {
+      "name": "SafeTick",
+      "version": "1.0.0",
+      "author": "Rishab Kumar",
+      "maintainer": "Rishab Kumar \u003crobotechking.support@gmail.com\u003e",
+      "sentence": "Lightweight non-blocking millis() task timer for Arduino Uno and ESP32-S3.",
+      "paragraph": "Eliminates freezing delay() calls with rollover-safe timing, callbacks, pause/resume, and dynamic intervals.",
+      "website": "https://github.com/robotechkingsupport-cloud",
+      "category": "Timing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/robotechkingsupport-cloud/SafeTick.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/robotechkingsupport-cloud/SafeTick-1.0.0.zip",
+      "archiveFileName": "SafeTick-1.0.0.zip",
+      "size": 1676,
+      "checksum": "SHA-256:8169f5dc18c358da35f97842c66d0367d4f1cbd07b1f04f1448ac409d33ad82b"
+    },
+    {
+      "name": "Lonely Binary EPaper",
+      "version": "0.5.0",
+      "author": "Lonely Binary \u003chello@lonelybinary.com\u003e",
+      "maintainer": "Lonely Binary \u003chello@lonelybinary.com\u003e",
+      "license": "MIT",
+      "sentence": "E-paper with the same drawing API as every Lonely Binary display — change one constant to swap panels.",
+      "paragraph": "LB_EPaper display(LB_LILYGO_T5_213) resolves the controller, resolution, orientation and pins from a built-in panel table. Full and partial refresh, the BUSY handling e-paper needs, and deep sleep between updates are handled for you, by the library's own driver. Drawing is Lonely Binary GFX, so code written for a Lonely Binary TFT or VGA display runs here unchanged. Brought to you by Lonely Binary — this library exists because of the wonderful customers who buy our products and keep supporting our open-source work. Thank you!",
+      "website": "https://github.com/Lonely-Binary/LonelyBinaryEPaper",
+      "category": "Display",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/Lonely-Binary/LonelyBinaryEPaper.git",
+      "providesIncludes": [
+        "LonelyBinaryEPaper.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Lonely Binary GFX"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/Lonely-Binary/Lonely_Binary_EPaper-0.5.0.zip",
+      "archiveFileName": "Lonely_Binary_EPaper-0.5.0.zip",
+      "size": 81106,
+      "checksum": "SHA-256:61d272ff30c6bbc0db42489b6c6b287a53d475c3aba77baa05718d7e632a760e"
+    },
+    {
+      "name": "SSLCLIENT_ALL_NETWORK",
+      "version": "0.1.0",
+      "author": "SAFVAN VP",
+      "maintainer": "SAFVAN VP",
+      "sentence": "Thread-safe MQTT and TLS client framework for ESP32 networks.",
+      "paragraph": "ESP32 FreeRTOS client framework with TLS, MQTT 3.1.1, and pluggable network transports.",
+      "website": "https://example.invalid/SSLCLIENT_ALL_NETWORK",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/safvan13058/ALL_NETWORK_SSLCLIENT.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/safvan13058/SSLCLIENT_ALL_NETWORK-0.1.0.zip",
+      "archiveFileName": "SSLCLIENT_ALL_NETWORK-0.1.0.zip",
+      "size": 23885,
+      "checksum": "SHA-256:37a445140a7f8974536a9c913e0d145401b43b9e8899fb6eec3b2100eb9364eb"
+    },
+    {
+      "name": "SSLCLIENT_ALL_NETWORK",
+      "version": "0.1.1",
+      "author": "SAFVAN VP",
+      "maintainer": "SAFVAN VP",
+      "sentence": "Thread-safe MQTT and TLS client for selectable ESP32 network transports.",
+      "paragraph": "ESP32 FreeRTOS MQTT 3.1.1 over TLS with selectable Wi-Fi, Ethernet, cellular/SIM, and custom network transports.",
+      "website": "https://github.com/safvan13058/ALL_NETWORK_SSLCLIENT",
+      "category": "Communication",
+      "architectures": [
+        "esp32"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/safvan13058/ALL_NETWORK_SSLCLIENT.git",
+      "url": "https://downloads.arduino.cc/libraries/github.com/safvan13058/SSLCLIENT_ALL_NETWORK-0.1.1.zip",
+      "archiveFileName": "SSLCLIENT_ALL_NETWORK-0.1.1.zip",
+      "size": 24741,
+      "checksum": "SHA-256:d35804ef81a579ed67c9a39f5b9918794fd1037ea723abb249828e3af5cdd384"
+    },
+    {
+      "name": "LithuanianNameDays",
+      "version": "1.0.0",
+      "author": "Justas Arbatauskis",
+      "maintainer": "Justas Arbatauskis",
+      "sentence": "Lithuanian name days for clocks, calendars and displays.",
+      "paragraph": "Gives the names celebrated on any day of the year, including 29 February. Works offline, reads the data from flash, and can write the names without Lithuanian letters for displays that lack them.",
+      "website": "https://dovanasuvardu.lt/vardadieniai/",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ello-lithuania/arduino-lithuanian-name-days.git",
+      "providesIncludes": [
+        "LithuanianNameDays.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ello-lithuania/LithuanianNameDays-1.0.0.zip",
+      "archiveFileName": "LithuanianNameDays-1.0.0.zip",
+      "size": 21235,
+      "checksum": "SHA-256:b6db83ed4475ce484638de210c35e864c938106265df5f1e17e949dba8e63716"
+    },
+    {
+      "name": "GardenWatering",
+      "version": "1.0.0",
+      "author": "Justas Arbatauskis",
+      "maintainer": "Justas Arbatauskis",
+      "sentence": "Water needs and pump run time for garden beds and pots.",
+      "paragraph": "Turns the size of a bed and the wanted millimetres of water into litres and into the time a pump or valve has to stay open. Also subtracts rain and works out how much soil a bed or pot holds.",
+      "website": "https://sodybai.lt/",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ello-lithuania/arduino-garden-watering.git",
+      "providesIncludes": [
+        "GardenWatering.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ello-lithuania/GardenWatering-1.0.0.zip",
+      "archiveFileName": "GardenWatering-1.0.0.zip",
+      "size": 7087,
+      "checksum": "SHA-256:95750127df128ab035dbacef793934889605240ab9d79495c6b27b1f659eb116"
+    },
+    {
+      "name": "CampBattery",
+      "version": "1.0.0",
+      "author": "Justas Arbatauskis",
+      "maintainer": "Justas Arbatauskis",
+      "sentence": "Counts what is left in a camping or van battery.",
+      "paragraph": "Adds up measured current to follow the remaining charge and estimates how long a battery will last with a fridge, lights and solar panels. Keeps its accuracy over weeks on 8-bit boards and works with any current sensor.",
+      "website": "https://aktyviam.lt/",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ello-lithuania/arduino-camp-battery.git",
+      "providesIncludes": [
+        "CampBattery.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ello-lithuania/CampBattery-1.0.0.zip",
+      "archiveFileName": "CampBattery-1.0.0.zip",
+      "size": 7052,
+      "checksum": "SHA-256:d1dbf5f4cd8ca7637f16ffd88662cd086d6ec79a21d7e8638fbd7b887a75b908"
+    },
+    {
+      "name": "ApplianceCost",
+      "version": "1.0.0",
+      "author": "Justas Arbatauskis",
+      "maintainer": "Justas Arbatauskis",
+      "sentence": "Energy use and running cost of a home appliance.",
+      "paragraph": "Adds up measured power into kWh and money and projects the cost of a day, a month and a year. Works with any power meter module, keeps small loads from getting lost, and can restore its total after a restart.",
+      "website": "https://buiciai.lt/",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ello-lithuania/arduino-appliance-cost.git",
+      "providesIncludes": [
+        "ApplianceCost.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ello-lithuania/ApplianceCost-1.0.0.zip",
+      "archiveFileName": "ApplianceCost-1.0.0.zip",
+      "size": 6990,
+      "checksum": "SHA-256:a66fb57185af144d26f628c39a96fc9c6afd250350eca579ab777d68f64e616d"
+    },
+    {
+      "name": "WorkshopUnits",
+      "version": "1.0.0",
+      "author": "Justas Arbatauskis",
+      "maintainer": "Justas Arbatauskis",
+      "sentence": "Workshop unit conversions and inch fractions for tool displays.",
+      "paragraph": "Converts torque, pressure, air flow, power, mass and length, and finds the nearest inch fraction to a length in millimetres. Handy for calipers, torque testers, compressors and scales.",
+      "website": "https://dirbtuvems.lt/",
+      "category": "Data Processing",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/ello-lithuania/arduino-workshop-units.git",
+      "providesIncludes": [
+        "WorkshopUnits.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/ello-lithuania/WorkshopUnits-1.0.0.zip",
+      "archiveFileName": "WorkshopUnits-1.0.0.zip",
+      "size": 9335,
+      "checksum": "SHA-256:95014354d75e278db7a9d0c055c45870710bcccddad878b14cb2a4654fbc2810"
+    },
+    {
+      "name": "RocketGuidance",
+      "version": "1.0.0",
+      "author": "Babatunde Tsh \u003cBabatunadg@gmail.com\u003e",
+      "maintainer": "Babatunde Tsh \u003cBabatunadg@gmail.com\u003e",
+      "sentence": "A dual-axis PID attitude controller that stabilizes a model rocket using an MPU6050 IMU and canard servos.",
+      "paragraph": "Implements rate-damping PID control on pitch and yaw axes. Reads angular rates from an MPU6050 over I2C, computes corrective canard deflections, and drives two servos. Includes stationary gyro calibration, integral anti-windup, dt clamping, arm/disarm safety, and configurable servo travel limits.",
+      "website": "https://github.com/BabatundeTsh/RocketGuidance",
+      "category": "Device Control",
+      "architectures": [
+        "*"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/BabatundeTsh/RocketGuidance.git",
+      "providesIncludes": [
+        "RocketGuidance.h"
+      ],
+      "dependencies": [
+        {
+          "name": "Adafruit MPU6050"
+        },
+        {
+          "name": "Adafruit Unified Sensor"
+        }
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/BabatundeTsh/RocketGuidance-1.0.0.zip",
+      "archiveFileName": "RocketGuidance-1.0.0.zip",
+      "size": 253961,
+      "checksum": "SHA-256:ec60715a9ec664133f540c386d8339bc40c19175e848d8666e50e3b2aa73f0d8"
+    },
+    {
+      "name": "TinyCBOR-Embedded",
+      "version": "1.0.0",
+      "author": "Geoffrey T. Falk",
+      "maintainer": "Geoffrey T. Falk \u003c37160280+topquark22@users.noreply.github.com\u003e",
+      "sentence": "Concise Binary Object Representation (CBOR) Library",
+      "paragraph": "Arduino port of the upstream TinyCBOR 7.1 encoder and parser with compile-time profiles, optional C APIs and fixed-capacity C++ wrappers.",
+      "website": "https://github.com/topquark22/TinyCBOR-Embedded",
+      "category": "Other",
+      "architectures": [
+        "avr"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/topquark22/TinyCBOR-Embedded.git",
+      "providesIncludes": [
+        "TinyCBOREmbedded.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/topquark22/TinyCBOR_Embedded-1.0.0.zip",
+      "archiveFileName": "TinyCBOR_Embedded-1.0.0.zip",
+      "size": 229835,
+      "checksum": "SHA-256:7c0f0da6320ad62f887fbab625f83901a91f30b2d2fb0bc74814a8d6de0956de"
+    },
+    {
+      "name": "SimpleESPWifi",
+      "version": "1.0.0",
+      "author": "OneDevelopmentPL",
+      "maintainer": "OneDevelopmentPL",
+      "sentence": "An easy-to-use WiFi and HTTP server library for ESP boards.",
+      "paragraph": "Connect to WiFi networks, create access points, scan networks, and serve HTML pages or custom HTTP routes.",
+      "website": "https://github.com/OneDevelopmentPL/SimpleESPWifi",
+      "category": "Communication",
+      "architectures": [
+        "esp32",
+        "esp8266"
+      ],
+      "types": [
+        "Contributed"
+      ],
+      "repository": "https://github.com/OneDevelopmentPL/SimpleESPWiFi.git",
+      "providesIncludes": [
+        "SimpleESPWifi.h"
+      ],
+      "url": "https://downloads.arduino.cc/libraries/github.com/OneDevelopmentPL/SimpleESPWifi-1.0.0.zip",
+      "archiveFileName": "SimpleESPWifi-1.0.0.zip",
+      "size": 15971,
+      "checksum": "SHA-256:1d41b0e649841774ab3e60bfc263fc4252220cb0a279ae471607f953c47d3f14"
     }
   ]
 }
