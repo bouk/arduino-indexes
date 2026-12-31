@@ -32419,6 +32419,61 @@
         },
         {
           "name": "avr-gcc",
+          "version": "15.1.0-atmel4.0.0-arduino1",
+          "systems": [
+            {
+              "host": "aarch64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-aarch64-pc-linux-gnu.tar.gz",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-aarch64-pc-linux-gnu.tar.gz",
+              "checksum": "SHA-256:7b88201dc495ef13b99eaa2634b0c04ac26d049101ac312d6fa390192ab8c10b",
+              "size": "93782279"
+            },
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-arm-linux-gnueabihf.tar.gz",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-arm-linux-gnueabihf.tar.gz",
+              "checksum": "SHA-256:e5056b5d54986e08b2725ccc08f82ba3b607ae9be6736798ea99ff29393d526d",
+              "size": "87057255"
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-universal-apple-darwin.tar.gz",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-universal-apple-darwin.tar.gz",
+              "checksum": "SHA-256:e6db3e9712ff85778384c2622859d737d23455e79e3362e8616a8ae836c772c1",
+              "size": "204050783"
+            },
+            {
+              "host": "arm64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-aarch64-w64-mingw32.zip",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-aarch64-w64-mingw32.zip",
+              "checksum": "SHA-256:4f5ddbb05abe3a99f6851c4874f76344a4557c8fdff94af12668d83782cf570b",
+              "size": "99661978"
+            },
+            {
+              "host": "x86_64-apple-darwin14",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-universal-apple-darwin.tar.gz",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-universal-apple-darwin.tar.gz",
+              "checksum": "SHA-256:e6db3e9712ff85778384c2622859d737d23455e79e3362e8616a8ae836c772c1",
+              "size": "204050783"
+            },
+            {
+              "host": "x86_64-linux-gnu",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-x86_64-pc-linux-gnu.tar.gz",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-x86_64-pc-linux-gnu.tar.gz",
+              "checksum": "SHA-256:cc8682bb15f26428597499bf6e120832624a25b1062034a49fe0c77e4731cd33",
+              "size": "116667759"
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://downloads.arduino.cc/tools/avr-gcc-15.1.0-atmel4.0.0-arduino1-x86_64-w64-mingw32.zip",
+              "archiveFileName": "avr-gcc-15.1.0-atmel4.0.0-arduino1-x86_64-w64-mingw32.zip",
+              "checksum": "SHA-256:ccc9712ca20edc713dcf101013f80ba245b418ebfb02fc98e9f44f7733fe086a",
+              "size": "113604384"
+            }
+          ]
+        },
+        {
+          "name": "avr-gcc",
           "version": "7.3.0-atmel3.6.1-arduino7",
           "systems": [
             {
@@ -37409,6 +37464,75 @@
               "archiveFileName": "rp2040tools-1.0.0-linux_amd64.tar.bz2",
               "checksum": "SHA-256:505c38a72d2dbbe44562da93b1b413bebca2da9681021e5427387ae168c11e0e",
               "size": "1633250"
+            }
+          ]
+        },
+        {
+          "name": "scripting-tools",
+          "version": "0.1.0",
+          "systems": [
+            {
+              "host": "arm-linux-gnueabihf",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Linux_ARMv6.tar.gz",
+              "archiveFileName": "scripting-tools_v0.1.0_Linux_ARMv6.tar.gz",
+              "checksum": "SHA-256:779eeac4c2006d148165c27d16f1ba193f2a06721d3c8df69e9701ff69aa1164",
+              "size": 1619061
+            },
+            {
+              "host": "arm64-apple-darwin",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_macOS_ARM64.tar.gz",
+              "archiveFileName": "scripting-tools_v0.1.0_macOS_ARM64.tar.gz",
+              "checksum": "SHA-256:42c4ce2f138faf168e90b76561503a3591c7f253c37a28b5e0cf5fa4278cc668",
+              "size": 1621328
+            },
+            {
+              "host": "arm64-linux-gnu",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Linux_ARM64.tar.gz",
+              "archiveFileName": "scripting-tools_v0.1.0_Linux_ARM64.tar.gz",
+              "checksum": "SHA-256:51fd2c3006b0711e6414957f27cb208bee4f0c37c0b89bb73aa2d1568179e65c",
+              "size": 1616189
+            },
+            {
+              "host": "arm64-mingw32",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Windows_ARM64.zip",
+              "archiveFileName": "scripting-tools_v0.1.0_Windows_ARM64.zip",
+              "checksum": "SHA-256:ca14d94e7eac11a612a287eb0cea1b58c26e9a6115963876c3a5dc5a44f91b5c",
+              "size": 1632683
+            },
+            {
+              "host": "i686-mingw32",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Windows_32bit.zip",
+              "archiveFileName": "scripting-tools_v0.1.0_Windows_32bit.zip",
+              "checksum": "SHA-256:8a8554b7e9e5f738a2068b68aae03454caba60560d2dac58a1f284604f23856f",
+              "size": 1718864
+            },
+            {
+              "host": "i686-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Linux_32bit.tar.gz",
+              "archiveFileName": "scripting-tools_v0.1.0_Linux_32bit.tar.gz",
+              "checksum": "SHA-256:48b2794d54caba61a746bca060525a57ad0bb29a3560d0c3da30aa1d691d84b5",
+              "size": 1673822
+            },
+            {
+              "host": "x86_64-apple-darwin",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_macOS_64bit.tar.gz",
+              "archiveFileName": "scripting-tools_v0.1.0_macOS_64bit.tar.gz",
+              "checksum": "SHA-256:6fe43836592c532aae283125fadda7c01ff03640bdd69ca2298a7adbad98660c",
+              "size": 1749648
+            },
+            {
+              "host": "x86_64-mingw32",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Windows_64bit.zip",
+              "archiveFileName": "scripting-tools_v0.1.0_Windows_64bit.zip",
+              "checksum": "SHA-256:651a0349bb200465615403ce0be127454149684d60f413f86bbf4f4582c9a0a1",
+              "size": 1778020
+            },
+            {
+              "host": "x86_64-pc-linux-gnu",
+              "url": "https://downloads.arduino.cc/scripting-tools/scripting-tools_v0.1.0_Linux_64bit.tar.gz",
+              "archiveFileName": "scripting-tools_v0.1.0_Linux_64bit.tar.gz",
+              "checksum": "SHA-256:b3f3bd701baf429f484b6484292a89d141067592029c673759bdbbab802395e7",
+              "size": 1746733
             }
           ]
         },
